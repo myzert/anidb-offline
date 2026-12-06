@@ -2,7 +2,7 @@
   "149883": {
     "id": 149883,
     "idMal": 51916,
-    "updatedAt": 1796533337,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Dekiru Neko wa Kyou mo Yuuutsu",
       "english": "The Masterful Cat is Depressed Again Today",
@@ -46,7 +46,7 @@
       "Кот-домохозяин сегодня снова грустит"
     ],
     "averageScore": 74,
-    "popularity": 41805,
+    "popularity": 41816,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -67,12 +67,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Anthropomorphism",
+        "name": "Episodic",
         "rank": 86,
         "isMediaSpoiler": false
       },
       {
-        "name": "Episodic",
+        "name": "Anthropomorphism",
         "rank": 86,
         "isMediaSpoiler": false
       },
@@ -855,7 +855,7 @@
   "149939": {
     "id": 149939,
     "idMal": null,
-    "updatedAt": 1796520957,
+    "updatedAt": 1796569240,
     "title": {
       "romaji": "Ranma 1/2: Nettou-hen",
       "english": "Ranma ½ (1989)",
@@ -898,7 +898,7 @@
       "รันม่า1/2 ไอ้หนุ่มกังฟู"
     ],
     "averageScore": 77,
-    "popularity": 11307,
+    "popularity": 11316,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -944,7 +944,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Male Harem",
+        "name": "Male Protagonist",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Slapstick",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -954,12 +959,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Male Protagonist",
+        "name": "Nudity",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Heterosexual",
+        "name": "Male Harem",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -969,12 +974,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Nudity",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Slapstick",
+        "name": "Heterosexual",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -994,14 +994,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Shogi",
-        "rank": 20,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Time Manipulation",
         "rank": 20,
         "isMediaSpoiler": true
+      },
+      {
+        "name": "Shogi",
+        "rank": 20,
+        "isMediaSpoiler": false
       },
       {
         "name": "Ice Sports",
@@ -1274,7 +1274,7 @@
           ]
         },
         {
-          "role": "SUPPORTING",
+          "role": "MAIN",
           "node": {
             "id": 2369,
             "name": {
@@ -1299,6 +1299,96 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95011-2RfLzncNyvbR.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95011-2RfLzncNyvbR.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 7699,
+            "name": {
+              "full": "Tatewaki Kunou",
+              "native": "九能帯刀",
+              "userPreferred": "Tatewaki Kunou"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7699-qBXAtJitohG0.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b7699-qBXAtJitohG0.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95572,
+              "name": {
+                "full": "Hirotaka Suzuoki",
+                "native": "鈴置洋孝",
+                "userPreferred": "Hirotaka Suzuoki"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95572-H6tkZ7SsId5E.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95572-H6tkZ7SsId5E.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 9215,
+            "name": {
+              "full": "Soun Tendou",
+              "native": "天道早雲",
+              "userPreferred": "Soun Tendou"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9215-izlALwazVkxE.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b9215-izlALwazVkxE.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 96424,
+              "name": {
+                "full": "Ryuusuke Oobayashi",
+                "native": "大林隆介",
+                "userPreferred": "Ryuusuke Oobayashi"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1424.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/1424.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 9913,
+            "name": {
+              "full": "Genma Saotome",
+              "native": "早乙女玄馬",
+              "userPreferred": "Genma Saotome"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9913-PZTlL3MZ2MF2.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b9913-PZTlL3MZ2MF2.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95481,
+              "name": {
+                "full": "Kenichi Ogata",
+                "native": "緒方賢一",
+                "userPreferred": "Kenichi Ogata"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95481-1dPQbwMpvjul.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95481-1dPQbwMpvjul.png"
               }
             }
           ]
@@ -1456,66 +1546,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 7699,
-            "name": {
-              "full": "Tatewaki Kunou",
-              "native": "九能帯刀",
-              "userPreferred": "Tatewaki Kunou"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b7699-qBXAtJitohG0.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b7699-qBXAtJitohG0.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 95572,
-              "name": {
-                "full": "Hirotaka Suzuoki",
-                "native": "鈴置洋孝",
-                "userPreferred": "Hirotaka Suzuoki"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95572-H6tkZ7SsId5E.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95572-H6tkZ7SsId5E.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
-            "id": 9215,
-            "name": {
-              "full": "Soun Tendou",
-              "native": "天道早雲",
-              "userPreferred": "Soun Tendou"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9215-izlALwazVkxE.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b9215-izlALwazVkxE.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 96424,
-              "name": {
-                "full": "Ryuusuke Oobayashi",
-                "native": "大林隆介",
-                "userPreferred": "Ryuusuke Oobayashi"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/1424.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/1424.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 9259,
             "name": {
               "full": "Azusa Shiratori",
@@ -1539,36 +1569,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95516-N94jWbOCyDd7.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95516-N94jWbOCyDd7.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
-            "id": 9913,
-            "name": {
-              "full": "Genma Saotome",
-              "native": "早乙女玄馬",
-              "userPreferred": "Genma Saotome"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b9913-PZTlL3MZ2MF2.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b9913-PZTlL3MZ2MF2.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 95481,
-              "name": {
-                "full": "Kenichi Ogata",
-                "native": "緒方賢一",
-                "userPreferred": "Kenichi Ogata"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95481-1dPQbwMpvjul.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95481-1dPQbwMpvjul.png"
               }
             }
           ]
@@ -1816,36 +1816,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 21638,
-            "name": {
-              "full": "Pansuto Tarou",
-              "native": "パンスト太郎",
-              "userPreferred": "Pansuto Tarou"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/21638.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/21638.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 100470,
-              "name": {
-                "full": "Shinnosuke Furumoto",
-                "native": "古本新乃輔",
-                "userPreferred": "Shinnosuke Furumoto"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100470-Cl5nn4vhkPrW.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n100470-Cl5nn4vhkPrW.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 22260,
             "name": {
               "full": "Satori",
@@ -1936,29 +1906,59 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 28139,
+            "id": 32560,
             "name": {
-              "full": "Maomolin",
-              "native": "猫魔鈴",
-              "userPreferred": "Maomolin"
+              "full": "Mikado Sanzenin",
+              "native": "三千院帝",
+              "userPreferred": "Mikado Sanzenin"
             },
             "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b28139-BIQafcwgcROs.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b28139-BIQafcwgcROs.png"
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b32560-rIeRX9sWy1dC.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b32560-rIeRX9sWy1dC.png"
             }
           },
           "voiceActors": [
             {
-              "id": 111175,
+              "id": 95021,
               "name": {
-                "full": "You Yoshimura",
-                "native": "よう吉村",
-                "userPreferred": "You Yoshimura"
+                "full": "Kazuhiko Inoue",
+                "native": "井上和彦",
+                "userPreferred": "Kazuhiko Inoue"
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/16175.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/16175.jpg"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95021-9qAoAn6GNZ3S.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95021-9qAoAn6GNZ3S.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 57429,
+            "name": {
+              "full": "Rin Rin",
+              "native": "リンリン",
+              "userPreferred": "Rin Rin"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b57429-7YnV9hIm1KPZ.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b57429-7YnV9hIm1KPZ.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95638,
+              "name": {
+                "full": "Yuuko Iguchi",
+                "native": "井口友子",
+                "userPreferred": "Yuuko Iguchi"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/638.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/638.jpg"
               }
             }
           ]
@@ -1970,7 +1970,7 @@
   "149118": {
     "id": 149118,
     "idMal": 51818,
-    "updatedAt": 1796533316,
+    "updatedAt": 1796569225,
     "title": {
       "romaji": "Enen no Shouboutai: San no Shou",
       "english": "Fire Force Season 3",
@@ -2012,7 +2012,7 @@
       "หน่วยผจญคนไฟลุก ภาค 3"
     ],
     "averageScore": 78,
-    "popularity": 136306,
+    "popularity": 136355,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2020,11 +2020,6 @@
       {
         "name": "Post-Apocalyptic",
         "rank": 98,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Cult",
-        "rank": 97,
         "isMediaSpoiler": false
       },
       {
@@ -2038,17 +2033,22 @@
         "isMediaSpoiler": true
       },
       {
+        "name": "Cult",
+        "rank": 97,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Super Power",
         "rank": 96,
         "isMediaSpoiler": false
       },
       {
-        "name": "Male Protagonist",
+        "name": "Shounen",
         "rank": 95,
         "isMediaSpoiler": false
       },
       {
-        "name": "Shounen",
+        "name": "Male Protagonist",
         "rank": 95,
         "isMediaSpoiler": false
       },
@@ -2073,7 +2073,7 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Religion",
+        "name": "Ensemble Cast",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -2083,7 +2083,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Ensemble Cast",
+        "name": "Religion",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -2118,12 +2118,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Mythology",
-        "rank": 60,
-        "isMediaSpoiler": true
-      },
-      {
-        "name": "Nun",
+        "name": "Swordplay",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -2138,12 +2133,17 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Swordplay",
+        "name": "Mythology",
+        "rank": 60,
+        "isMediaSpoiler": true
+      },
+      {
+        "name": "Philosophy",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Philosophy",
+        "name": "Nun",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -2464,36 +2464,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 130783,
-            "name": {
-              "full": "Princess Hibana",
-              "native": "プリンセス火華",
-              "userPreferred": "Princess Hibana"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b130783-10kVdsVrwpuO.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b130783-10kVdsVrwpuO.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 118806,
-              "name": {
-                "full": "Lynn",
-                "native": null,
-                "userPreferred": "Lynn"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118806-2aFjOHv08Iwm.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118806-2aFjOHv08Iwm.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 130785,
             "name": {
               "full": "Leonard Burns",
@@ -2687,36 +2657,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 130853,
-            "name": {
-              "full": "Conehead",
-              "native": "コーンヘッド",
-              "userPreferred": "Conehead"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b130853-F8JyxF46RimU.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b130853-F8JyxF46RimU.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 106141,
-              "name": {
-                "full": "Ryou Sugisaki",
-                "native": "杉崎亮",
-                "userPreferred": "Ryou Sugisaki"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106141-R83sRuA84w7s.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106141-R83sRuA84w7s.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 130862,
             "name": {
               "full": "Viktor Licht",
@@ -2740,49 +2680,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95278-IrUPhIvJCsF9.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95278-IrUPhIvJCsF9.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
-            "id": 135385,
-            "name": {
-              "full": "Joker",
-              "native": "ジョーカー",
-              "userPreferred": "Joker"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b135385-gfcFoxReUVzq.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b135385-gfcFoxReUVzq.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 95591,
-              "name": {
-                "full": "Kenjirou Tsuda",
-                "native": "津田健次郎",
-                "userPreferred": "Kenjirou Tsuda"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95591-WQGdD3ubbeoq.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95591-WQGdD3ubbeoq.jpg"
-              }
-            },
-            {
-              "id": 107018,
-              "name": {
-                "full": "Tasuku Hatanaka",
-                "native": "畠中祐",
-                "userPreferred": "Tasuku Hatanaka"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n107018-UwRPnTdllbPT.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n107018-UwRPnTdllbPT.png"
               }
             }
           ]
@@ -3026,6 +2923,96 @@
               }
             }
           ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 171891,
+            "name": {
+              "full": "Inca Kasugatani",
+              "native": "春日谷因果",
+              "userPreferred": "Inca Kasugatani"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b171891-mCzjOeY9726p.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b171891-mCzjOeY9726p.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 126579,
+              "name": {
+                "full": "Miyuri Shimabukuro",
+                "native": "島袋美由利",
+                "userPreferred": "Miyuri Shimabukuro"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n126579-aYXUMZi7ozKD.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n126579-aYXUMZi7ozKD.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 171892,
+            "name": {
+              "full": "Onyango",
+              "native": "オニャンゴ",
+              "userPreferred": "Onyango"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b171892-3mvcgGC4t8Mr.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b171892-3mvcgGC4t8Mr.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 100317,
+              "name": {
+                "full": "Katsuhisa Houki",
+                "native": "宝亀克寿",
+                "userPreferred": "Katsuhisa Houki"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100317-8qR7ph0AKfXu.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n100317-8qR7ph0AKfXu.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 171893,
+            "name": {
+              "full": "Gustav Honda",
+              "native": "グスタフ本田",
+              "userPreferred": "Gustav Honda"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b171893-8pnS14My6LAB.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b171893-8pnS14My6LAB.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 100427,
+              "name": {
+                "full": "Takaya Hashi",
+                "native": "土師孝也",
+                "userPreferred": "Takaya Hashi"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100427-rXj5mx6gGNfH.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n100427-rXj5mx6gGNfH.png"
+              }
+            }
+          ]
         }
       ]
     },
@@ -3107,7 +3094,7 @@
   "149028": {
     "id": 149028,
     "idMal": 51817,
-    "updatedAt": 1796522567,
+    "updatedAt": 1796558615,
     "title": {
       "romaji": "Watashi no Yuri wa Oshigoto desu!",
       "english": "Yuri Is My Job!",
@@ -3152,7 +3139,7 @@
       "Любить девушек — моя работа!"
     ],
     "averageScore": 65,
-    "popularity": 27934,
+    "popularity": 27941,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3168,12 +3155,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Female Protagonist",
+        "name": "Primarily Female Cast",
         "rank": 94,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Female Cast",
+        "name": "Female Protagonist",
         "rank": 94,
         "isMediaSpoiler": false
       },
@@ -3188,17 +3175,17 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Restaurant",
-        "rank": 79,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Bullying",
         "rank": 79,
         "isMediaSpoiler": true
       },
       {
         "name": "LGBTQ+ Themes",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Restaurant",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -4088,7 +4075,7 @@
   "149073": {
     "id": 149073,
     "idMal": 51781,
-    "updatedAt": 1796520956,
+    "updatedAt": 1796569228,
     "title": {
       "romaji": "Boku no Hero Academia 5 (ONA)",
       "english": "My Hero Academia Season 5 OVA",
@@ -4133,7 +4120,7 @@
       "My Hero Academia: Laugh! As if you are in hell "
     ],
     "averageScore": 68,
-    "popularity": 21880,
+    "popularity": 21890,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5097,7 +5084,7 @@
   "149874": {
     "id": 149874,
     "idMal": 51923,
-    "updatedAt": 1796522606,
+    "updatedAt": 1796555002,
     "title": {
       "romaji": "Warau Arsnotoria Sun!",
       "english": "Smile of the Arsnotoria the Animation",
@@ -5134,7 +5121,7 @@
     ],
     "synonyms": [],
     "averageScore": 55,
-    "popularity": 12900,
+    "popularity": 12898,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -5993,7 +5980,7 @@
   "149071": {
     "id": 149071,
     "idMal": null,
-    "updatedAt": 1796486542,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "Fanren Xiu Xian Zhuan: Zai Bie Tiannan",
       "english": null,
@@ -6034,7 +6021,7 @@
       "คัมภีร์วิถีเซียน ภาคอำลาแผ่นดินเทียนหนานอีกหน"
     ],
     "averageScore": 74,
-    "popularity": 764,
+    "popularity": 765,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6402,7 +6389,7 @@
   "149326": {
     "id": 149326,
     "idMal": 51837,
-    "updatedAt": 1796518993,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Saikin Yatotta Maid ga Ayashii",
       "english": "The Maid I Hired Recently is Mysterious",
@@ -6444,7 +6431,7 @@
       "新來的女傭有點怪"
     ],
     "averageScore": 63,
-    "popularity": 50580,
+    "popularity": 50586,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6480,22 +6467,22 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Female Protagonist",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Ojou-sama",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Shounen",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
+        "name": "Female Protagonist",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Tsundere",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Ojou-sama",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -6734,7 +6721,7 @@
   "149799": {
     "id": 149799,
     "idMal": null,
-    "updatedAt": 1796429057,
+    "updatedAt": 1796569244,
     "title": {
       "romaji": "Douluo Dalu: Fenghuo Buxi",
       "english": null,
@@ -6870,7 +6857,7 @@
   "149098": {
     "id": 149098,
     "idMal": null,
-    "updatedAt": 1796500981,
+    "updatedAt": 1796552772,
     "title": {
       "romaji": "Mahoutsukai Reimeiki × Machikado Mazoku 2-Choume Collab Mini Anime",
       "english": null,
@@ -6908,7 +6895,7 @@
       "The Dawn of the Witch x The Demon Girl Next Door"
     ],
     "averageScore": 51,
-    "popularity": 428,
+    "popularity": 429,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7198,7 +7185,7 @@
   "149974": {
     "id": 149974,
     "idMal": 51842,
-    "updatedAt": 1796497370,
+    "updatedAt": 1796552715,
     "title": {
       "romaji": "Seven Count",
       "english": null,
@@ -7237,7 +7224,7 @@
       "Million Live!: Anime Prologue Image MV - Seven Count"
     ],
     "averageScore": 63,
-    "popularity": 413,
+    "popularity": 414,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -8681,7 +8668,7 @@
   "149915": {
     "id": 149915,
     "idMal": 53684,
-    "updatedAt": 1795256909,
+    "updatedAt": 1796552718,
     "title": {
       "romaji": "Mondainai Tripper!",
       "english": null,
@@ -9784,7 +9771,7 @@
   "149095": {
     "id": 149095,
     "idMal": 51860,
-    "updatedAt": 1796034454,
+    "updatedAt": 1796552772,
     "title": {
       "romaji": "Jidao Long Shen",
       "english": null,
@@ -9823,7 +9810,7 @@
       "Rise of the dragon"
     ],
     "averageScore": 59,
-    "popularity": 361,
+    "popularity": 362,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -10298,7 +10285,7 @@
   "149498": {
     "id": 149498,
     "idMal": 51821,
-    "updatedAt": 1795512667,
+    "updatedAt": 1796552747,
     "title": {
       "romaji": "Shu Ling Ji 3",
       "english": null,
@@ -10335,7 +10322,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 95,
+    "popularity": 96,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10543,7 +10530,7 @@
   "149810": {
     "id": 149810,
     "idMal": 51863,
-    "updatedAt": 1795468701,
+    "updatedAt": 1796552724,
     "title": {
       "romaji": "Shishang Zui Qiang Nan Zhujue",
       "english": null,
@@ -10579,7 +10566,7 @@
     ],
     "synonyms": [],
     "averageScore": 56,
-    "popularity": 319,
+    "popularity": 320,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",

@@ -2,7 +2,7 @@
   "155011": {
     "id": 155011,
     "idMal": 52976,
-    "updatedAt": 1796511804,
+    "updatedAt": 1796569209,
     "title": {
       "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION",
       "english": "Berserk: The Golden Age Arc - Memorial Edition",
@@ -45,7 +45,7 @@
       "Berserk : L'Âge d'or - Memorial Edition"
     ],
     "averageScore": 77,
-    "popularity": 19762,
+    "popularity": 19769,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -66,17 +66,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "War",
-        "rank": 82,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Swordplay",
-        "rank": 82,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Gore",
         "rank": 82,
         "isMediaSpoiler": false
       },
@@ -86,12 +76,22 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Male Protagonist",
-        "rank": 80,
+        "name": "Gore",
+        "rank": 82,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "War",
+        "rank": 82,
         "isMediaSpoiler": false
       },
       {
         "name": "Military",
+        "rank": 80,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Male Protagonist",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -111,12 +111,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Medieval",
+        "name": "Class Struggle",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Class Struggle",
+        "name": "Medieval",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -146,17 +146,17 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Tomboy",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Tsundere",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
         "name": "Tanned Skin",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Tomboy",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -527,6 +527,36 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95720-enxx6kZKuwGi.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95720-enxx6kZKuwGi.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 602,
+            "name": {
+              "full": "Gambino",
+              "native": "ガンビーノ",
+              "userPreferred": "Gambino"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b602-lT45wT5DfIPe.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b602-lT45wT5DfIPe.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 290090,
+              "name": {
+                "full": "Yasunobu Iwata",
+                "native": "岩田安宣",
+                "userPreferred": "Yasunobu Iwata"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n290090-YPTlTEuetF3J.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n290090-YPTlTEuetF3J.png"
               }
             }
           ]
@@ -1010,36 +1040,6 @@
               }
             }
           ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
-            "id": 602,
-            "name": {
-              "full": "Gambino",
-              "native": "ガンビーノ",
-              "userPreferred": "Gambino"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b602-lT45wT5DfIPe.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b602-lT45wT5DfIPe.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 290090,
-              "name": {
-                "full": "Yasunobu Iwata",
-                "native": "岩田安宣",
-                "userPreferred": "Yasunobu Iwata"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n290090-YPTlTEuetF3J.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n290090-YPTlTEuetF3J.png"
-              }
-            }
-          ]
         }
       ]
     },
@@ -1132,7 +1132,7 @@
   "155202": {
     "id": 155202,
     "idMal": 53213,
-    "updatedAt": 1796529811,
+    "updatedAt": 1796565357,
     "title": {
       "romaji": "REVENGER",
       "english": "Revenger",
@@ -1170,7 +1170,7 @@
       "リベンジャー"
     ],
     "averageScore": 65,
-    "popularity": 35555,
+    "popularity": 35568,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -1201,14 +1201,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Samurai",
-        "rank": 80,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Tragedy",
         "rank": 80,
         "isMediaSpoiler": true
+      },
+      {
+        "name": "Samurai",
+        "rank": 80,
+        "isMediaSpoiler": false
       },
       {
         "name": "Primarily Adult Cast",
@@ -1261,12 +1261,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Anachronism",
+        "name": "Archery",
         "rank": 50,
         "isMediaSpoiler": false
       },
       {
-        "name": "Archery",
+        "name": "Anachronism",
         "rank": 50,
         "isMediaSpoiler": false
       },
@@ -1291,14 +1291,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Suicide",
-        "rank": 26,
-        "isMediaSpoiler": true
-      },
-      {
         "name": "Tsundere",
         "rank": 26,
         "isMediaSpoiler": false
+      },
+      {
+        "name": "Suicide",
+        "rank": 26,
+        "isMediaSpoiler": true
       },
       {
         "name": "Boys' Love",
@@ -2095,7 +2095,7 @@
   "155227": {
     "id": 155227,
     "idMal": 53223,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796558615,
     "title": {
       "romaji": "Kingdom 5th Season",
       "english": "Kingdom Season 5",
@@ -2134,7 +2134,7 @@
       "Царство 5"
     ],
     "averageScore": 85,
-    "popularity": 16365,
+    "popularity": 16373,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2165,12 +2165,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Foreign",
+        "name": "Ensemble Cast",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Ensemble Cast",
+        "name": "Foreign",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -2200,7 +2200,12 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Torture",
+        "name": "Tragedy",
+        "rank": 20,
+        "isMediaSpoiler": true
+      },
+      {
+        "name": "Gore",
         "rank": 20,
         "isMediaSpoiler": true
       },
@@ -2210,12 +2215,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Tragedy",
-        "rank": 20,
-        "isMediaSpoiler": true
-      },
-      {
-        "name": "Gore",
+        "name": "Torture",
         "rank": 20,
         "isMediaSpoiler": true
       }
@@ -2939,7 +2939,7 @@
   "155645": {
     "id": 155645,
     "idMal": 54829,
-    "updatedAt": 1796515480,
+    "updatedAt": 1796555002,
     "title": {
       "romaji": "Urusei Yatsura (2022) 2nd Season",
       "english": "Urusei Yatsura (2022) Seasons 3 & 4",
@@ -2984,7 +2984,7 @@
       "Urusei Yatsura (2022) Seasons 3+4"
     ],
     "averageScore": 77,
-    "popularity": 22448,
+    "popularity": 22455,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3035,17 +3035,17 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Urban Fantasy",
-        "rank": 73,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Male Protagonist",
         "rank": 73,
         "isMediaSpoiler": false
       },
       {
         "name": "Female Protagonist",
+        "rank": 73,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Urban Fantasy",
         "rank": 73,
         "isMediaSpoiler": false
       },
@@ -3060,12 +3060,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Love Triangle",
+        "name": "Super Power",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Super Power",
+        "name": "Love Triangle",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -3075,14 +3075,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Femboy",
-        "rank": 46,
-        "isMediaSpoiler": true
-      },
-      {
         "name": "Tsundere",
         "rank": 46,
         "isMediaSpoiler": false
+      },
+      {
+        "name": "Femboy",
+        "rank": 46,
+        "isMediaSpoiler": true
       },
       {
         "name": "Time Manipulation",
@@ -3894,7 +3894,7 @@
   "155838": {
     "id": 155838,
     "idMal": 53397,
-    "updatedAt": 1796529811,
+    "updatedAt": 1796569235,
     "title": {
       "romaji": "Tsuyokute New Saga",
       "english": "New Saga",
@@ -3933,7 +3933,7 @@
       "พลิกตำนานวีรชน นิวซาก้า"
     ],
     "averageScore": 65,
-    "popularity": 39849,
+    "popularity": 39874,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3969,22 +3969,22 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Dragons",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Heterosexual",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Magic",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
+        "name": "Dragons",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Elf",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Heterosexual",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -4514,7 +4514,7 @@
   "155908": {
     "id": 155908,
     "idMal": 53410,
-    "updatedAt": 1796533362,
+    "updatedAt": 1796569234,
     "title": {
       "romaji": "Yuru Camp△ SEASON 3",
       "english": "Laid-Back Camp Season 3",
@@ -4554,7 +4554,7 @@
       "搖曳露營△ (第三季)"
     ],
     "averageScore": 80,
-    "popularity": 38186,
+    "popularity": 38202,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4615,12 +4615,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Teen Cast",
+        "name": "Educational",
         "rank": 62,
         "isMediaSpoiler": false
       },
       {
-        "name": "Educational",
+        "name": "Primarily Teen Cast",
         "rank": 62,
         "isMediaSpoiler": false
       },
@@ -4729,36 +4729,6 @@
     },
     "characters": {
       "edges": [
-        {
-          "role": "MAIN",
-          "node": {
-            "id": 124576,
-            "name": {
-              "full": "Nadeshiko Kagamihara",
-              "native": "各務原なでしこ",
-              "userPreferred": "Nadeshiko Kagamihara"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b124576-daumBIJ4lOwq.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b124576-daumBIJ4lOwq.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 116543,
-              "name": {
-                "full": "Yumiri Hanamori",
-                "native": "花守ゆみり",
-                "userPreferred": "Yumiri Hanamori"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n116543-ugu1HZWiQkqi.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116543-ugu1HZWiQkqi.jpg"
-              }
-            }
-          ]
-        },
         {
           "role": "MAIN",
           "node": {
@@ -4905,6 +4875,36 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119331-5dPuMCxu4RWf.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119331-5dPuMCxu4RWf.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 124576,
+            "name": {
+              "full": "Nadeshiko Kagamihara",
+              "native": "各務原なでしこ",
+              "userPreferred": "Nadeshiko Kagamihara"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b124576-daumBIJ4lOwq.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b124576-daumBIJ4lOwq.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 116543,
+              "name": {
+                "full": "Yumiri Hanamori",
+                "native": "花守ゆみり",
+                "userPreferred": "Yumiri Hanamori"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n116543-ugu1HZWiQkqi.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116543-ugu1HZWiQkqi.jpg"
               }
             }
           ]
@@ -5533,7 +5533,7 @@
   "155168": {
     "id": 155168,
     "idMal": 53200,
-    "updatedAt": 1796533216,
+    "updatedAt": 1796569219,
     "title": {
       "romaji": "Hataraku Maou-sama!! 2nd Season",
       "english": "The Devil is a Part-Timer! Season 2 Part 2",
@@ -5575,7 +5575,7 @@
       "The Devil is a Part-Timer! Season 3"
     ],
     "averageScore": 67,
-    "popularity": 61900,
+    "popularity": 61923,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5616,12 +5616,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Tsundere",
+        "name": "Magic",
         "rank": 68,
         "isMediaSpoiler": false
       },
       {
-        "name": "Magic",
+        "name": "Tsundere",
         "rank": 68,
         "isMediaSpoiler": false
       },
@@ -5724,6 +5724,126 @@
         {
           "role": "MAIN",
           "node": {
+            "id": 70735,
+            "name": {
+              "full": "Emilia Justina",
+              "native": "エミリア・ユスティーナ",
+              "userPreferred": "Emilia Justina"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70735-DmmbHRLKpS0E.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b70735-DmmbHRLKpS0E.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 102263,
+              "name": {
+                "full": "Youko Hikasa",
+                "native": "日笠陽子",
+                "userPreferred": "Youko Hikasa"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102263-aaPZtNXVUljW.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102263-aaPZtNXVUljW.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 288409,
+            "name": {
+              "full": "Acieth Alla",
+              "native": "アシエス・アーラ",
+              "userPreferred": "Acieth Alla"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b288409-yRvoDQe5vnIH.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b288409-yRvoDQe5vnIH.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 119812,
+              "name": {
+                "full": "Madoka Asahina",
+                "native": "朝日奈丸佳",
+                "userPreferred": "Madoka Asahina"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119812-tDb8CxZflGRk.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119812-tDb8CxZflGRk.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 70737,
+            "name": {
+              "full": "Alciel",
+              "native": "アルシエル",
+              "userPreferred": "Alciel"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b70737-lDeBmECttJCK.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 96154,
+              "name": {
+                "full": "Yuuki Ono",
+                "native": "小野友樹",
+                "userPreferred": "Yuuki Ono"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96154-B8GAO9wm1Fbd.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96154-B8GAO9wm1Fbd.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 83105,
+            "name": {
+              "full": "Crestia Bell",
+              "native": "クレスティア・ベル",
+              "userPreferred": "Crestia Bell"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b83105-NoBGyXWCvlW2.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b83105-NoBGyXWCvlW2.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95762,
+              "name": {
+                "full": "Kanae Itou",
+                "native": "伊藤かな恵",
+                "userPreferred": "Kanae Itou"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95762-qhWmwni3TT6Y.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95762-qhWmwni3TT6Y.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
             "id": 70733,
             "name": {
               "full": "Satan Jacob",
@@ -5767,36 +5887,6 @@
         {
           "role": "MAIN",
           "node": {
-            "id": 70735,
-            "name": {
-              "full": "Emilia Justina",
-              "native": "エミリア・ユスティーナ",
-              "userPreferred": "Emilia Justina"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70735-DmmbHRLKpS0E.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b70735-DmmbHRLKpS0E.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 102263,
-              "name": {
-                "full": "Youko Hikasa",
-                "native": "日笠陽子",
-                "userPreferred": "Youko Hikasa"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n102263-aaPZtNXVUljW.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n102263-aaPZtNXVUljW.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
             "id": 70739,
             "name": {
               "full": "Chiho Sasaki",
@@ -5820,96 +5910,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106184-rFA0sHFJrbk4.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106184-rFA0sHFJrbk4.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
-            "id": 288409,
-            "name": {
-              "full": "Acieth Alla",
-              "native": "アシエス・アーラ",
-              "userPreferred": "Acieth Alla"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b288409-yRvoDQe5vnIH.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b288409-yRvoDQe5vnIH.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 119812,
-              "name": {
-                "full": "Madoka Asahina",
-                "native": "朝日奈丸佳",
-                "userPreferred": "Madoka Asahina"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119812-tDb8CxZflGRk.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119812-tDb8CxZflGRk.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
-            "id": 158748,
-            "name": {
-              "full": "Alas Ramus",
-              "native": "アラス・ラムス",
-              "userPreferred": "Alas Ramus"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158748-fZ530q2Fc2Ur.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b158748-fZ530q2Fc2Ur.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 119822,
-              "name": {
-                "full": "Hina Kino",
-                "native": "木野日菜",
-                "userPreferred": "Hina Kino"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/24822-ry2jbsM1CjQa.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/24822-ry2jbsM1CjQa.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
-            "id": 70737,
-            "name": {
-              "full": "Alciel",
-              "native": "アルシエル",
-              "userPreferred": "Alciel"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b70737-lDeBmECttJCK.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b70737-lDeBmECttJCK.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 96154,
-              "name": {
-                "full": "Yuuki Ono",
-                "native": "小野友樹",
-                "userPreferred": "Yuuki Ono"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96154-B8GAO9wm1Fbd.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96154-B8GAO9wm1Fbd.jpg"
               }
             }
           ]
@@ -5947,29 +5947,29 @@
         {
           "role": "MAIN",
           "node": {
-            "id": 83105,
+            "id": 158748,
             "name": {
-              "full": "Crestia Bell",
-              "native": "クレスティア・ベル",
-              "userPreferred": "Crestia Bell"
+              "full": "Alas Ramus",
+              "native": "アラス・ラムス",
+              "userPreferred": "Alas Ramus"
             },
             "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b83105-NoBGyXWCvlW2.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b83105-NoBGyXWCvlW2.jpg"
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b158748-fZ530q2Fc2Ur.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b158748-fZ530q2Fc2Ur.png"
             }
           },
           "voiceActors": [
             {
-              "id": 95762,
+              "id": 119822,
               "name": {
-                "full": "Kanae Itou",
-                "native": "伊藤かな恵",
-                "userPreferred": "Kanae Itou"
+                "full": "Hina Kino",
+                "native": "木野日菜",
+                "userPreferred": "Hina Kino"
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95762-qhWmwni3TT6Y.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95762-qhWmwni3TT6Y.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/24822-ry2jbsM1CjQa.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/24822-ry2jbsM1CjQa.jpg"
               }
             }
           ]
@@ -6486,7 +6486,7 @@
   "155723": {
     "id": 155723,
     "idMal": null,
-    "updatedAt": 1796533309,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "Wushen Zhuzai: Da Wei Pian",
       "english": null,
@@ -6523,7 +6523,7 @@
     ],
     "synonyms": [],
     "averageScore": 69,
-    "popularity": 624,
+    "popularity": 626,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6549,7 +6549,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1797127200,
-      "timeUntilAiring": 591448,
+      "timeUntilAiring": 556991,
       "episode": 435
     },
     "relations": {
@@ -6578,7 +6578,7 @@
   "155730": {
     "id": 155730,
     "idMal": 53379,
-    "updatedAt": 1796529708,
+    "updatedAt": 1796569233,
     "title": {
       "romaji": "Uchi no Kaisha no Chiisai Senpai no Hanashi",
       "english": "My Tiny Senpai",
@@ -6623,7 +6623,7 @@
       "МОЯ НЕВЫСОКАЯ КОЛЛЕГА"
     ],
     "averageScore": 67,
-    "popularity": 55354,
+    "popularity": 55376,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -6664,12 +6664,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Chibi",
+        "name": "Nekomimi",
         "rank": 57,
         "isMediaSpoiler": false
       },
       {
-        "name": "Nekomimi",
+        "name": "Chibi",
         "rank": 57,
         "isMediaSpoiler": false
       },
@@ -7369,7 +7369,7 @@
   "155890": {
     "id": 155890,
     "idMal": 53407,
-    "updatedAt": 1796529811,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Bartender: Kami no Glass",
       "english": "BARTENDER Glass of God",
@@ -7409,7 +7409,7 @@
       "Бармен: божественный стакан"
     ],
     "averageScore": 73,
-    "popularity": 52724,
+    "popularity": 52734,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -7942,7 +7942,7 @@
   "155015": {
     "id": 155015,
     "idMal": 53150,
-    "updatedAt": 1796482859,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "ONIMUSHA",
       "english": "Onimusha",
@@ -7979,7 +7979,7 @@
     ],
     "synonyms": [],
     "averageScore": 63,
-    "popularity": 6752,
+    "popularity": 6753,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -7995,12 +7995,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Male Protagonist",
+        "name": "Demons",
         "rank": 75,
         "isMediaSpoiler": false
       },
       {
-        "name": "Demons",
+        "name": "Male Protagonist",
         "rank": 75,
         "isMediaSpoiler": false
       },
@@ -8364,7 +8364,7 @@
   "155963": {
     "id": 155963,
     "idMal": 53421,
-    "updatedAt": 1796533250,
+    "updatedAt": 1796569243,
     "title": {
       "romaji": "Dosanko Gal wa Namara Menkoi",
       "english": "Hokkaido Gals Are Super Adorable!",
@@ -8410,7 +8410,7 @@
       "غارو هوكّاديو ظريفات جدّاً"
     ],
     "averageScore": 70,
-    "popularity": 95901,
+    "popularity": 95936,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8481,17 +8481,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Food",
+        "rank": 40,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Tanned Skin",
         "rank": 40,
         "isMediaSpoiler": false
       },
       {
         "name": "Tomboy",
-        "rank": 40,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Food",
         "rank": 40,
         "isMediaSpoiler": false
       }
@@ -8891,6 +8891,96 @@
         {
           "role": "SUPPORTING",
           "node": {
+            "id": 326245,
+            "name": {
+              "full": "Sensei",
+              "native": "先生",
+              "userPreferred": "Sensei"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b326245-moRa7hIvQZHx.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b326245-moRa7hIvQZHx.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 191128,
+              "name": {
+                "full": "Hiroya Egashira",
+                "native": "江頭宏哉",
+                "userPreferred": "Hiroya Egashira"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n191128-Cb0ipmIDrI7E.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n191128-Cb0ipmIDrI7E.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 326246,
+            "name": {
+              "full": "Gakusei B",
+              "native": "学生B",
+              "userPreferred": "Gakusei B"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 128506,
+              "name": {
+                "full": "Chiko Mizumori",
+                "native": "水森ちこ",
+                "userPreferred": "Chiko Mizumori"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n128506-jiQh9n8ARo0H.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128506-jiQh9n8ARo0H.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 326251,
+            "name": {
+              "full": "Taxi no Untenshu",
+              "native": "タクシーの運転手",
+              "userPreferred": "Taxi no Untenshu"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b326251-DM2xLP6uze3p.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b326251-DM2xLP6uze3p.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 302005,
+              "name": {
+                "full": "Daiki Mukouyama",
+                "native": "向山太規",
+                "userPreferred": "Daiki Mukouyama"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n302005-ArHEqiBe3jx2.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n302005-ArHEqiBe3jx2.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
             "id": 332569,
             "name": {
               "full": "Misa Toguchi",
@@ -9011,66 +9101,6 @@
         {
           "role": "BACKGROUND",
           "node": {
-            "id": 326245,
-            "name": {
-              "full": "Sensei",
-              "native": "先生",
-              "userPreferred": "Sensei"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b326245-moRa7hIvQZHx.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b326245-moRa7hIvQZHx.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 191128,
-              "name": {
-                "full": "Hiroya Egashira",
-                "native": "江頭宏哉",
-                "userPreferred": "Hiroya Egashira"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n191128-Cb0ipmIDrI7E.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n191128-Cb0ipmIDrI7E.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
-            "id": 326246,
-            "name": {
-              "full": "Gakusei B",
-              "native": "学生B",
-              "userPreferred": "Gakusei B"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/default.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 128506,
-              "name": {
-                "full": "Chiko Mizumori",
-                "native": "水森ちこ",
-                "userPreferred": "Chiko Mizumori"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n128506-jiQh9n8ARo0H.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n128506-jiQh9n8ARo0H.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
             "id": 326247,
             "name": {
               "full": "Gakusei C",
@@ -9170,36 +9200,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n303878-Tlk0NLPNXu9U.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n303878-Tlk0NLPNXu9U.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
-            "id": 326251,
-            "name": {
-              "full": "Taxi no Untenshu",
-              "native": "タクシーの運転手",
-              "userPreferred": "Taxi no Untenshu"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b326251-DM2xLP6uze3p.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b326251-DM2xLP6uze3p.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 302005,
-              "name": {
-                "full": "Daiki Mukouyama",
-                "native": "向山太規",
-                "userPreferred": "Daiki Mukouyama"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n302005-ArHEqiBe3jx2.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n302005-ArHEqiBe3jx2.jpg"
               }
             }
           ]
@@ -9374,7 +9374,7 @@
   "155211": {
     "id": 155211,
     "idMal": 53111,
-    "updatedAt": 1796533222,
+    "updatedAt": 1796558437,
     "title": {
       "romaji": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Yakusai-hen",
       "english": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
@@ -9420,7 +9420,7 @@
       "ダンまちⅣ"
     ],
     "averageScore": 82,
-    "popularity": 102635,
+    "popularity": 102680,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9511,12 +9511,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Mermaid",
+        "name": "Female Protagonist",
         "rank": 50,
         "isMediaSpoiler": false
       },
       {
-        "name": "Female Protagonist",
+        "name": "Mermaid",
         "rank": 50,
         "isMediaSpoiler": false
       },
@@ -10473,7 +10473,7 @@
   "155502": {
     "id": 155502,
     "idMal": 53287,
-    "updatedAt": 1796518993,
+    "updatedAt": 1796565357,
     "title": {
       "romaji": "Love Live! Superstar!! 3rd Season",
       "english": "Love Live! Superstar!! Season 3",
@@ -10510,7 +10510,7 @@
     ],
     "synonyms": [],
     "averageScore": 78,
-    "popularity": 9914,
+    "popularity": 9922,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -10521,12 +10521,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Dancing",
+        "name": "School Club",
         "rank": 96,
         "isMediaSpoiler": false
       },
       {
-        "name": "School Club",
+        "name": "Dancing",
         "rank": 96,
         "isMediaSpoiler": false
       },
@@ -11046,7 +11046,7 @@
   "155418": {
     "id": 155418,
     "idMal": 53263,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796569258,
     "title": {
       "romaji": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
       "english": "The Great Cleric",
@@ -11092,7 +11092,7 @@
       "O Grande Clérigo"
     ],
     "averageScore": 70,
-    "popularity": 56439,
+    "popularity": 56465,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -11183,7 +11183,7 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Medieval",
+        "name": "Swordplay",
         "rank": 20,
         "isMediaSpoiler": false
       },
@@ -11193,7 +11193,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Swordplay",
+        "name": "Medieval",
         "rank": 20,
         "isMediaSpoiler": false
       }
@@ -11627,7 +11627,7 @@
   "155783": {
     "id": 155783,
     "idMal": 53393,
-    "updatedAt": 1796533241,
+    "updatedAt": 1796569212,
     "title": {
       "romaji": "Tengoku Daimakyou",
       "english": "Tengoku Daimakyo",
@@ -11670,7 +11670,7 @@
       "ถ้ำปีศาจแดนสวรรค์"
     ],
     "averageScore": 81,
-    "popularity": 220016,
+    "popularity": 220121,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -11701,14 +11701,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Travel",
-        "rank": 86,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Tragedy",
         "rank": 86,
         "isMediaSpoiler": true
+      },
+      {
+        "name": "Travel",
+        "rank": 86,
+        "isMediaSpoiler": false
       },
       {
         "name": "Body Swapping",
@@ -11726,6 +11726,11 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Super Power",
+        "rank": 73,
+        "isMediaSpoiler": true
+      },
+      {
         "name": "Gender Bending",
         "rank": 73,
         "isMediaSpoiler": true
@@ -11734,11 +11739,6 @@
         "name": "Orphan",
         "rank": 73,
         "isMediaSpoiler": false
-      },
-      {
-        "name": "Super Power",
-        "rank": 73,
-        "isMediaSpoiler": true
       },
       {
         "name": "Gore",
@@ -11801,9 +11801,9 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Suicide",
+        "name": "Female Protagonist",
         "rank": 52,
-        "isMediaSpoiler": true
+        "isMediaSpoiler": false
       },
       {
         "name": "Heterosexual",
@@ -11811,9 +11811,9 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Female Protagonist",
+        "name": "Suicide",
         "rank": 52,
-        "isMediaSpoiler": false
+        "isMediaSpoiler": true
       },
       {
         "name": "Cyberpunk",
@@ -12198,49 +12198,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 289853,
-            "name": {
-              "full": "Teruhiko Sawatari",
-              "native": "猿渡照彦",
-              "userPreferred": "Teruhiko Sawatari"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b289853-9QGxbPCVvG2x.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b289853-9QGxbPCVvG2x.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 105267,
-              "name": {
-                "full": "Tadashi Mutou",
-                "native": "武藤正史",
-                "userPreferred": "Tadashi Mutou"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105267-7sgi6sXCqmn8.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105267-7sgi6sXCqmn8.png"
-              }
-            },
-            {
-              "id": 95146,
-              "name": {
-                "full": "Akio Ootsuka",
-                "native": "大塚明夫",
-                "userPreferred": "Akio Ootsuka"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95146-T6IEmqXW3xUN.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95146-T6IEmqXW3xUN.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 289854,
             "name": {
               "full": "Miina",
@@ -12391,36 +12348,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 306075,
-            "name": {
-              "full": "Totori",
-              "native": "取鳥",
-              "userPreferred": "Totori"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b306075-7GfWiJn2A5Zm.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b306075-7GfWiJn2A5Zm.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 149680,
-              "name": {
-                "full": "Misato Matsuoka",
-                "native": "松岡美里",
-                "userPreferred": "Misato Matsuoka"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n149680-3Rfw8Ji2wyHo.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n149680-3Rfw8Ji2wyHo.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 306076,
             "name": {
               "full": "Mizuhashi",
@@ -12444,36 +12371,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106524-FWBNKwX1Pdjb.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106524-FWBNKwX1Pdjb.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
-            "id": 306079,
-            "name": {
-              "full": "Ran Kawashima",
-              "native": "川島蘭",
-              "userPreferred": "Ran Kawashima"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b306079-ZvAiBQjcB0vb.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b306079-ZvAiBQjcB0vb.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 161090,
-              "name": {
-                "full": "Kanon Amane",
-                "native": "天希かのん",
-                "userPreferred": "Kanon Amane"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n161090-ZbTGSo6kZHEo.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n161090-ZbTGSo6kZHEo.jpg"
               }
             }
           ]
@@ -12541,6 +12438,49 @@
         {
           "role": "SUPPORTING",
           "node": {
+            "id": 289853,
+            "name": {
+              "full": "Teruhiko Sawatari",
+              "native": "猿渡照彦",
+              "userPreferred": "Teruhiko Sawatari"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b289853-9QGxbPCVvG2x.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b289853-9QGxbPCVvG2x.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 105267,
+              "name": {
+                "full": "Tadashi Mutou",
+                "native": "武藤正史",
+                "userPreferred": "Tadashi Mutou"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105267-7sgi6sXCqmn8.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105267-7sgi6sXCqmn8.png"
+              }
+            },
+            {
+              "id": 95146,
+              "name": {
+                "full": "Akio Ootsuka",
+                "native": "大塚明夫",
+                "userPreferred": "Akio Ootsuka"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95146-T6IEmqXW3xUN.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95146-T6IEmqXW3xUN.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
             "id": 300134,
             "name": {
               "full": "Ouma",
@@ -12594,6 +12534,66 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n142985-Ex6L1L3fsrqn.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n142985-Ex6L1L3fsrqn.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 306075,
+            "name": {
+              "full": "Totori",
+              "native": "取鳥",
+              "userPreferred": "Totori"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b306075-7GfWiJn2A5Zm.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b306075-7GfWiJn2A5Zm.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 149680,
+              "name": {
+                "full": "Misato Matsuoka",
+                "native": "松岡美里",
+                "userPreferred": "Misato Matsuoka"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n149680-3Rfw8Ji2wyHo.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n149680-3Rfw8Ji2wyHo.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 306079,
+            "name": {
+              "full": "Ran Kawashima",
+              "native": "川島蘭",
+              "userPreferred": "Ran Kawashima"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b306079-ZvAiBQjcB0vb.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b306079-ZvAiBQjcB0vb.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 161090,
+              "name": {
+                "full": "Kanon Amane",
+                "native": "天希かのん",
+                "userPreferred": "Kanon Amane"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n161090-ZbTGSo6kZHEo.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n161090-ZbTGSo6kZHEo.jpg"
               }
             }
           ]
@@ -12665,7 +12665,7 @@
   "155907": {
     "id": 155907,
     "idMal": 53411,
-    "updatedAt": 1796533287,
+    "updatedAt": 1796569232,
     "title": {
       "romaji": "Buddy Daddies",
       "english": "Buddy Daddies",
@@ -12707,7 +12707,7 @@
       "Напарники-папаши"
     ],
     "averageScore": 80,
-    "popularity": 132052,
+    "popularity": 132093,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -12728,12 +12728,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Adoption",
+        "name": "Assassins",
         "rank": 89,
         "isMediaSpoiler": false
       },
       {
-        "name": "Assassins",
+        "name": "Adoption",
         "rank": 89,
         "isMediaSpoiler": false
       },
@@ -12753,12 +12753,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Guns",
+        "name": "Work",
         "rank": 75,
         "isMediaSpoiler": false
       },
       {
-        "name": "Work",
+        "name": "Guns",
         "rank": 75,
         "isMediaSpoiler": false
       },
@@ -12778,12 +12778,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Espionage",
+        "name": "Mafia",
         "rank": 70,
         "isMediaSpoiler": false
       },
       {
-        "name": "Mafia",
+        "name": "Espionage",
         "rank": 70,
         "isMediaSpoiler": false
       },
@@ -13210,36 +13210,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 297230,
-            "name": {
-              "full": "Shigeki Suwa",
-              "native": "諏訪重毅",
-              "userPreferred": "Shigeki Suwa"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b297230-2YcwJiIsoNOE.jpg",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b297230-2YcwJiIsoNOE.jpg"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 105987,
-              "name": {
-                "full": "Shinshuu Fuji",
-                "native": "藤真秀",
-                "userPreferred": "Shinshuu Fuji"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105987-1hmhXNCGLVat.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105987-1hmhXNCGLVat.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 297569,
             "name": {
               "full": "Enchou",
@@ -13426,6 +13396,36 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100356-s2RKgZdLPAor.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n100356-s2RKgZdLPAor.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 297230,
+            "name": {
+              "full": "Shigeki Suwa",
+              "native": "諏訪重毅",
+              "userPreferred": "Shigeki Suwa"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b297230-2YcwJiIsoNOE.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b297230-2YcwJiIsoNOE.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 105987,
+              "name": {
+                "full": "Shinshuu Fuji",
+                "native": "藤真秀",
+                "userPreferred": "Shinshuu Fuji"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n105987-1hmhXNCGLVat.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n105987-1hmhXNCGLVat.png"
               }
             }
           ]
@@ -13647,7 +13647,7 @@
   "155389": {
     "id": 155389,
     "idMal": 53237,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796565357,
     "title": {
       "romaji": "SHY",
       "english": "SHY",
@@ -13688,7 +13688,7 @@
       "СТЕСНЯШКА"
     ],
     "averageScore": 66,
-    "popularity": 36506,
+    "popularity": 36521,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14436,7 +14436,7 @@
   "155158": {
     "id": 155158,
     "idMal": 53199,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796562167,
     "title": {
       "romaji": "Kidou Senshi Gundam: Suisei no Majo Season 2",
       "english": "Mobile Suit Gundam: The Witch from Mercury Season 2",
@@ -14479,7 +14479,7 @@
       "Мобильный воин Гандам: Ведьма с Меркурия"
     ],
     "averageScore": 78,
-    "popularity": 44967,
+    "popularity": 44982,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -14530,22 +14530,22 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Boarding School",
-        "rank": 79,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Primarily Teen Cast",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Robots",
-        "rank": 78,
+        "name": "Boarding School",
+        "rank": 79,
         "isMediaSpoiler": false
       },
       {
         "name": "Guns",
+        "rank": 78,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Robots",
         "rank": 78,
         "isMediaSpoiler": false
       },
@@ -14570,22 +14570,22 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Artificial Intelligence",
-        "rank": 70,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Military",
         "rank": 70,
         "isMediaSpoiler": false
       },
       {
-        "name": "LGBTQ+ Themes",
-        "rank": 69,
+        "name": "Artificial Intelligence",
+        "rank": 70,
         "isMediaSpoiler": false
       },
       {
         "name": "Primarily Female Cast",
+        "rank": 69,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "LGBTQ+ Themes",
         "rank": 69,
         "isMediaSpoiler": false
       },
@@ -14605,14 +14605,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Witch",
-        "rank": 61,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Tragedy",
         "rank": 61,
         "isMediaSpoiler": true
+      },
+      {
+        "name": "Witch",
+        "rank": 61,
+        "isMediaSpoiler": false
       },
       {
         "name": "Rehabilitation",
@@ -14635,17 +14635,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Love Triangle",
+        "rank": 40,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Gyaru",
         "rank": 40,
         "isMediaSpoiler": false
       },
       {
         "name": "Agriculture",
-        "rank": 40,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Love Triangle",
         "rank": 40,
         "isMediaSpoiler": false
       }
@@ -15610,7 +15610,7 @@
   "155070": {
     "id": 155070,
     "idMal": 53163,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796569255,
     "title": {
       "romaji": "Kawaisugi Crisis",
       "english": "TOO CUTE CRISIS",
@@ -15648,7 +15648,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 17347,
+    "popularity": 17348,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -16479,7 +16479,7 @@
   "155089": {
     "id": 155089,
     "idMal": 53179,
-    "updatedAt": 1796466166,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Ars no Kyojuu",
       "english": "GIANT BEASTS OF ARS",
@@ -16518,7 +16518,7 @@
       "Le bestie colossali di Ars"
     ],
     "averageScore": 58,
-    "popularity": 18036,
+    "popularity": 18038,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -16549,12 +16549,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Politics",
+        "name": "CGI",
         "rank": 40,
         "isMediaSpoiler": false
       },
       {
-        "name": "CGI",
+        "name": "Politics",
         "rank": 40,
         "isMediaSpoiler": false
       },
@@ -17158,7 +17158,7 @@
   "155527": {
     "id": 155527,
     "idMal": 53300,
-    "updatedAt": 1796518923,
+    "updatedAt": 1796565197,
     "title": {
       "romaji": "Ojou to Banken-kun",
       "english": "A Girl & Her Guard Dog",
@@ -17198,7 +17198,7 @@
       "องครักษ์พิทักษ์หวานใจ"
     ],
     "averageScore": 52,
-    "popularity": 30879,
+    "popularity": 30897,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -17239,12 +17239,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Criminal Organization",
+        "name": "Guns",
         "rank": 10,
         "isMediaSpoiler": false
       },
       {
-        "name": "Guns",
+        "name": "Criminal Organization",
         "rank": 10,
         "isMediaSpoiler": false
       }
@@ -17408,7 +17408,7 @@
   "155657": {
     "id": 155657,
     "idMal": 53356,
-    "updatedAt": 1796533348,
+    "updatedAt": 1796569213,
     "title": {
       "romaji": "Shuumatsu Train Doko e Iku?",
       "english": "Train to the End of the World",
@@ -17449,7 +17449,7 @@
       "Where Does the Doomsday Train Go?"
     ],
     "averageScore": 72,
-    "popularity": 41280,
+    "popularity": 41296,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17505,12 +17505,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Shapeshifting",
+        "name": "Philosophy",
         "rank": 72,
         "isMediaSpoiler": false
       },
       {
-        "name": "Philosophy",
+        "name": "Shapeshifting",
         "rank": 72,
         "isMediaSpoiler": false
       },
@@ -18443,7 +18443,7 @@
   "155982": {
     "id": 155982,
     "idMal": 53428,
-    "updatedAt": 1796520957,
+    "updatedAt": 1796569249,
     "title": {
       "romaji": "AYAKA",
       "english": "AYAKA",
@@ -18485,7 +18485,7 @@
       "Ayaka: A Story of Bonds and Wounds"
     ],
     "averageScore": 61,
-    "popularity": 20475,
+    "popularity": 20478,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -18531,28 +18531,18 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Adoption",
+        "name": "Time Skip",
         "rank": 46,
         "isMediaSpoiler": false
       },
       {
-        "name": "Time Skip",
+        "name": "Adoption",
         "rank": 46,
         "isMediaSpoiler": false
       },
       {
         "name": "Guns",
         "rank": 40,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Coastal",
-        "rank": 20,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Amnesia",
-        "rank": 20,
         "isMediaSpoiler": false
       },
       {
@@ -18564,6 +18554,16 @@
         "name": "Dragons",
         "rank": 20,
         "isMediaSpoiler": true
+      },
+      {
+        "name": "Amnesia",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Coastal",
+        "rank": 20,
+        "isMediaSpoiler": false
       }
     ],
     "studios": {
@@ -19022,7 +19022,7 @@
   "155333": {
     "id": 155333,
     "idMal": 61609,
-    "updatedAt": 1796206717,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Ke Jin Wanjia",
       "english": null,
@@ -19065,7 +19065,7 @@
       "Wealth and Wonder"
     ],
     "averageScore": null,
-    "popularity": 351,
+    "popularity": 353,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -19111,7 +19111,7 @@
   "155348": {
     "id": 155348,
     "idMal": 53236,
-    "updatedAt": 1796500981,
+    "updatedAt": 1796552257,
     "title": {
       "romaji": "ROAD OF NARUTO",
       "english": null,
@@ -19155,7 +19155,7 @@
       "Naruto 20th Anniversary PV"
     ],
     "averageScore": 82,
-    "popularity": 21488,
+    "popularity": 21490,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -19700,7 +19700,7 @@
   "155014": {
     "id": 155014,
     "idMal": 38154,
-    "updatedAt": 1796493771,
+    "updatedAt": 1796555002,
     "title": {
       "romaji": "3-gatsu no Lion: Ugoku! Nya Shogi",
       "english": null,
@@ -19739,7 +19739,7 @@
       " Ugoku! Nyaa Shougi: Nikaidou-sensei no Mocchiri Shougi Kyoushitsu"
     ],
     "averageScore": 55,
-    "popularity": 900,
+    "popularity": 902,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -20729,7 +20729,7 @@
   "155068": {
     "id": 155068,
     "idMal": 53162,
-    "updatedAt": 1796520957,
+    "updatedAt": 1796552276,
     "title": {
       "romaji": "Majutsushi Orphen Hagure Tabi: Urbanrama-hen",
       "english": "Sorcerous Stabber Orphen: Chaos in Urbanrama",
@@ -20769,7 +20769,7 @@
       "Penusuk Sihir Orphen: KEKACAUAN DI URBANRAMA"
     ],
     "averageScore": 61,
-    "popularity": 5860,
+    "popularity": 5861,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -22204,7 +22204,7 @@
   "155209": {
     "id": 155209,
     "idMal": 55449,
-    "updatedAt": 1795256466,
+    "updatedAt": 1796552266,
     "title": {
       "romaji": "Battou",
       "english": null,
@@ -22238,7 +22238,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 57,
-    "popularity": 214,
+    "popularity": 213,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -22268,7 +22268,7 @@
   "155319": {
     "id": 155319,
     "idMal": 59434,
-    "updatedAt": 1796518993,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Shen Mu 2",
       "english": null,
@@ -22308,7 +22308,7 @@
       "Tomb of Fallen Gods 2"
     ],
     "averageScore": 65,
-    "popularity": 652,
+    "popularity": 654,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -22368,7 +22368,7 @@
   "155399": {
     "id": 155399,
     "idMal": 53246,
-    "updatedAt": 1796533311,
+    "updatedAt": 1796552254,
     "title": {
       "romaji": "EVANGELION:3.0 (-46h)",
       "english": null,
@@ -22408,7 +22408,7 @@
       "EVANGELION:3.0(-46h) YOU CAN (NOT) REDO."
     ],
     "averageScore": 73,
-    "popularity": 11183,
+    "popularity": 11186,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -22647,7 +22647,7 @@
   "155419": {
     "id": 155419,
     "idMal": 53262,
-    "updatedAt": 1796533394,
+    "updatedAt": 1796565331,
     "title": {
       "romaji": "Hoshikuzu Telepath",
       "english": "Stardust Telepath",
@@ -22688,7 +22688,7 @@
       "Звёздные телепаты"
     ],
     "averageScore": 70,
-    "popularity": 26555,
+    "popularity": 26563,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -23201,7 +23201,7 @@
   "155525": {
     "id": 155525,
     "idMal": 52992,
-    "updatedAt": 1796466132,
+    "updatedAt": 1796552245,
     "title": {
       "romaji": "Aikatsu Planet! Movie",
       "english": "Aikatsu Planet! The Movie",
@@ -23240,7 +23240,7 @@
       "Gekijouban Aikatsu Planet!"
     ],
     "averageScore": 60,
-    "popularity": 829,
+    "popularity": 828,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -23251,12 +23251,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Fashion",
-        "rank": 79,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Female Protagonist",
+        "name": "Primarily Female Cast",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -23266,12 +23261,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Female Protagonist",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Henshin",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Female Cast",
+        "name": "Fashion",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -24859,7 +24859,7 @@
   "155884": {
     "id": 155884,
     "idMal": 53405,
-    "updatedAt": 1796466104,
+    "updatedAt": 1796552202,
     "title": {
       "romaji": "Zanki",
       "english": "Time Left",
@@ -24896,18 +24896,18 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 2934,
+    "popularity": 2933,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
     "tags": [
       {
-        "name": "Female Protagonist",
+        "name": "Swordplay",
         "rank": 80,
         "isMediaSpoiler": false
       },
       {
-        "name": "Swordplay",
+        "name": "Female Protagonist",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -24989,7 +24989,7 @@
   "155902": {
     "id": 155902,
     "idMal": 57512,
-    "updatedAt": 1796497370,
+    "updatedAt": 1796552201,
     "title": {
       "romaji": "Yishi Zhi Zun",
       "english": null,
@@ -25028,7 +25028,7 @@
       "Ancient Lords"
     ],
     "averageScore": null,
-    "popularity": 441,
+    "popularity": 445,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25067,7 +25067,7 @@
   "155925": {
     "id": 155925,
     "idMal": 53414,
-    "updatedAt": 1796466098,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "LUPIN ZERO",
       "english": "Lupin ZERO",
@@ -25131,17 +25131,17 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Travel",
-        "rank": 79,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Historical",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
         "name": "Coming of Age",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Travel",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -25174,11 +25174,6 @@
         "name": "Crossdressing",
         "rank": 43,
         "isMediaSpoiler": true
-      },
-      {
-        "name": "Seinen",
-        "rank": 20,
-        "isMediaSpoiler": false
       },
       {
         "name": "Nudity",
@@ -25449,7 +25444,7 @@
   "155325": {
     "id": 155325,
     "idMal": 53477,
-    "updatedAt": 1796379762,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Bing Huo Mo Chu 2",
       "english": null,
@@ -25488,7 +25483,7 @@
       "The Magic Chef of Fire and Ice 2"
     ],
     "averageScore": 66,
-    "popularity": 736,
+    "popularity": 737,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25504,6 +25499,11 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Gods",
+        "rank": 60,
+        "isMediaSpoiler": true
+      },
+      {
         "name": "Heterosexual",
         "rank": 60,
         "isMediaSpoiler": false
@@ -25514,19 +25514,14 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Gods",
-        "rank": 60,
-        "isMediaSpoiler": true
-      },
-      {
         "name": "Full CGI",
         "rank": 50,
         "isMediaSpoiler": false
       },
       {
-        "name": "Dragons",
+        "name": "Swordplay",
         "rank": 40,
-        "isMediaSpoiler": true
+        "isMediaSpoiler": false
       },
       {
         "name": "Male Protagonist",
@@ -25539,12 +25534,12 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Cultivation",
+        "name": "Dragons",
         "rank": 40,
-        "isMediaSpoiler": false
+        "isMediaSpoiler": true
       },
       {
-        "name": "Swordplay",
+        "name": "Cultivation",
         "rank": 40,
         "isMediaSpoiler": false
       },
@@ -25559,14 +25554,9 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Dinosaurs",
+        "name": "Vampire",
         "rank": 20,
         "isMediaSpoiler": true
-      },
-      {
-        "name": "Travel",
-        "rank": 20,
-        "isMediaSpoiler": false
       },
       {
         "name": "Witch",
@@ -25574,7 +25564,12 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Vampire",
+        "name": "Revenge",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Dinosaurs",
         "rank": 20,
         "isMediaSpoiler": true
       },
@@ -25584,7 +25579,7 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Revenge",
+        "name": "Travel",
         "rank": 20,
         "isMediaSpoiler": false
       }
@@ -25772,7 +25767,7 @@
   "155244": {
     "id": 155244,
     "idMal": 55655,
-    "updatedAt": 1796490147,
+    "updatedAt": 1796569260,
     "title": {
       "romaji": "Cang Yuan Tu",
       "english": null,
@@ -25812,16 +25807,11 @@
       "The Demon Hunter"
     ],
     "averageScore": 77,
-    "popularity": 2058,
+    "popularity": 2061,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
     "tags": [
-      {
-        "name": "Cultivation",
-        "rank": 79,
-        "isMediaSpoiler": false
-      },
       {
         "name": "Martial Arts",
         "rank": 79,
@@ -25829,6 +25819,11 @@
       },
       {
         "name": "Wuxia",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Cultivation",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -25999,7 +25994,7 @@
   "155841": {
     "id": 155841,
     "idMal": 53071,
-    "updatedAt": 1795861167,
+    "updatedAt": 1796552205,
     "title": {
       "romaji": "Hidden Region",
       "english": null,
@@ -26038,7 +26033,7 @@
       "TRIGGER - Hidden Region"
     ],
     "averageScore": 64,
-    "popularity": 441,
+    "popularity": 442,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -27177,7 +27172,7 @@
   "155328": {
     "id": 155328,
     "idMal": 53473,
-    "updatedAt": 1796379762,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Wo Zai Xianjie Zheng Jifen",
       "english": "Leveling up in a Fantasy World",
@@ -27214,11 +27209,16 @@
     ],
     "synonyms": [],
     "averageScore": 57,
-    "popularity": 545,
+    "popularity": 546,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
     "tags": [
+      {
+        "name": "Male Protagonist",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
       {
         "name": "Full CGI",
         "rank": 60,
@@ -27226,11 +27226,6 @@
       },
       {
         "name": "Isekai",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Male Protagonist",
         "rank": 60,
         "isMediaSpoiler": false
       }
@@ -28207,7 +28202,7 @@
   "155331": {
     "id": 155331,
     "idMal": 63416,
-    "updatedAt": 1795429199,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Long Po Jiutian",
       "english": "Dragon's Triumph in the Celestial Realm",
@@ -28247,7 +28242,7 @@
       "Xiuluo Zhan Hun"
     ],
     "averageScore": null,
-    "popularity": 181,
+    "popularity": 182,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -28357,7 +28352,7 @@
   "155735": {
     "id": 155735,
     "idMal": 30298,
-    "updatedAt": 1796511804,
+    "updatedAt": 1796552231,
     "title": {
       "romaji": "Mahou no Princess Minky Momo: Yume wo Dakishimete Specials",
       "english": null,
@@ -28393,7 +28388,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 332,
+    "popularity": 333,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -28404,12 +28399,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Female Protagonist",
+        "name": "School",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Animals",
+        "name": "Female Protagonist",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -28424,7 +28419,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "School",
+        "name": "Animals",
         "rank": 79,
         "isMediaSpoiler": false
       }
@@ -28481,7 +28476,7 @@
   "155315": {
     "id": 155315,
     "idMal": 59084,
-    "updatedAt": 1796466148,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Jin Can Wangshi",
       "english": null,
@@ -28522,7 +28517,7 @@
       "The Golden Wug"
     ],
     "averageScore": null,
-    "popularity": 222,
+    "popularity": 223,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -29523,7 +29518,7 @@
   "155314": {
     "id": 155314,
     "idMal": 56787,
-    "updatedAt": 1795601935,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Shaonian Ge Xing: Haiwai Xianshan Pian",
       "english": "Great Journey of Teenagers 3rd Season",
@@ -29565,7 +29560,7 @@
       "Shaonian Ge Xing 3"
     ],
     "averageScore": null,
-    "popularity": 235,
+    "popularity": 236,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -29758,7 +29753,7 @@
   "155276": {
     "id": 155276,
     "idMal": 53242,
-    "updatedAt": 1795861209,
+    "updatedAt": 1796552261,
     "title": {
       "romaji": "WONDER LiGHT",
       "english": null,
@@ -29794,7 +29789,7 @@
       "IDOLiSH7 - WONDER LiGHT"
     ],
     "averageScore": 65,
-    "popularity": 464,
+    "popularity": 466,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -30069,7 +30064,7 @@
   "155311": {
     "id": 155311,
     "idMal": 62708,
-    "updatedAt": 1796379763,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Shanhai Jing Mima",
       "english": null,
@@ -30109,7 +30104,7 @@
       "Threads of Fate: A War Untold"
     ],
     "averageScore": null,
-    "popularity": 311,
+    "popularity": 312,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -30120,12 +30115,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Full CGI",
+        "name": "Primarily Male Cast",
         "rank": 20,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Male Cast",
+        "name": "Full CGI",
         "rank": 20,
         "isMediaSpoiler": false
       }
@@ -30146,7 +30141,7 @@
   "155345": {
     "id": 155345,
     "idMal": 53368,
-    "updatedAt": 1796466146,
+    "updatedAt": 1796552257,
     "title": {
       "romaji": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun CM",
       "english": null,
@@ -30185,7 +30180,7 @@
       "Expressionless Kashiwada-san and Emotional Oota-kun CM"
     ],
     "averageScore": 60,
-    "popularity": 807,
+    "popularity": 808,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -30565,7 +30560,7 @@
   "155843": {
     "id": 155843,
     "idMal": 53396,
-    "updatedAt": 1796379722,
+    "updatedAt": 1796552205,
     "title": {
       "romaji": "THE POLiCY",
       "english": null,
@@ -30601,18 +30596,18 @@
       "IDOLiSH7 - THE POLiCY"
     ],
     "averageScore": 65,
-    "popularity": 510,
+    "popularity": 511,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
     "tags": [
       {
-        "name": "Idol",
+        "name": "Primarily Male Cast",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Male Cast",
+        "name": "Idol",
         "rank": 79,
         "isMediaSpoiler": false
       }
@@ -31342,7 +31337,7 @@
   "155496": {
     "id": 155496,
     "idMal": 53248,
-    "updatedAt": 1796379749,
+    "updatedAt": 1796552246,
     "title": {
       "romaji": "Shinmai Renkinjutsushi no Tenpo Keiei Mini Anime",
       "english": null,
@@ -31381,7 +31376,7 @@
       "Management of a Novice Alchemist Mini Anime"
     ],
     "averageScore": 55,
-    "popularity": 705,
+    "popularity": 706,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -31626,7 +31621,7 @@
   "155631": {
     "id": 155631,
     "idMal": 53316,
-    "updatedAt": 1796482859,
+    "updatedAt": 1796552238,
     "title": {
       "romaji": "Pocket no Naka",
       "english": "In Your Pocket",
@@ -31660,18 +31655,18 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 58,
-    "popularity": 209,
+    "popularity": 210,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
     "tags": [
       {
-        "name": "Stop Motion",
+        "name": "Band",
         "rank": 79,
         "isMediaSpoiler": false
       },
       {
-        "name": "Band",
+        "name": "Stop Motion",
         "rank": 79,
         "isMediaSpoiler": false
       }
@@ -31926,7 +31921,7 @@
   "155740": {
     "id": 155740,
     "idMal": 49734,
-    "updatedAt": 1796500981,
+    "updatedAt": 1796552231,
     "title": {
       "romaji": "Catue Aheri Iki Shussan-shin",
       "english": null,
@@ -31966,7 +31961,7 @@
       "Princess Knight☆Catue DVD-BOX Special"
     ],
     "averageScore": 53,
-    "popularity": 328,
+    "popularity": 329,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -33094,7 +33089,7 @@
   "155321": {
     "id": 155321,
     "idMal": 55694,
-    "updatedAt": 1795774746,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Gaishi Dizun",
       "english": null,
@@ -33134,7 +33129,7 @@
       "Matchless Emperor"
     ],
     "averageScore": 61,
-    "popularity": 392,
+    "popularity": 393,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -33695,7 +33690,7 @@
   "155322": {
     "id": 155322,
     "idMal": 55130,
-    "updatedAt": 1795861206,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Zhenwu Dianfeng 2",
       "english": null,
@@ -33735,7 +33730,7 @@
       "The Peak of True Martial Arts 2"
     ],
     "averageScore": 65,
-    "popularity": 536,
+    "popularity": 537,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -34458,7 +34453,7 @@
   "155223": {
     "id": 155223,
     "idMal": 53206,
-    "updatedAt": 1795473528,
+    "updatedAt": 1796552264,
     "title": {
       "romaji": "Jian Wang 3: Xia Gan Yi Dan Shen Jianxin 3 Part 2",
       "english": "JX Online 3: The Adventure of Shen Jianxin, Season 3 Volume 2",
@@ -34500,7 +34495,7 @@
       "JX3: Chivalrous Hero Shen Jianxin 3 Part 2"
     ],
     "averageScore": null,
-    "popularity": 178,
+    "popularity": 179,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "CN",
@@ -34923,7 +34918,7 @@
   "155302": {
     "id": 155302,
     "idMal": 55693,
-    "updatedAt": 1795467974,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "Zhen Yang Wushen",
       "english": null,
@@ -34964,7 +34959,7 @@
       "Yang Shen"
     ],
     "averageScore": 60,
-    "popularity": 368,
+    "popularity": 369,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -35001,7 +34996,7 @@
   "155303": {
     "id": 155303,
     "idMal": 62618,
-    "updatedAt": 1795774747,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Tian Xiang",
       "english": null,
@@ -35042,7 +35037,7 @@
       " Divine Manifestation"
     ],
     "averageScore": null,
-    "popularity": 303,
+    "popularity": 305,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -35082,7 +35077,7 @@
   "155304": {
     "id": 155304,
     "idMal": 63485,
-    "updatedAt": 1795774747,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Xiuxianzhe Dazhan Chaonengli",
       "english": null,
@@ -35122,7 +35117,7 @@
       "Cultivator vs Superhero"
     ],
     "averageScore": null,
-    "popularity": 258,
+    "popularity": 259,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -35168,7 +35163,7 @@
   "155313": {
     "id": 155313,
     "idMal": 57877,
-    "updatedAt": 1795467776,
+    "updatedAt": 1796552259,
     "title": {
       "romaji": "Shengzu",
       "english": null,
@@ -35210,7 +35205,7 @@
       "วีรบุรุษแห่งโลกวิญญาณ"
     ],
     "averageScore": 54,
-    "popularity": 383,
+    "popularity": 385,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -35322,7 +35317,7 @@
   "155327": {
     "id": 155327,
     "idMal": 53476,
-    "updatedAt": 1796379762,
+    "updatedAt": 1796552258,
     "title": {
       "romaji": "Jiu Tian Xuan Di Jue 3",
       "english": null,
@@ -35361,7 +35356,7 @@
       "The Success Of Empyrean Xuan Emperor 3"
     ],
     "averageScore": 56,
-    "popularity": 352,
+    "popularity": 353,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",

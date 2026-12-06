@@ -223,7 +223,7 @@
   "191025": {
     "id": 191025,
     "idMal": 55143,
-    "updatedAt": 1796463300,
+    "updatedAt": 1796549453,
     "title": {
       "romaji": "HIDARI",
       "english": null,
@@ -259,7 +259,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 560,
+    "popularity": 561,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -270,12 +270,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Revenge",
+        "name": "Martial Arts",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Martial Arts",
+        "name": "Revenge",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -342,7 +342,7 @@
   "191976": {
     "id": 191976,
     "idMal": 61561,
-    "updatedAt": 1796376838,
+    "updatedAt": 1796549389,
     "title": {
       "romaji": "Cang Lan Jue 2",
       "english": null,
@@ -384,7 +384,7 @@
       "Love Between Fairy and Devil 2"
     ],
     "averageScore": 68,
-    "popularity": 740,
+    "popularity": 742,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -424,7 +424,7 @@
   "191718": {
     "id": 191718,
     "idMal": 61587,
-    "updatedAt": 1796529736,
+    "updatedAt": 1796565137,
     "title": {
       "romaji": "\"Omae Gotoki ga Maou ni Kateru to Omou na\" to Yuusha Party wo Tsuihou Sareta node, Outo de Kimama ni Kurashitai",
       "english": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
@@ -468,7 +468,7 @@
       "กระจอกอย่างแกยังไงก็แพ้จอมมาร"
     ],
     "averageScore": 65,
-    "popularity": 30112,
+    "popularity": 30127,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -514,12 +514,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Medieval",
+        "name": "Body Horror",
         "rank": 80,
         "isMediaSpoiler": false
       },
       {
-        "name": "Body Horror",
+        "name": "Medieval",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -549,11 +549,6 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Disability",
-        "rank": 66,
-        "isMediaSpoiler": true
-      },
-      {
         "name": "Tragedy",
         "rank": 66,
         "isMediaSpoiler": true
@@ -561,6 +556,16 @@
       {
         "name": "Post-Apocalyptic",
         "rank": 66,
+        "isMediaSpoiler": true
+      },
+      {
+        "name": "Disability",
+        "rank": 66,
+        "isMediaSpoiler": true
+      },
+      {
+        "name": "Age Gap",
+        "rank": 60,
         "isMediaSpoiler": true
       },
       {
@@ -572,11 +577,6 @@
         "name": "Witch",
         "rank": 60,
         "isMediaSpoiler": false
-      },
-      {
-        "name": "Age Gap",
-        "rank": 60,
-        "isMediaSpoiler": true
       },
       {
         "name": "Spearplay",
@@ -643,36 +643,6 @@
         {
           "role": "MAIN",
           "node": {
-            "id": 219037,
-            "name": {
-              "full": "Flum Apricot",
-              "native": "フラム・アプリコット",
-              "userPreferred": "Flum Apricot"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219037-Ps3E8h1imk46.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b219037-Ps3E8h1imk46.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 119626,
-              "name": {
-                "full": "Ayaka Nanase",
-                "native": "七瀬彩夏",
-                "userPreferred": "Ayaka Nanase"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119626-dYC5gag3c25s.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119626-dYC5gag3c25s.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
             "id": 219038,
             "name": {
               "full": "Milkit",
@@ -696,6 +666,36 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n118581-8tQ3U5oTXTTQ.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n118581-8tQ3U5oTXTTQ.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 219037,
+            "name": {
+              "full": "Flum Apricot",
+              "native": "フラム・アプリコット",
+              "userPreferred": "Flum Apricot"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b219037-Ps3E8h1imk46.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b219037-Ps3E8h1imk46.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 119626,
+              "name": {
+                "full": "Ayaka Nanase",
+                "native": "七瀬彩夏",
+                "userPreferred": "Ayaka Nanase"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119626-dYC5gag3c25s.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119626-dYC5gag3c25s.png"
               }
             }
           ]
@@ -793,36 +793,6 @@
         {
           "role": "SUPPORTING",
           "node": {
-            "id": 371341,
-            "name": {
-              "full": "Cyrill Sweechka",
-              "native": "キリル・スウィーチカ",
-              "userPreferred": "Cyrill Sweechka"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b371341-MVgPrDgNY8hw.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b371341-MVgPrDgNY8hw.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 371345,
-              "name": {
-                "full": "Miki Kariya",
-                "native": "仮屋美希",
-                "userPreferred": "Miki Kariya"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n371345-zW2V6hGLBeDB.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n371345-zW2V6hGLBeDB.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
             "id": 371342,
             "name": {
               "full": "Jean Inteige",
@@ -846,36 +816,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n96074-mcIujin2kl4o.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n96074-mcIujin2kl4o.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "SUPPORTING",
-          "node": {
-            "id": 371343,
-            "name": {
-              "full": "Linus Radiants",
-              "native": "ライナス・レディアンツ",
-              "userPreferred": "Linus Radiants"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b371343-xZQgIfs3h575.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b371343-xZQgIfs3h575.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 158184,
-              "name": {
-                "full": "Jin Ogasawara",
-                "native": "小笠原仁",
-                "userPreferred": "Jin Ogasawara"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n158184-P5TkgYd3XTyo.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n158184-P5TkgYd3XTyo.png"
               }
             }
           ]
@@ -936,6 +876,66 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n211773-ULYWObGGkKHc.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n211773-ULYWObGGkKHc.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 371341,
+            "name": {
+              "full": "Cyrill Sweechka",
+              "native": "キリル・スウィーチカ",
+              "userPreferred": "Cyrill Sweechka"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b371341-MVgPrDgNY8hw.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b371341-MVgPrDgNY8hw.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 371345,
+              "name": {
+                "full": "Miki Kariya",
+                "native": "仮屋美希",
+                "userPreferred": "Miki Kariya"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n371345-zW2V6hGLBeDB.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n371345-zW2V6hGLBeDB.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 371343,
+            "name": {
+              "full": "Linus Radiants",
+              "native": "ライナス・レディアンツ",
+              "userPreferred": "Linus Radiants"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b371343-xZQgIfs3h575.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b371343-xZQgIfs3h575.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 158184,
+              "name": {
+                "full": "Jin Ogasawara",
+                "native": "小笠原仁",
+                "userPreferred": "Jin Ogasawara"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n158184-P5TkgYd3XTyo.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n158184-P5TkgYd3XTyo.png"
               }
             }
           ]
@@ -1397,7 +1397,7 @@
   "191205": {
     "id": 191205,
     "idMal": 61549,
-    "updatedAt": 1796533311,
+    "updatedAt": 1796569233,
     "title": {
       "romaji": "Okiraku Ryoushu no Tanoshii Ryouchi Bouei: Seisan-kei Majutsu de Na mo na Kimura wo Saikyou no Jousai Toshi ni",
       "english": "Easygoing Territory Defense by the Optimistic Lord",
@@ -1437,7 +1437,7 @@
       "Pertahanan Wilayah Seru oleh Tuan Tanah Santai: Membuat Desa Tanpa Nama Menjadi Kota Benteng Terkuat dengan Sihir Produksi"
     ],
     "averageScore": 68,
-    "popularity": 41995,
+    "popularity": 42035,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1508,17 +1508,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Mermaid",
+        "rank": 20,
+        "isMediaSpoiler": true
+      },
+      {
         "name": "Dungeon",
         "rank": 20,
         "isMediaSpoiler": false
       },
       {
         "name": "Class Struggle",
-        "rank": 20,
-        "isMediaSpoiler": true
-      },
-      {
-        "name": "Mermaid",
         "rank": 20,
         "isMediaSpoiler": true
       },
@@ -1941,7 +1941,7 @@
   "191788": {
     "id": 191788,
     "idMal": 61603,
-    "updatedAt": 1796533211,
+    "updatedAt": 1796569207,
     "title": {
       "romaji": "Aoashi 2nd Season",
       "english": "Aoashi Season 2",
@@ -1979,7 +1979,7 @@
       "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2"
     ],
     "averageScore": 82,
-    "popularity": 30165,
+    "popularity": 30217,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2000,22 +2000,22 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Ensemble Cast",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Primarily Male Cast",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Teen Cast",
+        "name": "Coming of Age",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
-        "name": "Coming of Age",
+        "name": "Ensemble Cast",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Primarily Teen Cast",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -2037,9 +2037,9 @@
       "site": "youtube"
     },
     "nextAiringEpisode": {
-      "airingAt": 1796544000,
-      "timeUntilAiring": 8205,
-      "episode": 10
+      "airingAt": 1797148800,
+      "timeUntilAiring": 578534,
+      "episode": 11
     },
     "relations": {
       "edges": [
@@ -2832,7 +2832,7 @@
   "191832": {
     "id": 191832,
     "idMal": 61607,
-    "updatedAt": 1796529674,
+    "updatedAt": 1796569214,
     "title": {
       "romaji": "Shiguang Dailiren III Part One",
       "english": "Link Click Season 3",
@@ -2871,7 +2871,7 @@
     ],
     "synonyms": [],
     "averageScore": 85,
-    "popularity": 21408,
+    "popularity": 21458,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -2917,6 +2917,16 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Police",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Photography",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Urban Fantasy",
         "rank": 60,
         "isMediaSpoiler": false
@@ -2927,17 +2937,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Photography",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Detective",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Police",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -2947,12 +2947,12 @@
         "isMediaSpoiler": true
       },
       {
-        "name": "Foreign",
+        "name": "Martial Arts",
         "rank": 50,
         "isMediaSpoiler": false
       },
       {
-        "name": "Martial Arts",
+        "name": "Foreign",
         "rank": 50,
         "isMediaSpoiler": false
       },
@@ -2972,12 +2972,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Modeling",
+        "name": "Primarily Male Cast",
         "rank": 20,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Male Cast",
+        "name": "Modeling",
         "rank": 20,
         "isMediaSpoiler": false
       },
@@ -3232,7 +3232,7 @@
   "191656": {
     "id": 191656,
     "idMal": 61578,
-    "updatedAt": 1796533205,
+    "updatedAt": 1796565615,
     "title": {
       "romaji": "Seitokai ni mo Ana wa Aru!",
       "english": "Even the Student Council Has Its Holes!",
@@ -3274,7 +3274,7 @@
       "สภานักเรียนฉบับรั่ว!"
     ],
     "averageScore": 75,
-    "popularity": 61060,
+    "popularity": 61610,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3290,18 +3290,18 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Male Protagonist",
-        "rank": 90,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "School",
-        "rank": 89,
+        "rank": 88,
         "isMediaSpoiler": false
       },
       {
         "name": "Primarily Teen Cast",
-        "rank": 88,
+        "rank": 87,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 85,
         "isMediaSpoiler": false
       },
       {
@@ -3310,12 +3310,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Mixed Gender Harem",
-        "rank": 77,
+        "name": "Female Protagonist",
+        "rank": 76,
         "isMediaSpoiler": false
       },
       {
-        "name": "Female Protagonist",
+        "name": "Mixed Gender Harem",
         "rank": 76,
         "isMediaSpoiler": false
       },
@@ -3325,29 +3325,29 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Shounen",
+        "rank": 70,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Ensemble Cast",
         "rank": 70,
         "isMediaSpoiler": false
       },
       {
-        "name": "Shounen",
-        "rank": 65,
+        "name": "Heterosexual",
+        "rank": 66,
         "isMediaSpoiler": false
       },
       {
-        "name": "Heterosexual",
-        "rank": 65,
+        "name": "Episodic",
+        "rank": 64,
         "isMediaSpoiler": false
       },
       {
         "name": "Orphan",
         "rank": 60,
         "isMediaSpoiler": true
-      },
-      {
-        "name": "Episodic",
-        "rank": 60,
-        "isMediaSpoiler": false
       },
       {
         "name": "Meta",
@@ -3373,7 +3373,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1797089400,
-      "timeUntilAiring": 553605,
+      "timeUntilAiring": 519134,
       "episode": 10
     },
     "relations": {
@@ -3457,36 +3457,6 @@
         {
           "role": "MAIN",
           "node": {
-            "id": 341616,
-            "name": {
-              "full": "Ume Mizunoe",
-              "native": "水之江梅",
-              "userPreferred": "Ume Mizunoe"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b341616-5RI8Jt7YGB2N.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b341616-5RI8Jt7YGB2N.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 158510,
-              "name": {
-                "full": "Shougo Sakata",
-                "native": "坂田将吾",
-                "userPreferred": "Shougo Sakata"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n158510-QDmd7dD9Rg89.jpg",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n158510-QDmd7dD9Rg89.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
             "id": 341618,
             "name": {
               "full": "Arisu Terui",
@@ -3547,36 +3517,6 @@
         {
           "role": "MAIN",
           "node": {
-            "id": 341620,
-            "name": {
-              "full": "Komaro Michinoku",
-              "native": "陸奥こまろ",
-              "userPreferred": "Komaro Michinoku"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b341620-TGw3xF74c124.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b341620-TGw3xF74c124.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 119518,
-              "name": {
-                "full": "Miyu Tomita",
-                "native": "富田美憂",
-                "userPreferred": "Miyu Tomita"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119518-vZN7TPy12iuu.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "MAIN",
-          "node": {
             "id": 341617,
             "name": {
               "full": "Satomi Hiratsuka",
@@ -3600,6 +3540,66 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n106784-reDoHBLWxi7J.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n106784-reDoHBLWxi7J.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 341616,
+            "name": {
+              "full": "Ume Mizunoe",
+              "native": "水之江梅",
+              "userPreferred": "Ume Mizunoe"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b341616-5RI8Jt7YGB2N.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b341616-5RI8Jt7YGB2N.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 158510,
+              "name": {
+                "full": "Shougo Sakata",
+                "native": "坂田将吾",
+                "userPreferred": "Shougo Sakata"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n158510-QDmd7dD9Rg89.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n158510-QDmd7dD9Rg89.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 341620,
+            "name": {
+              "full": "Komaro Michinoku",
+              "native": "陸奥こまろ",
+              "userPreferred": "Komaro Michinoku"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b341620-TGw3xF74c124.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b341620-TGw3xF74c124.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 119518,
+              "name": {
+                "full": "Miyu Tomita",
+                "native": "富田美憂",
+                "userPreferred": "Miyu Tomita"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n119518-vZN7TPy12iuu.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n119518-vZN7TPy12iuu.png"
               }
             }
           ]
@@ -4181,7 +4181,7 @@
   "191452": {
     "id": 191452,
     "idMal": 61583,
-    "updatedAt": 1796475812,
+    "updatedAt": 1796549423,
     "title": {
       "romaji": "Immoral Game Master THE ANIMATION",
       "english": null,
@@ -4235,12 +4235,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Rape",
+        "name": "Large Breasts",
         "rank": 50,
         "isMediaSpoiler": false
       },
       {
-        "name": "Large Breasts",
+        "name": "Rape",
         "rank": 50,
         "isMediaSpoiler": false
       },
@@ -4391,7 +4391,7 @@
   "191492": {
     "id": 191492,
     "idMal": 61628,
-    "updatedAt": 1796493771,
+    "updatedAt": 1796549421,
     "title": {
       "romaji": "Yogoreta Kanojo",
       "english": null,
@@ -4440,12 +4440,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Voyeur",
-        "rank": 20,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Large Breasts",
+        "name": "Nakadashi",
         "rank": 20,
         "isMediaSpoiler": false
       },
@@ -4455,7 +4450,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Nakadashi",
+        "name": "Large Breasts",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Voyeur",
         "rank": 20,
         "isMediaSpoiler": false
       }
@@ -4570,7 +4570,7 @@
   "191967": {
     "id": 191967,
     "idMal": 61608,
-    "updatedAt": 1796518993,
+    "updatedAt": 1796549390,
     "title": {
       "romaji": "Jigoku Sensei Nube (2025) Part 2",
       "english": "Hell Teacher: Jigoku Sensei Nube (2025) Part 2",
@@ -4609,33 +4609,13 @@
     ],
     "synonyms": [],
     "averageScore": 69,
-    "popularity": 4298,
+    "popularity": 4299,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
     "tags": [
       {
-        "name": "Teacher",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Shounen",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Youkai",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
         "name": "Demons",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Exorcism",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -4645,9 +4625,29 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Urban Fantasy",
-        "rank": 20,
+        "name": "Shounen",
+        "rank": 60,
         "isMediaSpoiler": false
+      },
+      {
+        "name": "Teacher",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Youkai",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Exorcism",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Alternate Universe",
+        "rank": 20,
+        "isMediaSpoiler": true
       },
       {
         "name": "Episodic",
@@ -4655,9 +4655,9 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Alternate Universe",
+        "name": "Urban Fantasy",
         "rank": 20,
-        "isMediaSpoiler": true
+        "isMediaSpoiler": false
       }
     ],
     "studios": {
@@ -5026,7 +5026,7 @@
   "191491": {
     "id": 191491,
     "idMal": 61627,
-    "updatedAt": 1796493771,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "Tonari no Kanojo",
       "english": null,
@@ -5064,7 +5064,7 @@
       "Fuck Girl Next Door"
     ],
     "averageScore": 60,
-    "popularity": 1291,
+    "popularity": 1292,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5080,17 +5080,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Nakadashi",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Defloration",
         "rank": 20,
         "isMediaSpoiler": false
       },
       {
-        "name": "Handjob",
-        "rank": 20,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Nakadashi",
+        "name": "Cunnilingus",
         "rank": 20,
         "isMediaSpoiler": false
       },
@@ -5100,7 +5100,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Cunnilingus",
+        "name": "Handjob",
         "rank": 20,
         "isMediaSpoiler": false
       },
@@ -5295,7 +5295,7 @@
   "191689": {
     "id": 191689,
     "idMal": 61579,
-    "updatedAt": 1796508206,
+    "updatedAt": 1796562204,
     "title": {
       "romaji": "Umayuru: Pretty Gray",
       "english": null,
@@ -5332,7 +5332,7 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 3684,
+    "popularity": 3686,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -5348,12 +5348,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Kemonomimi",
+        "name": "Cute Girls Doing Cute Things",
         "rank": 80,
         "isMediaSpoiler": false
       },
       {
-        "name": "Cute Girls Doing Cute Things",
+        "name": "Kemonomimi",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -6058,7 +6058,7 @@
   "191403": {
     "id": 191403,
     "idMal": 61558,
-    "updatedAt": 1796463275,
+    "updatedAt": 1796549426,
     "title": {
       "romaji": "Aikatsu! × PriPara THE MOVIE -Deai no Kiseki-",
       "english": null,
@@ -6096,7 +6096,7 @@
       "Aikatsu! × Pripara THE MOVIE -การพบพานแห่งปาฏิหาริย์!-"
     ],
     "averageScore": 76,
-    "popularity": 1097,
+    "popularity": 1098,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6112,7 +6112,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Ensemble Cast",
+        "name": "Cute Girls Doing Cute Things",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -6122,7 +6122,7 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Cute Girls Doing Cute Things",
+        "name": "Ensemble Cast",
         "rank": 79,
         "isMediaSpoiler": false
       },
@@ -6137,17 +6137,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Kids",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Primarily Female Cast",
         "rank": 60,
         "isMediaSpoiler": false
       },
       {
         "name": "CGI",
-        "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Kids",
         "rank": 60,
         "isMediaSpoiler": false
       },
@@ -6980,7 +6980,7 @@
   "191451": {
     "id": 191451,
     "idMal": null,
-    "updatedAt": 1796497370,
+    "updatedAt": 1796549423,
     "title": {
       "romaji": "Kyou wa Yubiwa wo Hazusu kara......",
       "english": null,
@@ -7016,7 +7016,7 @@
     ],
     "synonyms": [],
     "averageScore": 55,
-    "popularity": 407,
+    "popularity": 409,
     "isAdult": true,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7041,7 +7041,7 @@
   "191884": {
     "id": 191884,
     "idMal": 61616,
-    "updatedAt": 1796504594,
+    "updatedAt": 1796549395,
     "title": {
       "romaji": "LUPIN THE IIIRD: Zenigata to Futari no Lupin",
       "english": "LUPIN THE IIIRD: Zenigata and the Two Lupins",
@@ -7080,7 +7080,7 @@
     ],
     "synonyms": [],
     "averageScore": 73,
-    "popularity": 2381,
+    "popularity": 2382,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -7091,17 +7091,17 @@
         "isMediaSpoiler": false
       },
       {
+        "name": "Male Protagonist",
+        "rank": 80,
+        "isMediaSpoiler": false
+      },
+      {
         "name": "Fugitive",
         "rank": 80,
         "isMediaSpoiler": false
       },
       {
         "name": "Assassins",
-        "rank": 80,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Male Protagonist",
         "rank": 80,
         "isMediaSpoiler": false
       },
@@ -7116,14 +7116,14 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Conspiracy",
-        "rank": 79,
-        "isMediaSpoiler": true
-      },
-      {
         "name": "Terrorism",
         "rank": 79,
         "isMediaSpoiler": false
+      },
+      {
+        "name": "Conspiracy",
+        "rank": 79,
+        "isMediaSpoiler": true
       },
       {
         "name": "Primarily Adult Cast",
@@ -7267,6 +7267,36 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95531-WSCCZprf7HyG.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95531-WSCCZprf7HyG.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 1046,
+            "name": {
+              "full": "Goemon Ishikawa XIII",
+              "native": "石川五ェ門",
+              "userPreferred": "Goemon Ishikawa XIII"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1046-kFemmr8KkgFb.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b1046-kFemmr8KkgFb.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95087,
+              "name": {
+                "full": "Daisuke Namikawa",
+                "native": "浪川大輔",
+                "userPreferred": "Daisuke Namikawa"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95087-6dlBBbejsPyg.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95087-6dlBBbejsPyg.png"
               }
             }
           ]
@@ -7477,36 +7507,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/default.jpg",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/default.jpg"
-              }
-            }
-          ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
-            "id": 1046,
-            "name": {
-              "full": "Goemon Ishikawa XIII",
-              "native": "石川五ェ門",
-              "userPreferred": "Goemon Ishikawa XIII"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b1046-kFemmr8KkgFb.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b1046-kFemmr8KkgFb.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 95087,
-              "name": {
-                "full": "Daisuke Namikawa",
-                "native": "浪川大輔",
-                "userPreferred": "Daisuke Namikawa"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95087-6dlBBbejsPyg.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95087-6dlBBbejsPyg.png"
               }
             }
           ]
@@ -8621,7 +8621,7 @@
   "191974": {
     "id": 191974,
     "idMal": 60572,
-    "updatedAt": 1796533277,
+    "updatedAt": 1796558563,
     "title": {
       "romaji": "Kun Tun Tianxia Zhi Zhang Men Guilai",
       "english": "The All-devouring Whale: Homecoming",
@@ -8661,7 +8661,7 @@
       "転生宗主の覇道譚 ～すべてを呑み込むサカナと這い上がる～"
     ],
     "averageScore": 75,
-    "popularity": 15559,
+    "popularity": 15577,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -8687,12 +8687,12 @@
         "isMediaSpoiler": false
       },
       {
-        "name": "Creature Taming",
+        "name": "Primarily Adult Cast",
         "rank": 66,
         "isMediaSpoiler": false
       },
       {
-        "name": "Primarily Adult Cast",
+        "name": "Creature Taming",
         "rank": 66,
         "isMediaSpoiler": false
       },
@@ -9197,7 +9197,7 @@
   "191994": {
     "id": 191994,
     "idMal": 54145,
-    "updatedAt": 1796518993,
+    "updatedAt": 1796549388,
     "title": {
       "romaji": "Cardfight!! Vanguard: Divinez - Deluxe Kesshou-hen",
       "english": "CARDFIGHT!! VANGUARD Divinez DELUXE Finals",
@@ -9237,7 +9237,7 @@
       " CARDFIGHT!! VANGUARD Divinez DELUXE Finals Arc"
     ],
     "averageScore": 65,
-    "popularity": 1097,
+    "popularity": 1098,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10159,7 +10159,7 @@
   "191975": {
     "id": 191975,
     "idMal": 60797,
-    "updatedAt": 1796463236,
+    "updatedAt": 1796549389,
     "title": {
       "romaji": "Douzhan Tianxia",
       "english": null,
@@ -10198,7 +10198,7 @@
       "Douzhan Tianxia"
     ],
     "averageScore": null,
-    "popularity": 113,
+    "popularity": 114,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -10345,7 +10345,7 @@
   "191361": {
     "id": 191361,
     "idMal": 60479,
-    "updatedAt": 1795858417,
+    "updatedAt": 1796549433,
     "title": {
       "romaji": "Crz Love",
       "english": null,
@@ -10382,7 +10382,7 @@
       "IDOLiSH7 - Crz Love"
     ],
     "averageScore": 64,
-    "popularity": 203,
+    "popularity": 205,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -11485,7 +11485,7 @@
   "191978": {
     "id": 191978,
     "idMal": 60589,
-    "updatedAt": 1795435650,
+    "updatedAt": 1796549389,
     "title": {
       "romaji": "Da Xia Qing Shang Gong",
       "english": "GoWest: Overworked",
@@ -11523,7 +11523,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 95,
+    "popularity": 96,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
