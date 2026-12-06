@@ -2,7 +2,7 @@
   "211070": {
     "id": 211070,
     "idMal": 63970,
-    "updatedAt": 1796504477,
+    "updatedAt": 1796533230,
     "title": {
       "romaji": "Pen to Wappa to Jijitsukon",
       "english": null,
@@ -101,7 +101,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799510400,
-      "timeUntilAiring": 2995537,
+      "timeUntilAiring": 2974586,
       "episode": 1
     },
     "relations": {
@@ -191,7 +191,7 @@
   "211258": {
     "id": 211258,
     "idMal": null,
-    "updatedAt": 1796511659,
+    "updatedAt": 1796533394,
     "title": {
       "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
       "english": null,
@@ -208,7 +208,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 4
     },
     "endDate": {
       "year": null,
@@ -216,10 +216,10 @@
       "day": null
     },
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-nY111T5KZCr2.png",
-      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-nY111T5KZCr2.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211258-nY111T5KZCr2.png",
-      "color": "#d678bb"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx211258-fVTbozNEWTJ1.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx211258-fVTbozNEWTJ1.jpg",
+      "color": "#285de4"
     },
     "bannerImage": null,
     "genres": [
@@ -265,10 +265,14 @@
       ]
     },
     "trailer": {
-      "id": "Y3dcKEXFC8M",
+      "id": "FKMTWu5Lzok",
       "site": "youtube"
     },
-    "nextAiringEpisode": null,
+    "nextAiringEpisode": {
+      "airingAt": 1799065800,
+      "timeUntilAiring": 2529988,
+      "episode": 1
+    },
     "relations": {
       "edges": [
         {
@@ -346,6 +350,126 @@
               }
             }
           ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 414109,
+            "name": {
+              "full": "Celestina van Solistia",
+              "native": "セレスティーナ・ ヴァン・ソリステア",
+              "userPreferred": "Celestina van Solistia"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b414109-3LOcVcfQ7BnI.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b414109-3LOcVcfQ7BnI.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 129326,
+              "name": {
+                "full": "Saya Aizawa",
+                "native": "会沢紗弥",
+                "userPreferred": "Saya Aizawa"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n129326-LGj20gEbOAPX.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n129326-LGj20gEbOAPX.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 414105,
+            "name": {
+              "full": "Zweit van Solistia",
+              "native": "ツヴェイト・ ヴァン・ソリステア",
+              "userPreferred": "Zweit van Solistia"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b414105-kSYgt0qM31Tb.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b414105-kSYgt0qM31Tb.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 134240,
+              "name": {
+                "full": "Takahide Ishii",
+                "native": "石井孝英",
+                "userPreferred": "Takahide Ishii"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n134240-upWyfI6rpzrN.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n134240-upWyfI6rpzrN.png"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 414107,
+            "name": {
+              "full": "Luceris",
+              "native": "ルーセリス",
+              "userPreferred": "Luceris"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b414107-ge8rnzWQHTZq.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b414107-ge8rnzWQHTZq.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 175810,
+              "name": {
+                "full": "Mayuko Kazama",
+                "native": "風間万裕子",
+                "userPreferred": "Mayuko Kazama"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n175810-qkPp3PAW4kYY.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n175810-qkPp3PAW4kYY.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 414108,
+            "name": {
+              "full": "Iris",
+              "native": "イリス",
+              "userPreferred": "Iris"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b414108-fq95BlfVaraP.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b414108-fq95BlfVaraP.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 292760,
+              "name": {
+                "full": "Momoka Terasawa",
+                "native": "寺澤百花",
+                "userPreferred": "Momoka Terasawa"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n292760-CnVs8Bk989Bu.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n292760-CnVs8Bk989Bu.jpg"
+              }
+            }
+          ]
         }
       ]
     },
@@ -354,7 +478,7 @@
   "211496": {
     "id": 211496,
     "idMal": 64058,
-    "updatedAt": 1796511625,
+    "updatedAt": 1796533254,
     "title": {
       "romaji": "Kagurabachi",
       "english": "Kagurabachi",
@@ -704,7 +828,7 @@
   "211711": {
     "id": 211711,
     "idMal": 64107,
-    "updatedAt": 1796511640,
+    "updatedAt": 1796533378,
     "title": {
       "romaji": "Boku no Hero Academia: I am a hero too",
       "english": "My Hero Academia: I am a hero too",
@@ -1400,7 +1524,7 @@
   "211877": {
     "id": 211877,
     "idMal": 64131,
-    "updatedAt": 1796511627,
+    "updatedAt": 1796533260,
     "title": {
       "romaji": "Kanojo no Tomodachi",
       "english": "My Girlfriend's Friend",
@@ -1552,7 +1676,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1796573100,
-      "timeUntilAiring": 58238,
+      "timeUntilAiring": 37286,
       "episode": 10
     },
     "relations": {
@@ -1746,7 +1870,7 @@
   "211304": {
     "id": 211304,
     "idMal": 64006,
-    "updatedAt": 1796511755,
+    "updatedAt": 1796529697,
     "title": {
       "romaji": "Megane, Tokidoki, Yankee-kun",
       "english": null,
@@ -1920,7 +2044,7 @@
   "211778": {
     "id": 211778,
     "idMal": 64084,
-    "updatedAt": 1796511639,
+    "updatedAt": 1796533208,
     "title": {
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "english": "The World's Strongest Witch",
@@ -2101,7 +2225,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1796821200,
-      "timeUntilAiring": 306338,
+      "timeUntilAiring": 285386,
       "episode": 10
     },
     "relations": {
@@ -2445,7 +2569,7 @@
   "211308": {
     "id": 211308,
     "idMal": 64012,
-    "updatedAt": 1796511804,
+    "updatedAt": 1796520957,
     "title": {
       "romaji": "THE RIBBON HERO",
       "english": "THE RIBBON HERO",
@@ -3408,7 +3532,7 @@
   "211495": {
     "id": 211495,
     "idMal": 64059,
-    "updatedAt": 1796511653,
+    "updatedAt": 1796533249,
     "title": {
       "romaji": "Boushoku no Berserk 2nd Season",
       "english": "Berserk of Gluttony Season 2",
@@ -3825,7 +3949,7 @@
   "211220": {
     "id": 211220,
     "idMal": 63987,
-    "updatedAt": 1796511631,
+    "updatedAt": 1796533211,
     "title": {
       "romaji": "Li Xiongmao",
       "english": "Raised by Demons: Panda Li",
@@ -3895,7 +4019,7 @@
   "211607": {
     "id": 211607,
     "idMal": 64080,
-    "updatedAt": 1796511653,
+    "updatedAt": 1796518993,
     "title": {
       "romaji": "Jujutsu Kaisen Modulo PV",
       "english": null,
@@ -4209,7 +4333,7 @@
   "211709": {
     "id": 211709,
     "idMal": 64104,
-    "updatedAt": 1796493771,
+    "updatedAt": 1796533262,
     "title": {
       "romaji": "Go-toubun no Hanayome: Shunkashuutou",
       "english": null,
@@ -5398,7 +5522,7 @@
   "211710": {
     "id": 211710,
     "idMal": 64105,
-    "updatedAt": 1796493771,
+    "updatedAt": 1796533260,
     "title": {
       "romaji": "Go-toubun no Hanayome (Shinsaku OVA)",
       "english": null,
