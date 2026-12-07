@@ -2,7 +2,7 @@
   "200230": {
     "id": 200230,
     "idMal": 62683,
-    "updatedAt": 1796565357,
+    "updatedAt": 1796591017,
     "title": {
       "romaji": "Let's Go Kaikigumi",
       "english": "Let's go KAIKIGUMI",
@@ -1743,7 +1743,7 @@
   "200769": {
     "id": 200769,
     "idMal": 62825,
-    "updatedAt": 1796569247,
+    "updatedAt": 1796598041,
     "title": {
       "romaji": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
       "english": "The strongest job is apparently not a hero or a sage, but an appraiser (provisional)!",
@@ -2254,7 +2254,7 @@
   "200455": {
     "id": 200455,
     "idMal": 62753,
-    "updatedAt": 1796569229,
+    "updatedAt": 1796598018,
     "title": {
       "romaji": "Yowaki MAX Reijou Nano ni, Ratsuwan Konyakusha-sama no Kake ni Notte Shimatta",
       "english": "Even Though I'm a Super Timid Noble Girl, I Accepted the Bet From My Cunning Fiancé",
@@ -2353,7 +2353,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1797172200,
-      "timeUntilAiring": 601924,
+      "timeUntilAiring": 570660,
       "episode": 11
     },
     "relations": {
@@ -2650,7 +2650,7 @@
   "200929": {
     "id": 200929,
     "idMal": 62844,
-    "updatedAt": 1796569211,
+    "updatedAt": 1796598122,
     "title": {
       "romaji": "Kusuriya no Hitorigoto: Bouhi no Hihou",
       "english": "The Apothecary Diaries: The Late Lady’s Treasure",
@@ -2738,7 +2738,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1796914800,
-      "timeUntilAiring": 344524,
+      "timeUntilAiring": 313261,
       "episode": 1
     },
     "relations": {
@@ -2858,7 +2858,7 @@
   "200637": {
     "id": 200637,
     "idMal": 62811,
-    "updatedAt": 1796569218,
+    "updatedAt": 1796598048,
     "title": {
       "romaji": "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo 3rd Season",
       "english": "The 100 Girlfriends Who Really, Really, Really, Really, REALLY Love You Season 3",
@@ -3836,7 +3836,7 @@
   "200927": {
     "id": 200927,
     "idMal": 62841,
-    "updatedAt": 1796569244,
+    "updatedAt": 1796598013,
     "title": {
       "romaji": "Kusuriya no Hitorigoto 3rd Season Part 2",
       "english": null,
@@ -4125,7 +4125,7 @@
   "200578": {
     "id": 200578,
     "idMal": 62808,
-    "updatedAt": 1796569227,
+    "updatedAt": 1796598263,
     "title": {
       "romaji": "Isshiki-san wa Koi wo Shiritai.",
       "english": null,
@@ -4457,7 +4457,7 @@
   "200294": {
     "id": 200294,
     "idMal": 62696,
-    "updatedAt": 1796569233,
+    "updatedAt": 1796598047,
     "title": {
       "romaji": "Choujun! Choujou Senpai",
       "english": "Super Psychic Policeman Chojo",
@@ -4570,7 +4570,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1796738400,
-      "timeUntilAiring": 168124,
+      "timeUntilAiring": 136861,
       "episode": 10
     },
     "relations": {
@@ -4586,6 +4586,20 @@
               "romaji": "Choujun! Choujou Senpai",
               "english": "Super Psychic Policeman Chojo",
               "native": "超巡!超条先輩"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 86500,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Samon-kun wa Summoner",
+              "english": "Samon the Summoner",
+              "native": "左門くんはサモナー"
             }
           }
         }
@@ -5284,6 +5298,36 @@
           ]
         },
         {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 191640,
+            "name": {
+              "full": "Shousuke Samon",
+              "native": "左門召介",
+              "userPreferred": "Shousuke Samon"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b191640-QgzcplYFmieu.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b191640-QgzcplYFmieu.png"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95086,
+              "name": {
+                "full": "Jun Fukuyama",
+                "native": "福山潤",
+                "userPreferred": "Jun Fukuyama"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95086-cwKYmhOFNtH5.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95086-cwKYmhOFNtH5.png"
+              }
+            }
+          ]
+        },
+        {
           "role": "BACKGROUND",
           "node": {
             "id": 410790,
@@ -5309,36 +5353,6 @@
               "image": {
                 "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95395-HpxLuh4ysrzJ.png",
                 "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95395-HpxLuh4ysrzJ.png"
-              }
-            }
-          ]
-        },
-        {
-          "role": "BACKGROUND",
-          "node": {
-            "id": 410791,
-            "name": {
-              "full": "Yankee",
-              "native": "ヤンキー",
-              "userPreferred": "Yankee"
-            },
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b410791-ZDP3ItTGPCmg.png",
-              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b410791-ZDP3ItTGPCmg.png"
-            }
-          },
-          "voiceActors": [
-            {
-              "id": 116157,
-              "name": {
-                "full": "Yuu Hayashi",
-                "native": "林勇",
-                "userPreferred": "Yuu Hayashi"
-              },
-              "language": "JAPANESE",
-              "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n116157-MAPYgEeptEUh.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n116157-MAPYgEeptEUh.png"
               }
             }
           ]
@@ -5631,7 +5645,7 @@
   "200228": {
     "id": 200228,
     "idMal": 62689,
-    "updatedAt": 1796548848,
+    "updatedAt": 1796591017,
     "title": {
       "romaji": "Oshikake! Bakunyuu Gal Harem Seikatsu",
       "english": null,
