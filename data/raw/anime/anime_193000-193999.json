@@ -2,7 +2,7 @@
   "193699": {
     "id": 193699,
     "idMal": 61758,
-    "updatedAt": 1797066656,
+    "updatedAt": 1797127212,
     "title": {
       "romaji": "Akuyaku Reijou no Naka no Hito",
       "english": null,
@@ -225,7 +225,7 @@
   "193968": {
     "id": 193968,
     "idMal": 61773,
-    "updatedAt": 1797066650,
+    "updatedAt": 1797127319,
     "title": {
       "romaji": "Let’s Play: Quest Darake no My Life",
       "english": "Let’s Play",
@@ -810,7 +810,7 @@
   "193348": {
     "id": 193348,
     "idMal": 61788,
-    "updatedAt": 1797066664,
+    "updatedAt": 1797112914,
     "title": {
       "romaji": "Netorareta Bakunyuu Tsuma-tachi",
       "english": null,
@@ -1963,7 +1963,7 @@
   "193347": {
     "id": 193347,
     "idMal": 61789,
-    "updatedAt": 1797066664,
+    "updatedAt": 1797112914,
     "title": {
       "romaji": "Shachiku Cinderella",
       "english": null,
@@ -2298,7 +2298,7 @@
   "193607": {
     "id": 193607,
     "idMal": 61742,
-    "updatedAt": 1797066659,
+    "updatedAt": 1797112914,
     "title": {
       "romaji": "Dekichau made Kon",
       "english": "Marry Me, Let's Have a Baby!",
@@ -2878,7 +2878,7 @@
   "193707": {
     "id": 193707,
     "idMal": 61910,
-    "updatedAt": 1797066656,
+    "updatedAt": 1797112914,
     "title": {
       "romaji": "Mujin Eki The Animation",
       "english": null,
@@ -3802,7 +3802,7 @@
   "193705": {
     "id": 193705,
     "idMal": 61745,
-    "updatedAt": 1797066656,
+    "updatedAt": 1797105712,
     "title": {
       "romaji": "Ai♡Scream!",
       "english": null,
@@ -6103,6 +6103,80 @@
     "nextAiringEpisode": null,
     "relations": {
       "edges": []
+    },
+    "characters": {
+      "edges": []
+    },
+    "streamingEpisodes": []
+  },
+  "193616": {
+    "id": 193616,
+    "idMal": null,
+    "updatedAt": 1797123718,
+    "title": {
+      "romaji": "Rikka to Ruu",
+      "english": null,
+      "native": "リッカとルウ"
+    },
+    "type": "ANIME",
+    "format": "SPECIAL",
+    "status": "FINISHED",
+    "description": "A pilot film for an original anime project by Tomomi Mochizuki.",
+    "episodes": 1,
+    "duration": 5,
+    "season": null,
+    "seasonYear": null,
+    "startDate": {
+      "year": 2001,
+      "month": null,
+      "day": null
+    },
+    "endDate": {
+      "year": 2001,
+      "month": null,
+      "day": null
+    },
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b193616-pMvfHyIYOOLQ.png",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b193616-pMvfHyIYOOLQ.png",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b193616-pMvfHyIYOOLQ.png",
+      "color": "#e4a186"
+    },
+    "bannerImage": null,
+    "genres": [],
+    "synonyms": [],
+    "averageScore": null,
+    "popularity": 28,
+    "isAdult": false,
+    "source": "ORIGINAL",
+    "countryOfOrigin": "JP",
+    "tags": [],
+    "studios": {
+      "nodes": [
+        {
+          "name": "Ajiado"
+        }
+      ]
+    },
+    "trailer": null,
+    "nextAiringEpisode": null,
+    "relations": {
+      "edges": [
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 308,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Zettai Shounen",
+              "english": null,
+              "native": "絶対少年"
+            }
+          }
+        }
+      ]
     },
     "characters": {
       "edges": []
