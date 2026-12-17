@@ -1,15 +1,15 @@
 {
-  "latest_release": "Anidb_2026-12-17_11-58-48_UTC+7",
-  "timestamp_utc7": "2026-12-17_11-58-48_UTC+7",
-  "total_anime": 22667,
+  "latest_release": "Anidb_2026-12-17_20-04-49_UTC+7",
+  "timestamp_utc7": "2026-12-17_20-04-49_UTC+7",
+  "total_anime": 22671,
   "status": {
     "sync_frequency": "24-hour dynamic incremental sync",
-    "timestamp_utc7": "2026-12-17_11-58-48_UTC+7",
-    "timestamp_utc": "2026-12-17 04:58:48 UTC",
+    "timestamp_utc7": "2026-12-17_20-04-49_UTC+7",
+    "timestamp_utc": "2026-12-17 13:04:49 UTC",
     "formats": {
-      "TV": 5139,
-      "MOVIE": 4080,
-      "OVA": 3893,
+      "TV": 5140,
+      "MOVIE": 4081,
+      "OVA": 3895,
       "ONA": 3518,
       "MUSIC": 2768,
       "SPECIAL": 1851,
@@ -17,9 +17,9 @@
       "UNKNOWN": 86
     },
     "statuses": {
-      "FINISHED": 21608,
-      "NOT YET RELEASED": 732,
-      "RELEASING": 288,
+      "FINISHED": 21611,
+      "NOT YET RELEASED": 734,
+      "RELEASING": 287,
       "CANCELLED": 39
     },
     "top_genres": {
@@ -27,21 +27,21 @@
       "Action": 5644,
       "Fantasy": 5155,
       "Adventure": 4151,
-      "Drama": 3550,
-      "Sci-Fi": 3139,
-      "Slice of Life": 3042,
+      "Drama": 3551,
+      "Sci-Fi": 3140,
+      "Slice of Life": 3043,
       "Romance": 2930,
-      "Supernatural": 1967,
+      "Supernatural": 1968,
       "Hentai": 1674
     },
     "external_mappings": {
       "mal": {
-        "count": 21100,
+        "count": 21103,
         "percentage": "93.1%"
       },
       "kitsu": {
-        "count": 17783,
-        "percentage": "78.5%"
+        "count": 17785,
+        "percentage": "78.4%"
       },
       "tmdb": {
         "count": 8949,
@@ -90,7 +90,7 @@
       "episodes": 64,
       "duration": "25m",
       "average_score": 90,
-      "popularity": 751816,
+      "popularity": 752045,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -244,6 +244,195 @@
       }
     },
     {
+      "anime_id": "attack-on-titan-season-3-part-2-wdyymu",
+      "anilist_id": 104578,
+      "title": {
+        "english": "Attack on Titan Season 3 Part 2",
+        "native": "進撃の巨人 Season３ Part.2",
+        "romaji": "Shingeki no Kyojin Season 3 Part 2"
+      },
+      "cover_image": {
+        "color": "#e49350",
+        "extra_large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx104578-k61nx3LPjvgd.jpg"
+      },
+      "images": {
+        "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
+        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104578-z7SadpYEuAsy.jpg",
+        "logo": "https://image.tmdb.org/t/p/original/eHMfVTIwen9anB4HuvQlFRGZFms.png"
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "season": "SPRING",
+      "season_year": 2019,
+      "season_number": 3,
+      "part_number": 2,
+      "detected_season": 3,
+      "detected_part": 2,
+      "episodes": 10,
+      "duration": "24m",
+      "average_score": 90,
+      "popularity": 630720,
+      "rating": "R - 17+ (violence & profanity)",
+      "characters": [
+        {
+          "id": 40882,
+          "role": "MAIN",
+          "name": {
+            "full": "Eren Yeager",
+            "native": "エレン・イェーガー"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg"
+          },
+          "voice_actor": {
+            "id": 95672,
+            "name": {
+              "full": "Yuuki Kaji",
+              "native": "梶裕貴"
+            },
+            "language": "JAPANESE",
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95672-T33YV7yCDKnL.png"
+            }
+          }
+        },
+        {
+          "id": 40881,
+          "role": "MAIN",
+          "name": {
+            "full": "Mikasa Ackerman",
+            "native": "ミカサ・アッカーマン"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
+          },
+          "voice_actor": {
+            "id": 100142,
+            "name": {
+              "full": "Yui Ishikawa",
+              "native": "石川由依"
+            },
+            "language": "JAPANESE",
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100142-k6RP0HzXffUG.png"
+            }
+          }
+        },
+        {
+          "id": 46494,
+          "role": "MAIN",
+          "name": {
+            "full": "Armin Arlert",
+            "native": "アルミン・アルレルト"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
+          },
+          "voice_actor": {
+            "id": 95158,
+            "name": {
+              "full": "Marina Inoue",
+              "native": "井上麻里奈"
+            },
+            "language": "JAPANESE",
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95158-OLhgs8zv5xsp.jpg"
+            }
+          }
+        },
+        {
+          "id": 45627,
+          "role": "MAIN",
+          "name": {
+            "full": "Levi",
+            "native": "リヴァイ"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png"
+          },
+          "voice_actor": {
+            "id": 95118,
+            "name": {
+              "full": "Hiroshi Kamiya",
+              "native": "神谷浩史"
+            },
+            "language": "JAPANESE",
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95118-oOElrn1aSaiC.png"
+            }
+          }
+        },
+        {
+          "id": 46496,
+          "role": "MAIN",
+          "name": {
+            "full": "Erwin Smith",
+            "native": "エルヴィン・スミス"
+          },
+          "image": {
+            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
+          },
+          "voice_actor": {
+            "id": 95212,
+            "name": {
+              "full": "Daisuke Ono",
+              "native": "小野大輔"
+            },
+            "language": "JAPANESE",
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95212-wX1M4LJN96q2.png"
+            }
+          }
+        }
+      ],
+      "streaming_episodes": [
+        {
+          "title": "Episode 1 - To You, 2,000 Years in the Future -The Fall of Zhiganshina (1)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire1-tmb/b199406edeebc19a7f4e4412d6e1dfcc1365964779_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/GG1U2M0V9/to-you-2000-years-in-the-future-the-fall-of-zhiganshina-1"
+        },
+        {
+          "title": "Episode 2 - That Day - The Fall of Zhiganshina (2)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire3-tmb/b9fbee83c6c9a6353383a36b81d861211365965650_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/G0DUN34X7/that-day-the-fall-of-zhiganshina-2"
+        },
+        {
+          "title": "Episode 3 - A Dim Light in the Darkness of Despair - Humanity Rises Again (1)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire3-tmb/c7b6627f8880562f34268096f9c55c051366564160_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/G7PU450DJ/a-dim-light-in-the-darkness-of-despair-humanity-rises-again-1"
+        },
+        {
+          "title": "Episode 4 - Night of the Graduation Ceremony - Humanity Rises Again (2)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire2-tmb/941f10ee007bd7a2704d00dfb460c8fa1367145015_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/GX9UQD94W/night-of-the-graduation-ceremony-humanity-rises-again-2"
+        },
+        {
+          "title": "Episode 5 - First Battle - Battle of Trost (1)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire2-tmb/cc56e86eb68f3afde55d62e008fddb441367805554_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/G14U4324Q/first-battle-battle-of-trost-1"
+        },
+        {
+          "title": "Episode 6 - The World the Girl Saw - Battle for Trost (2)",
+          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire4-tmb/0b9d827f813bd0f5b934721b7cce37d31368457914_full.jpg",
+          "url": "http://www.crunchyroll.com/watch/GJWU2M827/the-world-the-girl-saw-battle-for-trost-2"
+        }
+      ],
+      "external_ids": {
+        "mal": 38524,
+        "kitsu": 41982,
+        "tmdb": 1429,
+        "imdb": "tt2560140"
+      }
+    },
+    {
       "anime_id": "frieren-beyond-journeys-end-ev9os0",
       "anilist_id": 154587,
       "title": {
@@ -278,7 +467,7 @@
       "episodes": 28,
       "duration": "24m",
       "average_score": 90,
-      "popularity": 508291,
+      "popularity": 508569,
       "rating": "PG-13 - Teens 13 or older",
       "characters": [
         {
@@ -468,7 +657,7 @@
       "episodes": 1,
       "duration": "100m",
       "average_score": 90,
-      "popularity": 261491,
+      "popularity": 261699,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -629,7 +818,7 @@
       "episodes": 19,
       "duration": "24m",
       "average_score": 90,
-      "popularity": 162925,
+      "popularity": 163101,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -787,7 +976,7 @@
       "episodes": 51,
       "duration": "24m",
       "average_score": 90,
-      "popularity": 122214,
+      "popularity": 122243,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -976,7 +1165,7 @@
       "episodes": 1,
       "duration": "104m",
       "average_score": 90,
-      "popularity": 57514,
+      "popularity": 57532,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -1144,7 +1333,7 @@
       "episodes": 148,
       "duration": "24m",
       "average_score": 89,
-      "popularity": 866347,
+      "popularity": 866606,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -1298,195 +1487,6 @@
       }
     },
     {
-      "anime_id": "attack-on-titan-season-3-part-2-wdyymu",
-      "anilist_id": 104578,
-      "title": {
-        "english": "Attack on Titan Season 3 Part 2",
-        "native": "進撃の巨人 Season３ Part.2",
-        "romaji": "Shingeki no Kyojin Season 3 Part 2"
-      },
-      "cover_image": {
-        "color": "#e49350",
-        "extra_large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx104578-k61nx3LPjvgd.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx104578-k61nx3LPjvgd.jpg"
-      },
-      "images": {
-        "backdrop": "https://image.tmdb.org/t/p/original/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
-        "banner": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/104578-z7SadpYEuAsy.jpg",
-        "logo": "https://image.tmdb.org/t/p/original/eHMfVTIwen9anB4HuvQlFRGZFms.png"
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "genres": [
-        "Action",
-        "Drama",
-        "Fantasy",
-        "Mystery"
-      ],
-      "season": "SPRING",
-      "season_year": 2019,
-      "season_number": 3,
-      "part_number": 2,
-      "detected_season": 3,
-      "detected_part": 2,
-      "episodes": 10,
-      "duration": "24m",
-      "average_score": 89,
-      "popularity": 630545,
-      "rating": "R - 17+ (violence & profanity)",
-      "characters": [
-        {
-          "id": 40882,
-          "role": "MAIN",
-          "name": {
-            "full": "Eren Yeager",
-            "native": "エレン・イェーガー"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg"
-          },
-          "voice_actor": {
-            "id": 95672,
-            "name": {
-              "full": "Yuuki Kaji",
-              "native": "梶裕貴"
-            },
-            "language": "JAPANESE",
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95672-T33YV7yCDKnL.png"
-            }
-          }
-        },
-        {
-          "id": 40881,
-          "role": "MAIN",
-          "name": {
-            "full": "Mikasa Ackerman",
-            "native": "ミカサ・アッカーマン"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
-          },
-          "voice_actor": {
-            "id": 100142,
-            "name": {
-              "full": "Yui Ishikawa",
-              "native": "石川由依"
-            },
-            "language": "JAPANESE",
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n100142-k6RP0HzXffUG.png"
-            }
-          }
-        },
-        {
-          "id": 46494,
-          "role": "MAIN",
-          "name": {
-            "full": "Armin Arlert",
-            "native": "アルミン・アルレルト"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
-          },
-          "voice_actor": {
-            "id": 95158,
-            "name": {
-              "full": "Marina Inoue",
-              "native": "井上麻里奈"
-            },
-            "language": "JAPANESE",
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95158-OLhgs8zv5xsp.jpg"
-            }
-          }
-        },
-        {
-          "id": 45627,
-          "role": "MAIN",
-          "name": {
-            "full": "Levi",
-            "native": "リヴァイ"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png"
-          },
-          "voice_actor": {
-            "id": 95118,
-            "name": {
-              "full": "Hiroshi Kamiya",
-              "native": "神谷浩史"
-            },
-            "language": "JAPANESE",
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95118-oOElrn1aSaiC.png"
-            }
-          }
-        },
-        {
-          "id": 46496,
-          "role": "MAIN",
-          "name": {
-            "full": "Erwin Smith",
-            "native": "エルヴィン・スミス"
-          },
-          "image": {
-            "large": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
-          },
-          "voice_actor": {
-            "id": 95212,
-            "name": {
-              "full": "Daisuke Ono",
-              "native": "小野大輔"
-            },
-            "language": "JAPANESE",
-            "image": {
-              "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95212-wX1M4LJN96q2.png"
-            }
-          }
-        }
-      ],
-      "streaming_episodes": [
-        {
-          "title": "Episode 1 - To You, 2,000 Years in the Future -The Fall of Zhiganshina (1)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire1-tmb/b199406edeebc19a7f4e4412d6e1dfcc1365964779_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/GG1U2M0V9/to-you-2000-years-in-the-future-the-fall-of-zhiganshina-1"
-        },
-        {
-          "title": "Episode 2 - That Day - The Fall of Zhiganshina (2)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire3-tmb/b9fbee83c6c9a6353383a36b81d861211365965650_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/G0DUN34X7/that-day-the-fall-of-zhiganshina-2"
-        },
-        {
-          "title": "Episode 3 - A Dim Light in the Darkness of Despair - Humanity Rises Again (1)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire3-tmb/c7b6627f8880562f34268096f9c55c051366564160_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/G7PU450DJ/a-dim-light-in-the-darkness-of-despair-humanity-rises-again-1"
-        },
-        {
-          "title": "Episode 4 - Night of the Graduation Ceremony - Humanity Rises Again (2)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire2-tmb/941f10ee007bd7a2704d00dfb460c8fa1367145015_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/GX9UQD94W/night-of-the-graduation-ceremony-humanity-rises-again-2"
-        },
-        {
-          "title": "Episode 5 - First Battle - Battle of Trost (1)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire2-tmb/cc56e86eb68f3afde55d62e008fddb441367805554_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/G14U4324Q/first-battle-battle-of-trost-1"
-        },
-        {
-          "title": "Episode 6 - The World the Girl Saw - Battle for Trost (2)",
-          "thumbnail": "https://img1.ak.crunchyroll.com/i/spire4-tmb/0b9d827f813bd0f5b934721b7cce37d31368457914_full.jpg",
-          "url": "http://www.crunchyroll.com/watch/GJWU2M827/the-world-the-girl-saw-battle-for-trost-2"
-        }
-      ],
-      "external_ids": {
-        "mal": 38524,
-        "kitsu": 41982,
-        "tmdb": 1429,
-        "imdb": "tt2560140"
-      }
-    },
-    {
       "anime_id": "steins-gate-64v20a",
       "anilist_id": 9253,
       "title": {
@@ -1522,7 +1522,7 @@
       "episodes": 24,
       "duration": "24m",
       "average_score": 89,
-      "popularity": 613351,
+      "popularity": 613539,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -1711,7 +1711,7 @@
       "episodes": 13,
       "duration": "24m",
       "average_score": 89,
-      "popularity": 302095,
+      "popularity": 302183,
       "rating": "PG-13 - Teens 13 or older",
       "characters": [
         {
@@ -1902,7 +1902,7 @@
       "episodes": 25,
       "duration": "24m",
       "average_score": 85,
-      "popularity": 1090573,
+      "popularity": 1090908,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -2092,7 +2092,7 @@
       "episodes": 26,
       "duration": "24m",
       "average_score": 82,
-      "popularity": 1024767,
+      "popularity": 1025073,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -2280,7 +2280,7 @@
       "episodes": 24,
       "duration": "24m",
       "average_score": 84,
-      "popularity": 1008240,
+      "popularity": 1008590,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -2469,7 +2469,7 @@
       "episodes": 37,
       "duration": "23m",
       "average_score": 84,
-      "popularity": 993597,
+      "popularity": 993923,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -2657,7 +2657,7 @@
       "episodes": 13,
       "duration": "24m",
       "average_score": 76,
-      "popularity": 898754,
+      "popularity": 899026,
       "rating": "PG-13 - Teens 13 or older",
       "characters": [
         {
@@ -2845,7 +2845,7 @@
       "episodes": 148,
       "duration": "24m",
       "average_score": 89,
-      "popularity": 866347,
+      "popularity": 866606,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -3034,7 +3034,7 @@
       "episodes": 12,
       "duration": "24m",
       "average_score": 82,
-      "popularity": 787061,
+      "popularity": 787252,
       "rating": "PG-13 - Teens 13 or older",
       "characters": [
         {
@@ -3224,7 +3224,7 @@
       "episodes": 0,
       "duration": "24m",
       "average_score": 87,
-      "popularity": 778150,
+      "popularity": 778383,
       "rating": "PG-13 - Teens 13 or older",
       "characters": [
         {
@@ -3415,7 +3415,7 @@
       "episodes": 12,
       "duration": "24m",
       "average_score": 76,
-      "popularity": 762395,
+      "popularity": 762629,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -3604,7 +3604,7 @@
       "episodes": 12,
       "duration": "25m",
       "average_score": 85,
-      "popularity": 756314,
+      "popularity": 756532,
       "rating": "R - 17+ (violence & profanity)",
       "characters": [
         {
@@ -3760,28 +3760,28 @@
   ],
   "files": {
     "csv": {
-      "filename": "Anidb_2026-12-17_11-58-48_UTC+7.csv",
-      "size_bytes": 14534236,
+      "filename": "Anidb_2026-12-17_20-04-49_UTC+7.csv",
+      "size_bytes": 14534612,
       "human_size": "13.86 MB"
     },
     "xlsx": {
-      "filename": "Anidb_2026-12-17_11-58-48_UTC+7.xlsx",
-      "size_bytes": 5510988,
+      "filename": "Anidb_2026-12-17_20-04-49_UTC+7.xlsx",
+      "size_bytes": 5511381,
       "human_size": "5.26 MB"
     },
     "tar_gz": {
-      "filename": "Anidb_2026-12-17_11-58-48_UTC+7.tar.gz",
-      "size_bytes": 17862721,
-      "human_size": "17.04 MB"
+      "filename": "Anidb_2026-12-17_20-04-49_UTC+7.tar.gz",
+      "size_bytes": 17861022,
+      "human_size": "17.03 MB"
     },
     "zip": {
-      "filename": "Anidb_2026-12-17_11-58-48_UTC+7.zip",
-      "size_bytes": 18010150,
+      "filename": "Anidb_2026-12-17_20-04-49_UTC+7.zip",
+      "size_bytes": 18009927,
       "human_size": "17.18 MB"
     },
     "json": {
-      "filename": "Anidb_2026-12-17_11-58-48_UTC+7.json",
-      "size_bytes": 50446119,
+      "filename": "Anidb_2026-12-17_20-04-49_UTC+7.json",
+      "size_bytes": 50450858,
       "human_size": "48.11 MB"
     }
   }
