@@ -2,7 +2,7 @@
   "221027": {
     "id": 221027,
     "idMal": 65758,
-    "updatedAt": 1797595211,
+    "updatedAt": 1797613270,
     "title": {
       "romaji": "Haru no Arashi to Monster",
       "english": null,
@@ -151,7 +151,7 @@
   "221169": {
     "id": 221169,
     "idMal": 65767,
-    "updatedAt": 1797595312,
+    "updatedAt": 1797613225,
     "title": {
       "romaji": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
       "english": null,
@@ -230,7 +230,7 @@
   "221222": {
     "id": 221222,
     "idMal": 65775,
-    "updatedAt": 1797595209,
+    "updatedAt": 1797613204,
     "title": {
       "romaji": "Mado (2027)",
       "english": "Window between us",
@@ -328,7 +328,7 @@
   "221229": {
     "id": 221229,
     "idMal": 65778,
-    "updatedAt": 1797591608,
+    "updatedAt": 1797613232,
     "title": {
       "romaji": "Hoshitabi Shounen",
       "english": null,
@@ -468,7 +468,7 @@
   "221274": {
     "id": 221274,
     "idMal": null,
-    "updatedAt": 1797595258,
+    "updatedAt": 1797613256,
     "title": {
       "romaji": "Midori no Makibao (2027)",
       "english": null,
@@ -563,6 +563,183 @@
     },
     "characters": {
       "edges": []
+    },
+    "streamingEpisodes": []
+  },
+  "221292": {
+    "id": 221292,
+    "idMal": null,
+    "updatedAt": 1797613285,
+    "title": {
+      "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen Part 2",
+      "english": null,
+      "native": "桃源暗鬼 日光・華厳の滝編 二クール"
+    },
+    "type": "ANIME",
+    "format": "TV",
+    "status": "NOT_YET_RELEASED",
+    "description": "The second cour of <i>Tougen Anki: Nikko・Kegon no Taki-hen</i>.",
+    "episodes": null,
+    "duration": null,
+    "season": "SPRING",
+    "seasonYear": 2027,
+    "startDate": {
+      "year": 2027,
+      "month": 4,
+      "day": null
+    },
+    "endDate": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221292-wWLi2MUTD980.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221292-wWLi2MUTD980.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221292-wWLi2MUTD980.jpg",
+      "color": "#e4a135"
+    },
+    "bannerImage": null,
+    "genres": [
+      "Action",
+      "Mystery",
+      "Supernatural"
+    ],
+    "synonyms": [
+      "Tougen Anki Season 2 Part 2",
+      "桃源暗鬼 2期 二クール",
+      "TOUGEN ANKI: Nikko Kegon Falls Arc Cour 2"
+    ],
+    "averageScore": null,
+    "popularity": 0,
+    "isAdult": false,
+    "source": "MANGA",
+    "countryOfOrigin": "JP",
+    "tags": [],
+    "studios": {
+      "nodes": [
+        {
+          "name": "Studio Hibari"
+        }
+      ]
+    },
+    "trailer": null,
+    "nextAiringEpisode": null,
+    "relations": {
+      "edges": [
+        {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 119968,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Tougen Anki",
+              "english": "Tougen Anki: Legend of the Cursed Blood",
+              "native": "桃源暗鬼"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 204650,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+              "english": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+              "native": "桃源暗鬼 日光・華厳の滝編"
+            }
+          }
+        }
+      ]
+    },
+    "characters": {
+      "edges": [
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 174901,
+            "name": {
+              "full": "Shiki Ichinose",
+              "native": "一ノ瀬四季",
+              "userPreferred": "Shiki Ichinose"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b174901-vsAAYYr9HU1T.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b174901-vsAAYYr9HU1T.png"
+            }
+          },
+          "voiceActors": []
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 181339,
+            "name": {
+              "full": "Naito Mudano",
+              "native": "無陀野無人",
+              "userPreferred": "Naito Mudano"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b181339-wh2LH48Bw3tN.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b181339-wh2LH48Bw3tN.png"
+            }
+          },
+          "voiceActors": []
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 281633,
+            "name": {
+              "full": "Hayate Todoroki",
+              "native": "等々力颯",
+              "userPreferred": "Hayate Todoroki"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b281633-OYdml76bmq8r.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b281633-OYdml76bmq8r.png"
+            }
+          },
+          "voiceActors": []
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 409026,
+            "name": {
+              "full": "Hizumi Momotsugi",
+              "native": "桃次歪",
+              "userPreferred": "Hizumi Momotsugi"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b409026-7x4KxE0ifZXf.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b409026-7x4KxE0ifZXf.jpg"
+            }
+          },
+          "voiceActors": []
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 409027,
+            "name": {
+              "full": "Kusabi Momoura",
+              "native": "桃裏楔",
+              "userPreferred": "Kusabi Momoura"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b409027-xcX1qFzcUaSJ.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b409027-xcX1qFzcUaSJ.jpg"
+            }
+          },
+          "voiceActors": []
+        }
+      ]
     },
     "streamingEpisodes": []
   }
