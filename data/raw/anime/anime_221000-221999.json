@@ -2,7 +2,7 @@
   "221027": {
     "id": 221027,
     "idMal": 65758,
-    "updatedAt": 1797562813,
+    "updatedAt": 1797595211,
     "title": {
       "romaji": "Haru no Arashi to Monster",
       "english": null,
@@ -41,7 +41,7 @@
       "Spring Storm and Monster"
     ],
     "averageScore": null,
-    "popularity": 786,
+    "popularity": 873,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -151,7 +151,7 @@
   "221169": {
     "id": 221169,
     "idMal": 65767,
-    "updatedAt": 1797562817,
+    "updatedAt": 1797595312,
     "title": {
       "romaji": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
       "english": null,
@@ -188,7 +188,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 166,
+    "popularity": 247,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -230,7 +230,7 @@
   "221222": {
     "id": 221222,
     "idMal": 65775,
-    "updatedAt": 1797562804,
+    "updatedAt": 1797595209,
     "title": {
       "romaji": "Mado (2027)",
       "english": "Window between us",
@@ -266,7 +266,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 1508,
+    "popularity": 6803,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -328,7 +328,7 @@
   "221229": {
     "id": 221229,
     "idMal": 65778,
-    "updatedAt": 1797559211,
+    "updatedAt": 1797591608,
     "title": {
       "romaji": "Hoshitabi Shounen",
       "english": null,
@@ -368,7 +368,7 @@
       "Planetarium Ghost Travel"
     ],
     "averageScore": null,
-    "popularity": 0,
+    "popularity": 606,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -381,6 +381,21 @@
       {
         "name": "Travel",
         "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Cyberpunk",
+        "rank": 20,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Work",
+        "rank": 20,
         "isMediaSpoiler": false
       }
     ],
@@ -447,6 +462,107 @@
           ]
         }
       ]
+    },
+    "streamingEpisodes": []
+  },
+  "221274": {
+    "id": 221274,
+    "idMal": null,
+    "updatedAt": 1797595258,
+    "title": {
+      "romaji": "Midori no Makibao (2027)",
+      "english": null,
+      "native": "みどりのマキバオー (2027)"
+    },
+    "type": "ANIME",
+    "format": null,
+    "status": "NOT_YET_RELEASED",
+    "description": "Commemorating the 30th anniversary of the TV anime, a new anime project for the series.\n<br><br>\n<i>Note: Title and relations are provisional and subject to change.</i>",
+    "episodes": null,
+    "duration": null,
+    "season": "SPRING",
+    "seasonYear": 2027,
+    "startDate": {
+      "year": 2027,
+      "month": null,
+      "day": null
+    },
+    "endDate": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221274-TIZ2p0CO17wM.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221274-TIZ2p0CO17wM.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221274-TIZ2p0CO17wM.jpg",
+      "color": "#5dc9f1"
+    },
+    "bannerImage": null,
+    "genres": [
+      "Comedy",
+      "Sports"
+    ],
+    "synonyms": [],
+    "averageScore": null,
+    "popularity": 17,
+    "isAdult": false,
+    "source": "MANGA",
+    "countryOfOrigin": "JP",
+    "tags": [],
+    "studios": {
+      "nodes": []
+    },
+    "trailer": null,
+    "nextAiringEpisode": null,
+    "relations": {
+      "edges": [
+        {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 56125,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Midori no Makibao",
+              "english": null,
+              "native": "みどりのマキバオー"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 3550,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Midori no Makibao",
+              "english": null,
+              "native": "みどりのマキバオー"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 153840,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Midori no Makibao: Owaranai Chоusen!!",
+              "english": null,
+              "native": "みどりのマキバオー 終わらない挑戦!!"
+            }
+          }
+        }
+      ]
+    },
+    "characters": {
+      "edges": []
     },
     "streamingEpisodes": []
   }
