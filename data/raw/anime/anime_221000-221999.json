@@ -2,7 +2,7 @@
   "221027": {
     "id": 221027,
     "idMal": 65758,
-    "updatedAt": 1797710417,
+    "updatedAt": 1797735666,
     "title": {
       "romaji": "Haru no Arashi to Monster",
       "english": null,
@@ -156,7 +156,7 @@
   "221169": {
     "id": 221169,
     "idMal": 65767,
-    "updatedAt": 1797710488,
+    "updatedAt": 1797735668,
     "title": {
       "romaji": "Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.",
       "english": null,
@@ -235,7 +235,7 @@
   "221222": {
     "id": 221222,
     "idMal": 65775,
-    "updatedAt": 1797710405,
+    "updatedAt": 1797735619,
     "title": {
       "romaji": "Mado (2027)",
       "english": "Window between us",
@@ -333,7 +333,7 @@
   "221229": {
     "id": 221229,
     "idMal": 65778,
-    "updatedAt": 1797710442,
+    "updatedAt": 1797732117,
     "title": {
       "romaji": "Hoshitabi Shounen",
       "english": null,
@@ -473,7 +473,7 @@
   "221274": {
     "id": 221274,
     "idMal": null,
-    "updatedAt": 1797710493,
+    "updatedAt": 1797735623,
     "title": {
       "romaji": "Midori no Makibao (2027)",
       "english": null,
@@ -574,7 +574,7 @@
   "221292": {
     "id": 221292,
     "idMal": null,
-    "updatedAt": 1797710408,
+    "updatedAt": 1797732012,
     "title": {
       "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen Part 2",
       "english": null,
@@ -751,7 +751,7 @@
   "221308": {
     "id": 221308,
     "idMal": 65785,
-    "updatedAt": 1797710418,
+    "updatedAt": 1797735624,
     "title": {
       "romaji": "Last Boss Shoujo Akari: Watashi yori Tsuyoi Yatsu no Ai ni Gendai ni Iku",
       "english": "Akari The Final Boss Girl",
@@ -894,7 +894,7 @@
   "221311": {
     "id": 221311,
     "idMal": 65786,
-    "updatedAt": 1797710406,
+    "updatedAt": 1797735607,
     "title": {
       "romaji": "Boku no Hero Academia Movie (Provisional Title)",
       "english": null,
@@ -939,7 +939,33 @@
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
-    "tags": [],
+    "tags": [
+      {
+        "name": "Super Power",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Superhero",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Urban Fantasy",
+        "rank": 79,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Shounen",
+        "rank": 60,
+        "isMediaSpoiler": false
+      },
+      {
+        "name": "Male Protagonist",
+        "rank": 60,
+        "isMediaSpoiler": false
+      }
+    ],
     "studios": {
       "nodes": [
         {
@@ -1079,6 +1105,197 @@
           "voiceActors": []
         }
       ]
+    },
+    "streamingEpisodes": []
+  },
+  "221343": {
+    "id": 221343,
+    "idMal": null,
+    "updatedAt": 1797737256,
+    "title": {
+      "romaji": "Katekyou Hitman REBORN! (Shin Anime)",
+      "english": null,
+      "native": "家庭教師ヒットマンREBORN! (新アニメ)"
+    },
+    "type": "ANIME",
+    "format": null,
+    "status": "NOT_YET_RELEASED",
+    "description": "A new anime project for <i>Katekyou Hitman REBORN!</i>\n\n<br><br>\n<i>Note: Title and relations are provisional and subject to change.</i>",
+    "episodes": null,
+    "duration": null,
+    "season": null,
+    "seasonYear": null,
+    "startDate": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "endDate": {
+      "year": null,
+      "month": null,
+      "day": null
+    },
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221343-BEBMZUOx6sDc.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221343-BEBMZUOx6sDc.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221343-BEBMZUOx6sDc.jpg",
+      "color": "#ffc943"
+    },
+    "bannerImage": null,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Sci-Fi",
+      "Slice of Life",
+      "Supernatural"
+    ],
+    "synonyms": [
+      "REBORN! New Anime Project",
+      "RE! Anime!"
+    ],
+    "averageScore": null,
+    "popularity": 0,
+    "isAdult": false,
+    "source": "MANGA",
+    "countryOfOrigin": "JP",
+    "tags": [],
+    "studios": {
+      "nodes": []
+    },
+    "trailer": null,
+    "nextAiringEpisode": null,
+    "relations": {
+      "edges": [
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 1604,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Katekyou Hitman REBORN!",
+              "english": "REBORN!",
+              "native": "家庭教師ヒットマンREBORN!"
+            }
+          }
+        },
+        {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 30047,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Katekyo Hitman REBORN!",
+              "english": "Reborn!",
+              "native": "家庭教師ヒットマンREBORN!"
+            }
+          }
+        }
+      ]
+    },
+    "characters": {
+      "edges": [
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 670,
+            "name": {
+              "full": "Tsunayoshi Sawada",
+              "native": "沢田綱吉",
+              "userPreferred": "Tsunayoshi Sawada"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b670-ZK5VTiy59C1M.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b670-ZK5VTiy59C1M.png"
+            }
+          },
+          "voiceActors": []
+        },
+        {
+          "role": "MAIN",
+          "node": {
+            "id": 671,
+            "name": {
+              "full": "Reborn",
+              "native": "リボーン",
+              "userPreferred": "Reborn"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b671-G7Z01vwnpbxS.png",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b671-G7Z01vwnpbxS.png"
+            }
+          },
+          "voiceActors": []
+        }
+      ]
+    },
+    "streamingEpisodes": []
+  },
+  "221333": {
+    "id": 221333,
+    "idMal": 64536,
+    "updatedAt": 1797735625,
+    "title": {
+      "romaji": "Qu Ni de Dao",
+      "english": null,
+      "native": "去你的岛"
+    },
+    "type": "ANIME",
+    "format": "MOVIE",
+    "status": "FINISHED",
+    "description": "An origami crane from an ex-boyfriend, a fantastical island built from his memories, a rabbit that has lost its memories, and traces—partially obscured—of a love that once was and the separation that followed.<br><br>\n\n(Source: bilibili, translated)",
+    "episodes": 1,
+    "duration": 119,
+    "season": "SUMMER",
+    "seasonYear": 2026,
+    "startDate": {
+      "year": 2026,
+      "month": 8,
+      "day": 7
+    },
+    "endDate": {
+      "year": 2026,
+      "month": 8,
+      "day": 7
+    },
+    "coverImage": {
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221333-swDZVImNUqMA.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx221333-swDZVImNUqMA.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx221333-swDZVImNUqMA.jpg",
+      "color": "#f1bb5d"
+    },
+    "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/221333-AhWFeudobldC.jpg",
+    "genres": [
+      "Adventure",
+      "Fantasy",
+      "Romance"
+    ],
+    "synonyms": [
+      "To Your Island"
+    ],
+    "averageScore": null,
+    "popularity": 0,
+    "isAdult": false,
+    "source": "OTHER",
+    "countryOfOrigin": "CN",
+    "tags": [],
+    "studios": {
+      "nodes": [
+        {
+          "name": "Enlight Animation"
+        }
+      ]
+    },
+    "trailer": null,
+    "nextAiringEpisode": null,
+    "relations": {
+      "edges": []
+    },
+    "characters": {
+      "edges": []
     },
     "streamingEpisodes": []
   }
