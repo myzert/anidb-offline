@@ -2,7 +2,7 @@
   "198561": {
     "id": 198561,
     "idMal": 62144,
-    "updatedAt": 1797728522,
+    "updatedAt": 1797764507,
     "title": {
       "romaji": "Potion, Wagami wo Tasukeru",
       "english": "I Saved Myself with a Potion!: Life in Another World",
@@ -40,7 +40,7 @@
       "Potion, Waga mi wo Tasukeru"
     ],
     "averageScore": 58,
-    "popularity": 7961,
+    "popularity": 7969,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -297,10 +297,10 @@
   "198966": {
     "id": 198966,
     "idMal": 62516,
-    "updatedAt": 1797735627,
+    "updatedAt": 1797764401,
     "title": {
       "romaji": "Dandadan 3rd Season",
-      "english": null,
+      "english": "DAN DA DAN Season 3",
       "native": "ダンダダン 第3期"
     },
     "type": "ANIME",
@@ -309,11 +309,11 @@
     "description": "The third season of <i>Dandadan</i>.",
     "episodes": null,
     "duration": null,
-    "season": null,
-    "seasonYear": null,
+    "season": "SUMMER",
+    "seasonYear": 2027,
     "startDate": {
       "year": 2027,
-      "month": null,
+      "month": 7,
       "day": null
     },
     "endDate": {
@@ -322,10 +322,10 @@
       "day": null
     },
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-9Ji1GwIyRiiu.jpg",
-      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-9Ji1GwIyRiiu.jpg",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx198966-9Ji1GwIyRiiu.jpg",
-      "color": "#e450ae"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198966-haEbqTzCjuim.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx198966-haEbqTzCjuim.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx198966-haEbqTzCjuim.jpg",
+      "color": "#f1d60d"
     },
     "bannerImage": null,
     "genres": [
@@ -340,7 +340,7 @@
       "DAN DA DAN Season 3"
     ],
     "averageScore": null,
-    "popularity": 58882,
+    "popularity": 59187,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -454,6 +454,20 @@
               "native": "ダンダダン 第2期"
             }
           }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 221347,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "NOT_YET_RELEASED",
+            "title": {
+              "romaji": "Dandadan Movie",
+              "english": null,
+              "native": "劇場版 ダンダダン"
+            }
+          }
         }
       ]
     },
@@ -533,7 +547,21 @@
               "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b289256-HEnb2zsSwsrF.png"
             }
           },
-          "voiceActors": []
+          "voiceActors": [
+            {
+              "id": 121961,
+              "name": {
+                "full": "Konomi Kohara",
+                "native": "小原好美",
+                "userPreferred": "Konomi Kohara"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n121961-TaMewK1taQm6.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n121961-TaMewK1taQm6.png"
+              }
+            }
+          ]
         },
         {
           "role": "SUPPORTING",
@@ -624,6 +652,36 @@
               }
             }
           ]
+        },
+        {
+          "role": "SUPPORTING",
+          "node": {
+            "id": 309829,
+            "name": {
+              "full": "Reiko Kashima",
+              "native": "カシマレイコ",
+              "userPreferred": "Reiko Kashima"
+            },
+            "image": {
+              "large": "https://s4.anilist.co/file/anilistcdn/character/large/b309829-j4DXMEvakl2f.jpg",
+              "medium": "https://s4.anilist.co/file/anilistcdn/character/medium/b309829-j4DXMEvakl2f.jpg"
+            }
+          },
+          "voiceActors": [
+            {
+              "id": 95034,
+              "name": {
+                "full": "Yuu Kobayashi",
+                "native": "小林ゆう",
+                "userPreferred": "Yuu Kobayashi"
+              },
+              "language": "JAPANESE",
+              "image": {
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n95034-AwobjrcmkMi9.png",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n95034-AwobjrcmkMi9.png"
+              }
+            }
+          ]
         }
       ]
     },
@@ -632,7 +690,7 @@
   "198373": {
     "id": 198373,
     "idMal": 62421,
-    "updatedAt": 1797735711,
+    "updatedAt": 1797760906,
     "title": {
       "romaji": "Ansatsu Kyoushitsu: Minna no Jikan",
       "english": "Assassination Classroom the Movie: Our Time",
@@ -677,7 +735,7 @@
       "Assassination Classroom: El tiempo que compartimos"
     ],
     "averageScore": 76,
-    "popularity": 16393,
+    "popularity": 16406,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1526,7 +1584,7 @@
   "198374": {
     "id": 198374,
     "idMal": 62432,
-    "updatedAt": 1797732085,
+    "updatedAt": 1797760898,
     "title": {
       "romaji": "Jingai Kyoushitsu no Ningengirai Kyoushi",
       "english": "A Misanthrope Teaches a Class for Demi-Humans",
@@ -1568,7 +1626,7 @@
       "ห้องเรียนต่างสายพันธุ์ ของอาจารย์ผู้เกลียดมนุษย์"
     ],
     "averageScore": 64,
-    "popularity": 18635,
+    "popularity": 18643,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2122,7 +2180,7 @@
   "198188": {
     "id": 198188,
     "idMal": 62405,
-    "updatedAt": 1797735669,
+    "updatedAt": 1797764419,
     "title": {
       "romaji": "Fujimoto Tatsuki 17-26",
       "english": "Tatsuki Fujimoto 17-26",
@@ -2181,7 +2239,7 @@
       "妹の姉"
     ],
     "averageScore": 79,
-    "popularity": 53407,
+    "popularity": 53439,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3313,7 +3371,7 @@
   "198709": {
     "id": 198709,
     "idMal": 62476,
-    "updatedAt": 1797735695,
+    "updatedAt": 1797764453,
     "title": {
       "romaji": "Tefuda ga Oome no Victoria",
       "english": "Victoria of Many Faces",
@@ -3354,7 +3412,7 @@
       "วิกตอเรียผู้มีสารพัดไพ่ลับในมือ"
     ],
     "averageScore": 74,
-    "popularity": 18063,
+    "popularity": 18087,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3822,7 +3880,7 @@
   "198409": {
     "id": 198409,
     "idMal": 62435,
-    "updatedAt": 1797735696,
+    "updatedAt": 1797764445,
     "title": {
       "romaji": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
       "english": "The World's Strongest Rearguard",
@@ -3862,7 +3920,7 @@
       "กองหลังที่แกร่งที่สุดในโลก -นักสำรวจหน้าใหม่ ณ แดนเขาวงกต-"
     ],
     "averageScore": 57,
-    "popularity": 32328,
+    "popularity": 32355,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4196,7 +4254,7 @@
   "198376": {
     "id": 198376,
     "idMal": 62430,
-    "updatedAt": 1797735711,
+    "updatedAt": 1797760906,
     "title": {
       "romaji": "BanG Dream! Yume∞Mita",
       "english": "BanG Dream! YUME∞MITA",
@@ -4237,7 +4295,7 @@
       "BanG Dream! Yumemita"
     ],
     "averageScore": 75,
-    "popularity": 8975,
+    "popularity": 8983,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -5150,7 +5208,7 @@
   "198946": {
     "id": 198946,
     "idMal": 62513,
-    "updatedAt": 1797732080,
+    "updatedAt": 1797764687,
     "title": {
       "romaji": "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
       "english": "Clevatess Season 2",
@@ -5192,7 +5250,7 @@
       "เคลวาเทส อสูรจอมราชัน Ⅱ"
     ],
     "averageScore": 78,
-    "popularity": 53590,
+    "popularity": 53628,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6039,7 +6097,7 @@
   "198727": {
     "id": 198727,
     "idMal": 62484,
-    "updatedAt": 1797735641,
+    "updatedAt": 1797764692,
     "title": {
       "romaji": "Chitose-kun wa Ramune Bin no Naka Part 2",
       "english": "Chitose Is in the Ramune Bottle 2nd Cour",
@@ -6081,7 +6139,7 @@
       "ชีวิตรสโซดาของจิโตเสะคุง 2"
     ],
     "averageScore": 78,
-    "popularity": 19180,
+    "popularity": 19232,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -6123,7 +6181,7 @@
       },
       {
         "name": "Philosophy",
-        "rank": 56,
+        "rank": 60,
         "isMediaSpoiler": false
       },
       {
@@ -6165,7 +6223,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1797948000,
-      "timeUntilAiring": 210245,
+      "timeUntilAiring": 180966,
       "episode": 11
     },
     "relations": {
@@ -6583,7 +6641,7 @@
   "198113": {
     "id": 198113,
     "idMal": 62391,
-    "updatedAt": 1797735649,
+    "updatedAt": 1797764744,
     "title": {
       "romaji": "Kill Ao",
       "english": "KILL BLUE",
@@ -6623,7 +6681,7 @@
       "Убивая юность"
     ],
     "averageScore": 74,
-    "popularity": 53198,
+    "popularity": 53251,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -7590,7 +7648,7 @@
   "198728": {
     "id": 198728,
     "idMal": 62483,
-    "updatedAt": 1797735628,
+    "updatedAt": 1797764688,
     "title": {
       "romaji": "Kaze wo Tsugumono",
       "english": "Inherit the Winds",
@@ -7630,7 +7688,7 @@
       "KazeTsugu"
     ],
     "averageScore": null,
-    "popularity": 4122,
+    "popularity": 4200,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7677,7 +7735,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799591400,
-      "timeUntilAiring": 1853644,
+      "timeUntilAiring": 1824366,
       "episode": 1
     },
     "relations": {
@@ -8188,7 +8246,7 @@
   "198939": {
     "id": 198939,
     "idMal": 62512,
-    "updatedAt": 1797735677,
+    "updatedAt": 1797764434,
     "title": {
       "romaji": "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou 3rd Season",
       "english": "Reborn as a Vending Machine, I Now Wander the Dungeon Season 3",
@@ -8231,7 +8289,7 @@
       "Reborn as a Vending Machine, I Now Wander the Dungeon Season 3"
     ],
     "averageScore": 67,
-    "popularity": 17504,
+    "popularity": 17521,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9149,7 +9207,7 @@
   "198117": {
     "id": 198117,
     "idMal": 62378,
-    "updatedAt": 1797724926,
+    "updatedAt": 1797757759,
     "title": {
       "romaji": "GANGLION",
       "english": null,
@@ -9186,7 +9244,7 @@
     ],
     "synonyms": [],
     "averageScore": 61,
-    "popularity": 4082,
+    "popularity": 4083,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -9491,7 +9549,7 @@
   "198692": {
     "id": 198692,
     "idMal": 62469,
-    "updatedAt": 1797725303,
+    "updatedAt": 1797764507,
     "title": {
       "romaji": "Izure Saikyou no Renkinjutsushi? 2nd Season",
       "english": null,
@@ -9530,7 +9588,7 @@
       "Possibly the Greatest Alchemist of All Time Season 2"
     ],
     "averageScore": null,
-    "popularity": 7388,
+    "popularity": 7393,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -10398,7 +10456,7 @@
   "198705": {
     "id": 198705,
     "idMal": 62244,
-    "updatedAt": 1797710504,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Quanzhi Gaoshou 4",
       "english": null,
@@ -10436,7 +10494,7 @@
       "The King's Avatar 4"
     ],
     "averageScore": null,
-    "popularity": 2503,
+    "popularity": 2506,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10592,7 +10650,7 @@
   "198701": {
     "id": 198701,
     "idMal": 61921,
-    "updatedAt": 1797717707,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Shen Mu 3",
       "english": null,
@@ -10632,7 +10690,7 @@
       "Tomb of Fallen Gods 3"
     ],
     "averageScore": 68,
-    "popularity": 443,
+    "popularity": 444,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10678,7 +10736,7 @@
   "198706": {
     "id": 198706,
     "idMal": 61556,
-    "updatedAt": 1797735632,
+    "updatedAt": 1797764482,
     "title": {
       "romaji": "Da Zhu Zai 2",
       "english": "The Great Ruler 2nd Season",
@@ -10716,7 +10774,7 @@
     ],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 634,
+    "popularity": 637,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10800,7 +10858,7 @@
   "198749": {
     "id": 198749,
     "idMal": 62246,
-    "updatedAt": 1797732117,
+    "updatedAt": 1797757743,
     "title": {
       "romaji": "Yi Ren Zhi Xia 6",
       "english": "The Outcast Season 6",
@@ -10840,7 +10898,7 @@
       "Hitori No Shita: The Outcast 6th Season"
     ],
     "averageScore": 62,
-    "popularity": 1579,
+    "popularity": 1581,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -11398,7 +11456,7 @@
   "198044": {
     "id": 198044,
     "idMal": 64053,
-    "updatedAt": 1797584955,
+    "updatedAt": 1797757761,
     "title": {
       "romaji": "Juurin Oukoku: Elf Oukoku wa Kyodai Naedoko ni",
       "english": null,
@@ -11435,7 +11493,7 @@
     ],
     "synonyms": [],
     "averageScore": 50,
-    "popularity": 421,
+    "popularity": 423,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -11481,7 +11539,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1801753200,
-      "timeUntilAiring": 4157724,
+      "timeUntilAiring": 3986141,
       "episode": 2
     },
     "relations": {
@@ -11631,7 +11689,7 @@
   "198048": {
     "id": 198048,
     "idMal": 62380,
-    "updatedAt": 1797724926,
+    "updatedAt": 1797757761,
     "title": {
       "romaji": "Natsuzuma",
       "english": null,
@@ -11669,7 +11727,7 @@
       "A Midsummer NTR Dream"
     ],
     "averageScore": 69,
-    "popularity": 1161,
+    "popularity": 1162,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11836,7 +11894,7 @@
   "198312": {
     "id": 198312,
     "idMal": 62428,
-    "updatedAt": 1797725303,
+    "updatedAt": 1797757753,
     "title": {
       "romaji": "Heika Watashi wo Wasurete Kudasai",
       "english": null,
@@ -11875,7 +11933,7 @@
       "Forget That Night, Your Majesty"
     ],
     "averageScore": 52,
-    "popularity": 4268,
+    "popularity": 4270,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12183,7 +12241,7 @@
   "198344": {
     "id": 198344,
     "idMal": 62537,
-    "updatedAt": 1797671336,
+    "updatedAt": 1797757752,
     "title": {
       "romaji": "Mesu wo Karu Mura",
       "english": null,
@@ -12219,7 +12277,7 @@
     ],
     "synonyms": [],
     "averageScore": 54,
-    "popularity": 595,
+    "popularity": 596,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12275,7 +12333,7 @@
   "198368": {
     "id": 198368,
     "idMal": 62508,
-    "updatedAt": 1797671335,
+    "updatedAt": 1797764494,
     "title": {
       "romaji": "Doraemon: Shin Nobita no Kaitei Kiganjou",
       "english": null,
@@ -12314,7 +12372,7 @@
       "Doraemon the Movie: New Nobita and the Castle of the Undersea Devil"
     ],
     "averageScore": 66,
-    "popularity": 910,
+    "popularity": 908,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12707,7 +12765,7 @@
   "198369": {
     "id": 198369,
     "idMal": 62387,
-    "updatedAt": 1797735711,
+    "updatedAt": 1797757751,
     "title": {
       "romaji": "Meitantei Conan: Highway no Datenshi",
       "english": "Detective Conan: Fallen Angel of the Highway",
@@ -12749,7 +12807,7 @@
       "Detectiu Conan: L'ángel caigut de la carretera"
     ],
     "averageScore": 70,
-    "popularity": 2547,
+    "popularity": 2548,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -13636,7 +13694,7 @@
   "198511": {
     "id": 198511,
     "idMal": 62686,
-    "updatedAt": 1797671331,
+    "updatedAt": 1797757748,
     "title": {
       "romaji": "Seifuku wa Kita mama de",
       "english": null,
@@ -13672,7 +13730,7 @@
     ],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 1248,
+    "popularity": 1250,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -13810,7 +13868,7 @@
   "198560": {
     "id": 198560,
     "idMal": 62238,
-    "updatedAt": 1797732117,
+    "updatedAt": 1797757747,
     "title": {
       "romaji": "Dungeons & Television",
       "english": null,
@@ -13850,7 +13908,7 @@
       "Підземелля & Телебачення"
     ],
     "averageScore": 62,
-    "popularity": 1719,
+    "popularity": 1720,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -14201,7 +14259,7 @@
   "198663": {
     "id": 198663,
     "idMal": 62507,
-    "updatedAt": 1797735667,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "KAIJU DECODE: Aidara no Yubiwa",
       "english": null,
@@ -14240,7 +14298,7 @@
       "Kaiju Decode: The Ring of Aidara"
     ],
     "averageScore": null,
-    "popularity": 439,
+    "popularity": 441,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -14350,7 +14408,7 @@
   "198695": {
     "id": 198695,
     "idMal": 60586,
-    "updatedAt": 1797671327,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Kaiju Ditan Mai Dali",
       "english": "The Most Powerful Vendor",
@@ -14390,7 +14448,7 @@
       "Open a Street Stall and Sell Vigorously"
     ],
     "averageScore": 65,
-    "popularity": 628,
+    "popularity": 629,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14422,7 +14480,7 @@
   "198698": {
     "id": 198698,
     "idMal": 61748,
-    "updatedAt": 1797498532,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Douluo Dalu Movie: Jiandao Chen Xin",
       "english": null,
@@ -14460,7 +14518,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 285,
+    "popularity": 286,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14506,7 +14564,7 @@
   "198703": {
     "id": 198703,
     "idMal": 62262,
-    "updatedAt": 1797584938,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Wu Sui Xinghe",
       "english": "Martial Conqueror of the Cosmos",
@@ -14546,7 +14604,7 @@
       "Martial Shattered Galaxy"
     ],
     "averageScore": null,
-    "popularity": 198,
+    "popularity": 199,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -14783,7 +14841,7 @@
   "198726": {
     "id": 198726,
     "idMal": null,
-    "updatedAt": 1797725303,
+    "updatedAt": 1797757743,
     "title": {
       "romaji": "Chainsaw Biyori",
       "english": "Chainsaw Days",
@@ -14820,7 +14878,7 @@
     ],
     "synonyms": [],
     "averageScore": 74,
-    "popularity": 3818,
+    "popularity": 3822,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -15068,7 +15126,7 @@
   "198745": {
     "id": 198745,
     "idMal": 61846,
-    "updatedAt": 1797066524,
+    "updatedAt": 1797757743,
     "title": {
       "romaji": "Shuukan Ranobe Anime",
       "english": null,
@@ -15111,7 +15169,7 @@
       "Marie Antoinette ni Tensei Shita node, Zenryoku de Guillotine wo Kaihi Shimasu (マリー・アントワネットに転生したので全力でギロチンを回避します)"
     ],
     "averageScore": null,
-    "popularity": 434,
+    "popularity": 435,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -15536,7 +15594,7 @@
   "198767": {
     "id": 198767,
     "idMal": 62897,
-    "updatedAt": 1797735704,
+    "updatedAt": 1797757742,
     "title": {
       "romaji": "Ichigo Aika: Zatsu de Namaiki na Imouto to Warikirenai Ani",
       "english": "Ichigo Aika: Strawberry Elegy",
@@ -15576,7 +15634,7 @@
       "Aika. Caprichos prohibidos"
     ],
     "averageScore": 59,
-    "popularity": 3504,
+    "popularity": 3512,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -15867,7 +15925,7 @@
   "198699": {
     "id": 198699,
     "idMal": 61090,
-    "updatedAt": 1797239329,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Zui Qiang Shengji",
       "english": null,
@@ -15907,7 +15965,7 @@
       "The Strongest Upgrade"
     ],
     "averageScore": null,
-    "popularity": 148,
+    "popularity": 149,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -15938,7 +15996,7 @@
   "198708": {
     "id": 198708,
     "idMal": 60426,
-    "updatedAt": 1797735671,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Huyao Xiao Hongniang: Huang Feng Ling",
       "english": null,
@@ -15979,7 +16037,7 @@
       "Fox Spirit Matchmaker 13"
     ],
     "averageScore": null,
-    "popularity": 180,
+    "popularity": 182,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -16029,7 +16087,7 @@
   "198697": {
     "id": 198697,
     "idMal": 61621,
-    "updatedAt": 1797728522,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Yun Shen Buzhi Meng",
       "english": "Eclipse of Illusion",
@@ -16071,7 +16129,7 @@
       "คราสมายา หวนสู่สังหาร"
     ],
     "averageScore": 70,
-    "popularity": 639,
+    "popularity": 641,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -16243,7 +16301,7 @@
   "198707": {
     "id": 198707,
     "idMal": 61610,
-    "updatedAt": 1797710504,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Yuan Zun (2027)",
       "english": "Dragon Prince Yuan Remaked",
@@ -16281,7 +16339,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 273,
+    "popularity": 275,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -16846,7 +16904,7 @@
   "198046": {
     "id": 198046,
     "idMal": 62369,
-    "updatedAt": 1797735711,
+    "updatedAt": 1797757761,
     "title": {
       "romaji": "Do S na Pet",
       "english": null,
@@ -16882,7 +16940,7 @@
     ],
     "synonyms": [],
     "averageScore": 57,
-    "popularity": 603,
+    "popularity": 608,
     "isAdult": true,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17200,7 +17258,7 @@
   "198380": {
     "id": 198380,
     "idMal": 62341,
-    "updatedAt": 1797400910,
+    "updatedAt": 1797764507,
     "title": {
       "romaji": "SUPER NINJA NEKO",
       "english": null,
@@ -17236,7 +17294,7 @@
     ],
     "synonyms": [],
     "averageScore": 50,
-    "popularity": 213,
+    "popularity": 214,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -18219,7 +18277,7 @@
   "198412": {
     "id": 198412,
     "idMal": 27849,
-    "updatedAt": 1797714106,
+    "updatedAt": 1797757750,
     "title": {
       "romaji": "Nezumi-kun no Chokki",
       "english": null,
@@ -18255,7 +18313,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 41,
+    "popularity": 42,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -19477,7 +19535,7 @@
   "198704": {
     "id": 198704,
     "idMal": 62279,
-    "updatedAt": 1797239329,
+    "updatedAt": 1797757744,
     "title": {
       "romaji": "Wangu Jian Di",
       "english": null,
@@ -19518,7 +19576,7 @@
       "The Sword Emperor of Eternity"
     ],
     "averageScore": null,
-    "popularity": 96,
+    "popularity": 97,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -19545,7 +19603,7 @@
   "198748": {
     "id": 198748,
     "idMal": 62445,
-    "updatedAt": 1797498531,
+    "updatedAt": 1797757743,
     "title": {
       "romaji": "Tianming Dashenhuang",
       "english": null,
@@ -19585,7 +19643,7 @@
       "The Divine Emperor of Destiny"
     ],
     "averageScore": null,
-    "popularity": 124,
+    "popularity": 125,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
