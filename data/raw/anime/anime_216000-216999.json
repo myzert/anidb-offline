@@ -2,7 +2,7 @@
   "216557": {
     "id": 216557,
     "idMal": 63157,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Keroro Gunsou☆",
       "english": "KERORO☆",
@@ -41,7 +41,7 @@
       "Sgt. Frog☆"
     ],
     "averageScore": 59,
-    "popularity": 2217,
+    "popularity": 2221,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -165,7 +165,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799454600,
-      "timeUntilAiring": 589261,
+      "timeUntilAiring": 559390,
       "episode": 13
     },
     "relations": {
@@ -959,7 +959,7 @@
   "216620": {
     "id": 216620,
     "idMal": 62734,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Lingjing Xingzhe",
       "english": "Spiritual Realm Walker",
@@ -997,7 +997,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 309,
+    "popularity": 320,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -1043,7 +1043,7 @@
   "216624": {
     "id": 216624,
     "idMal": 64950,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Shishite Ikiru SSS-kyuu Hunter",
       "english": "SSS-Class Revival Hunter",
@@ -1068,10 +1068,10 @@
       "day": null
     },
     "coverImage": {
-      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
-      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-ZgSowlLTtu3G.png",
-      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216624-ZgSowlLTtu3G.png",
-      "color": "#e4bb43"
+      "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-SufAZNFYThbd.jpg",
+      "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx216624-SufAZNFYThbd.jpg",
+      "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx216624-SufAZNFYThbd.jpg",
+      "color": "#0dbbe4"
     },
     "bannerImage": null,
     "genres": [
@@ -1084,7 +1084,7 @@
       "SSS급 죽어야 사는 헌터"
     ],
     "averageScore": null,
-    "popularity": 15909,
+    "popularity": 16476,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -1123,7 +1123,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799250300,
-      "timeUntilAiring": 384961,
+      "timeUntilAiring": 355090,
       "episode": 1
     },
     "relations": {
@@ -1453,7 +1453,7 @@
   "216560": {
     "id": 216560,
     "idMal": 64922,
-    "updatedAt": 1798848126,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kimi wa Yotsuba no Clover",
       "english": null,
@@ -1492,7 +1492,7 @@
       "You are a Four Leaf Clover"
     ],
     "averageScore": null,
-    "popularity": 1715,
+    "popularity": 1716,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1637,7 +1637,7 @@
   "216895": {
     "id": 216895,
     "idMal": 65009,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Aoki Denshou: Welsh & Shedar",
       "english": "Welsh & Shedar",
@@ -1674,7 +1674,7 @@
     ],
     "synonyms": [],
     "averageScore": 59,
-    "popularity": 6771,
+    "popularity": 6874,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -1979,7 +1979,7 @@
   "216272": {
     "id": 216272,
     "idMal": 64898,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798880524,
     "title": {
       "romaji": "Tefuda ga Oome no Victoria 2",
       "english": null,
@@ -2020,7 +2020,7 @@
       "Victoria of Many Faces 2"
     ],
     "averageScore": null,
-    "popularity": 2925,
+    "popularity": 2934,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2044,12 +2044,12 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
+          "relationType": "SOURCE",
           "node": {
-            "id": 198709,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
+            "id": 163273,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
             "title": {
               "romaji": "Tefuda ga Oome no Victoria",
               "english": "Victoria of Many Faces",
@@ -2058,12 +2058,12 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 163273,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "RELEASING",
+            "id": 198709,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
             "title": {
               "romaji": "Tefuda ga Oome no Victoria",
               "english": "Victoria of Many Faces",
@@ -2130,7 +2130,7 @@
   "216171": {
     "id": 216171,
     "idMal": 64899,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Majime na Kimi ni Hamaru Karada THE ANIMATION",
       "english": null,
@@ -2168,7 +2168,7 @@
       "Loosen Up"
     ],
     "averageScore": 66,
-    "popularity": 633,
+    "popularity": 638,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -2222,7 +2222,7 @@
   "216346": {
     "id": 216346,
     "idMal": 64905,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Nippon Sangoku (Zoku-hen)",
       "english": null,
@@ -2262,7 +2262,7 @@
       "NIPPON SANGOKU: The Three Nations of the Crimson Sun (Sequel)"
     ],
     "averageScore": null,
-    "popularity": 5913,
+    "popularity": 5928,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -2392,7 +2392,7 @@
   "216617": {
     "id": 216617,
     "idMal": 65020,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Futanari Jinja wa Otome Ochinpo Soudansho",
       "english": null,
@@ -2428,7 +2428,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 339,
+    "popularity": 343,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2460,7 +2460,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1801753200,
-      "timeUntilAiring": 2887861,
+      "timeUntilAiring": 2857989,
       "episode": 3
     },
     "relations": {
@@ -2489,7 +2489,7 @@
   "216170": {
     "id": 216170,
     "idMal": 64892,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798880526,
     "title": {
       "romaji": "8-gatsu 31-nichi no Long Summer",
       "english": null,
@@ -2529,7 +2529,7 @@
       "The Long Summer of August 31st"
     ],
     "averageScore": null,
-    "popularity": 1736,
+    "popularity": 1740,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2633,7 +2633,7 @@
   "216312": {
     "id": 216312,
     "idMal": 64877,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Boku no Suki na Hito ga Suki na Hito",
       "english": null,
@@ -2672,7 +2672,7 @@
       "My Crush’s Crush"
     ],
     "averageScore": null,
-    "popularity": 2583,
+    "popularity": 2632,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2847,7 +2847,7 @@
   "216926": {
     "id": 216926,
     "idMal": 65038,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798880511,
     "title": {
       "romaji": "Otonari no Nie",
       "english": null,
@@ -2883,7 +2883,7 @@
     ],
     "synonyms": [],
     "averageScore": 61,
-    "popularity": 551,
+    "popularity": 554,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -2949,7 +2949,7 @@
   "216117": {
     "id": 216117,
     "idMal": null,
-    "updatedAt": 1798826405,
+    "updatedAt": 1798880527,
     "title": {
       "romaji": "Baki Gaiden: Retsu Kaiou wa Isekai Tensei Shitemo Ikkou ni Kamawan",
       "english": null,
@@ -2988,7 +2988,7 @@
       "BAKI GAIDEN: KAIOH RETSU Doesn't Mind Getting Isekai'd"
     ],
     "averageScore": null,
-    "popularity": 1263,
+    "popularity": 1264,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3078,7 +3078,7 @@
   "216167": {
     "id": 216167,
     "idMal": 64895,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Pokémon: Wild Card",
       "english": null,
@@ -3115,7 +3115,7 @@
       "ポケカ映画"
     ],
     "averageScore": null,
-    "popularity": 3530,
+    "popularity": 3552,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -3181,7 +3181,7 @@
   "216404": {
     "id": 216404,
     "idMal": 64906,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Aoharu Once More",
       "english": null,
@@ -3219,7 +3219,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 1103,
+    "popularity": 1151,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3251,7 +3251,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799341200,
-      "timeUntilAiring": 475861,
+      "timeUntilAiring": 445990,
       "episode": 1
     },
     "relations": {
@@ -3448,7 +3448,7 @@
   "216558": {
     "id": 216558,
     "idMal": 65050,
-    "updatedAt": 1798848126,
+    "updatedAt": 1798880518,
     "title": {
       "romaji": "Odekake Hololive",
       "english": null,
@@ -3488,7 +3488,7 @@
       "hololive: Let’s Head Out!"
     ],
     "averageScore": null,
-    "popularity": 985,
+    "popularity": 986,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -4104,7 +4104,7 @@
   "216623": {
     "id": 216623,
     "idMal": 64920,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Doraemon: Nobita no Jouki Jikansha",
       "english": null,
@@ -4141,7 +4141,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 244,
+    "popularity": 251,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4159,7 +4159,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1804172400,
-      "timeUntilAiring": 5307059,
+      "timeUntilAiring": 5277190,
       "episode": 1
     },
     "relations": {
@@ -4458,7 +4458,7 @@
   "216644": {
     "id": 216644,
     "idMal": 64960,
-    "updatedAt": 1798794115,
+    "updatedAt": 1798880517,
     "title": {
       "romaji": "EAT-MAN: The Over Order",
       "english": "EAT-MAN The Over Order",
@@ -4496,7 +4496,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 575,
+    "popularity": 576,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4629,7 +4629,7 @@
   "216646": {
     "id": 216646,
     "idMal": 62959,
-    "updatedAt": 1798794115,
+    "updatedAt": 1798880517,
     "title": {
       "romaji": "Rironbusou Shite",
       "english": null,
@@ -4665,7 +4665,7 @@
       "RIRONBUSO SITE"
     ],
     "averageScore": null,
-    "popularity": 135,
+    "popularity": 136,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -4849,7 +4849,7 @@
   "216826": {
     "id": 216826,
     "idMal": 64978,
-    "updatedAt": 1798534908,
+    "updatedAt": 1798880513,
     "title": {
       "romaji": "Funsou deshitara Hatta made",
       "english": null,
@@ -4886,7 +4886,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 592,
+    "popularity": 593,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4960,7 +4960,7 @@
   "216939": {
     "id": 216939,
     "idMal": 65015,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kami-sama Gakkou no Ochikobore",
       "english": null,
@@ -4999,7 +4999,7 @@
       "The Failure at God School"
     ],
     "averageScore": null,
-    "popularity": 1725,
+    "popularity": 1734,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5063,20 +5063,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 144094,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Kamisama Gakkou no Ochikobore",
-              "english": null,
-              "native": "神さま学校の落ちこぼれ"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 137526,
@@ -5086,6 +5072,20 @@
             "title": {
               "romaji": "Kamisama Gakkou no Ochikobore",
               "english": "The Failure at God School",
+              "native": "神さま学校の落ちこぼれ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 144094,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Kamisama Gakkou no Ochikobore",
+              "english": null,
               "native": "神さま学校の落ちこぼれ"
             }
           }
@@ -5149,7 +5149,7 @@
   "216858": {
     "id": 216858,
     "idMal": null,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798880512,
     "title": {
       "romaji": "Haru to Gen: 70-sai, Hajimete Kosodate",
       "english": null,
@@ -5187,7 +5187,7 @@
       "Haru and Gen: Raising a Child for the First Time at 70"
     ],
     "averageScore": null,
-    "popularity": 180,
+    "popularity": 191,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5217,7 +5217,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799067360,
-      "timeUntilAiring": 202020,
+      "timeUntilAiring": 172148,
       "episode": 1
     },
     "relations": {
@@ -5337,7 +5337,7 @@
   "216860": {
     "id": 216860,
     "idMal": null,
-    "updatedAt": 1798794111,
+    "updatedAt": 1798880512,
     "title": {
       "romaji": "Punirunes Puni 4",
       "english": null,
@@ -5404,7 +5404,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1798935360,
-      "timeUntilAiring": 121081,
+      "timeUntilAiring": 40148,
       "episode": 14
     },
     "relations": {
@@ -5781,7 +5781,7 @@
   "216645": {
     "id": 216645,
     "idMal": 64861,
-    "updatedAt": 1798826405,
+    "updatedAt": 1798880517,
     "title": {
       "romaji": "Hetalia World★Stars (2026)",
       "english": null,
@@ -5819,7 +5819,7 @@
       "Hetalia World Stars Episodes 16-19"
     ],
     "averageScore": null,
-    "popularity": 338,
+    "popularity": 339,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5897,20 +5897,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 136137,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Hetalia World★Stars OVA",
-              "english": null,
-              "native": "ヘタリア World★Stars 初収録新作エピソード OVA"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 87123,
@@ -5921,6 +5907,20 @@
               "romaji": "Hetalia World☆Stars",
               "english": null,
               "native": "ヘタリア World☆Stars"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 136137,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Hetalia World★Stars OVA",
+              "english": null,
+              "native": "ヘタリア World★Stars 初収録新作エピソード OVA"
             }
           }
         }
@@ -6240,7 +6240,7 @@
   "216859": {
     "id": 216859,
     "idMal": null,
-    "updatedAt": 1798794111,
+    "updatedAt": 1798880512,
     "title": {
       "romaji": "Sakuraful March",
       "english": null,
@@ -6274,7 +6274,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 158,
+    "popularity": 157,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6348,7 +6348,7 @@
   "216813": {
     "id": 216813,
     "idMal": null,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798880513,
     "title": {
       "romaji": "Yuukan Madam Club",
       "english": null,
@@ -6384,7 +6384,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 93,
+    "popularity": 95,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",

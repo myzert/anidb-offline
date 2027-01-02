@@ -2,7 +2,7 @@
   "149883": {
     "id": 149883,
     "idMal": 51916,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Dekiru Neko wa Kyou mo Yuuutsu",
       "english": "The Masterful Cat is Depressed Again Today",
@@ -46,7 +46,7 @@
       "Кот-домохозяин сегодня снова грустит"
     ],
     "averageScore": 74,
-    "popularity": 42139,
+    "popularity": 42145,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -855,7 +855,7 @@
   "149939": {
     "id": 149939,
     "idMal": null,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Ranma 1/2: Nettou-hen",
       "english": "Ranma ½ (1989)",
@@ -898,7 +898,7 @@
       "รันม่า1/2 ไอ้หนุ่มกังฟู"
     ],
     "averageScore": 77,
-    "popularity": 11479,
+    "popularity": 11484,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1029,11 +1029,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
+          "relationType": "SOURCE",
           "node": {
-            "id": 210,
-            "type": "ANIME",
-            "format": "TV",
+            "id": 30023,
+            "type": "MANGA",
+            "format": "MANGA",
             "status": "FINISHED",
             "title": {
               "romaji": "Ranma 1/2",
@@ -1043,11 +1043,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 30023,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 210,
+            "type": "ANIME",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
               "romaji": "Ranma 1/2",
@@ -1067,6 +1067,48 @@
               "romaji": "Ranma 1/2 (OVA)",
               "english": "Ranma ½ (OVA)",
               "native": "Ranma 1/2 (OVA)"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 178533,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ranma 1/2 (2024)",
+              "english": "Ranma1/2 (2024)",
+              "native": "らんま1/2 (2024)"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 185731,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ranma 1/2 (2024) 2nd Season",
+              "english": "Ranma1/2 (2024) Season 2",
+              "native": "らんま1/2 (2024) 第2期"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 209872,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ranma 1/2 (2024) 3rd Season",
+              "english": "Ranma1/2 (2024) Season 3",
+              "native": "らんま1/2 (2024) 第3期"
             }
           }
         },
@@ -1151,48 +1193,6 @@
               "romaji": "Ranma 1/2: DoCo Music Video",
               "english": null,
               "native": "らんま1/2 DoCoミュージックビデオ"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 178533,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ranma 1/2 (2024)",
-              "english": "Ranma1/2 (2024)",
-              "native": "らんま1/2 (2024)"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 185731,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ranma 1/2 (2024) 2nd Season",
-              "english": "Ranma1/2 (2024) Season 2",
-              "native": "らんま1/2 (2024) 第2期"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 209872,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ranma 1/2 (2024) 3rd Season",
-              "english": "Ranma1/2 (2024) Season 3",
-              "native": "らんま1/2 (2024) 第3期"
             }
           }
         }
@@ -1970,7 +1970,7 @@
   "149118": {
     "id": 149118,
     "idMal": 51818,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Enen no Shouboutai: San no Shou",
       "english": "Fire Force Season 3",
@@ -2012,7 +2012,7 @@
       "หน่วยผจญคนไฟลุก ภาค 3"
     ],
     "averageScore": 78,
-    "popularity": 138210,
+    "popularity": 138305,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2193,20 +2193,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 114236,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Enen no Shouboutai: Ni no Shou",
-              "english": "Fire Force Season 2",
-              "native": "炎炎ノ消防隊 弐ノ章"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 86310,
@@ -2217,6 +2203,20 @@
               "romaji": "Enen no Shouboutai",
               "english": "Fire Force",
               "native": "炎炎ノ消防隊"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 114236,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Enen no Shouboutai: Ni no Shou",
+              "english": "Fire Force Season 2",
+              "native": "炎炎ノ消防隊 弐ノ章"
             }
           }
         },
@@ -3107,7 +3107,7 @@
   "149028": {
     "id": 149028,
     "idMal": 51817,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Watashi no Yuri wa Oshigoto desu!",
       "english": "Yuri Is My Job!",
@@ -3152,7 +3152,7 @@
       "Любить девушек — моя работа!"
     ],
     "averageScore": 65,
-    "popularity": 28162,
+    "popularity": 28174,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4088,7 +4088,7 @@
   "149073": {
     "id": 149073,
     "idMal": 51781,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Boku no Hero Academia 5 (ONA)",
       "english": "My Hero Academia Season 5 OVA",
@@ -4133,7 +4133,7 @@
       "My Hero Academia: Laugh! As if you are in hell "
     ],
     "averageScore": 68,
-    "popularity": 22162,
+    "popularity": 22177,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5097,7 +5097,7 @@
   "149874": {
     "id": 149874,
     "idMal": 51923,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882432,
     "title": {
       "romaji": "Warau Arsnotoria Sun!",
       "english": "Smile of the Arsnotoria the Animation",
@@ -5134,7 +5134,7 @@
     ],
     "synonyms": [],
     "averageScore": 55,
-    "popularity": 12954,
+    "popularity": 12958,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -5993,7 +5993,7 @@
   "149071": {
     "id": 149071,
     "idMal": null,
-    "updatedAt": 1798796026,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Fanren Xiu Xian Zhuan: Zai Bie Tiannan",
       "english": null,
@@ -6178,7 +6178,7 @@
   "149099": {
     "id": 149099,
     "idMal": 51349,
-    "updatedAt": 1798796026,
+    "updatedAt": 1798882450,
     "title": {
       "romaji": "Mahoutsukai Reimeiki Mini Anime",
       "english": null,
@@ -6402,7 +6402,7 @@
   "149326": {
     "id": 149326,
     "idMal": 51837,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Saikin Yatotta Maid ga Ayashii",
       "english": "The Maid I Hired Recently is Mysterious",
@@ -6444,7 +6444,7 @@
       "新來的女傭有點怪"
     ],
     "averageScore": 63,
-    "popularity": 51028,
+    "popularity": 51050,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6734,7 +6734,7 @@
   "149799": {
     "id": 149799,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882434,
     "title": {
       "romaji": "Douluo Dalu: Fenghuo Buxi",
       "english": null,
@@ -6777,7 +6777,7 @@
       "Soul Land Part 13"
     ],
     "averageScore": 79,
-    "popularity": 1429,
+    "popularity": 1430,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -7198,7 +7198,7 @@
   "149974": {
     "id": 149974,
     "idMal": 51842,
-    "updatedAt": 1798796003,
+    "updatedAt": 1798882427,
     "title": {
       "romaji": "Seven Count",
       "english": null,
@@ -7237,7 +7237,7 @@
       "Million Live!: Anime Prologue Image MV - Seven Count"
     ],
     "averageScore": 64,
-    "popularity": 417,
+    "popularity": 418,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -9629,7 +9629,7 @@
   "149074": {
     "id": 149074,
     "idMal": 52610,
-    "updatedAt": 1798623220,
+    "updatedAt": 1798882450,
     "title": {
       "romaji": "Asi Yu Xiao Liangdang",
       "english": null,
@@ -9668,7 +9668,7 @@
       "Little Bell and Ami's Love Story"
     ],
     "averageScore": null,
-    "popularity": 90,
+    "popularity": 91,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -9784,7 +9784,7 @@
   "149095": {
     "id": 149095,
     "idMal": 51860,
-    "updatedAt": 1798536804,
+    "updatedAt": 1798882450,
     "title": {
       "romaji": "Jidao Long Shen",
       "english": null,
@@ -9823,7 +9823,7 @@
       "Rise of the dragon"
     ],
     "averageScore": 59,
-    "popularity": 363,
+    "popularity": 364,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -10207,7 +10207,7 @@
   "149454": {
     "id": 149454,
     "idMal": 51760,
-    "updatedAt": 1798623211,
+    "updatedAt": 1798882441,
     "title": {
       "romaji": "Menghuan Shuyuan 6",
       "english": null,
@@ -10244,7 +10244,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 43,
+    "popularity": 44,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "CN",
@@ -10298,7 +10298,7 @@
   "149498": {
     "id": 149498,
     "idMal": 51821,
-    "updatedAt": 1798623211,
+    "updatedAt": 1798882440,
     "title": {
       "romaji": "Shu Ling Ji 3",
       "english": null,
@@ -10335,7 +10335,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 97,
+    "popularity": 98,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10381,7 +10381,7 @@
   "149701": {
     "id": 149701,
     "idMal": 51864,
-    "updatedAt": 1798536790,
+    "updatedAt": 1798882436,
     "title": {
       "romaji": "Jian Xian Zaici",
       "english": null,
@@ -10417,7 +10417,7 @@
     ],
     "synonyms": [],
     "averageScore": 54,
-    "popularity": 322,
+    "popularity": 323,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10543,7 +10543,7 @@
   "149810": {
     "id": 149810,
     "idMal": 51863,
-    "updatedAt": 1798623201,
+    "updatedAt": 1798882434,
     "title": {
       "romaji": "Shishang Zui Qiang Nan Zhujue",
       "english": null,
@@ -10579,7 +10579,7 @@
     ],
     "synonyms": [],
     "averageScore": 56,
-    "popularity": 323,
+    "popularity": 324,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",

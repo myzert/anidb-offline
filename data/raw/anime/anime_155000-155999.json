@@ -2,7 +2,7 @@
   "155011": {
     "id": 155011,
     "idMal": 52976,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798882255,
     "title": {
       "romaji": "Berserk: Ougon Jidai-hen - MEMORIAL EDITION",
       "english": "Berserk: The Golden Age Arc - Memorial Edition",
@@ -45,7 +45,7 @@
       "Berserk : L'Âge d'or - Memorial Edition"
     ],
     "averageScore": 77,
-    "popularity": 20024,
+    "popularity": 20035,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -205,6 +205,20 @@
           }
         },
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 21560,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Berserk",
+              "english": "Berserk (2016)",
+              "native": "ベルセルク"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 33,
@@ -257,20 +271,6 @@
               "romaji": "Berserk: Ougon Jidai-hen III - Kourin",
               "english": "Berserk: The Golden Age Arc III - The Advent",
               "native": "ベルセルク 黄金時代篇Ⅲ 降臨"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 21560,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Berserk",
-              "english": "Berserk (2016)",
-              "native": "ベルセルク"
             }
           }
         }
@@ -1048,7 +1048,7 @@
   "155154": {
     "id": 155154,
     "idMal": 58242,
-    "updatedAt": 1798826405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Tsuma wo Dousoukai ni Ikasetara",
       "english": null,
@@ -1086,7 +1086,7 @@
       "妻を同窓会に行かせたら"
     ],
     "averageScore": 62,
-    "popularity": 1185,
+    "popularity": 1186,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1132,7 +1132,7 @@
   "155202": {
     "id": 155202,
     "idMal": 53213,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "REVENGER",
       "english": "Revenger",
@@ -1170,7 +1170,7 @@
       "リベンジャー"
     ],
     "averageScore": 65,
-    "popularity": 35852,
+    "popularity": 35864,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -2095,7 +2095,7 @@
   "155227": {
     "id": 155227,
     "idMal": 53223,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kingdom 5th Season",
       "english": "Kingdom Season 5",
@@ -2134,7 +2134,7 @@
       "Царство 5"
     ],
     "averageScore": 85,
-    "popularity": 16649,
+    "popularity": 16667,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2238,20 +2238,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 140350,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kingdom 4th Season",
-              "english": "Kingdom Season 4",
-              "native": "キングダム 第4シリーズ"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 46765,
@@ -2262,6 +2248,20 @@
               "romaji": "Kingdom",
               "english": "Kingdom",
               "native": "キングダム"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 140350,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kingdom 4th Season",
+              "english": "Kingdom Season 4",
+              "native": "キングダム 第4シリーズ"
             }
           }
         },
@@ -2939,7 +2939,7 @@
   "155645": {
     "id": 155645,
     "idMal": 54829,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Urusei Yatsura (2022) 2nd Season",
       "english": "Urusei Yatsura (2022) Seasons 3 & 4",
@@ -2984,7 +2984,7 @@
       "Urusei Yatsura (2022) Seasons 3+4"
     ],
     "averageScore": 77,
-    "popularity": 22810,
+    "popularity": 22830,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3894,7 +3894,7 @@
   "155838": {
     "id": 155838,
     "idMal": 53397,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Tsuyokute New Saga",
       "english": "New Saga",
@@ -3933,7 +3933,7 @@
       "พลิกตำนานวีรชน นิวซาก้า"
     ],
     "averageScore": 65,
-    "popularity": 40554,
+    "popularity": 40594,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4025,20 +4025,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 85890,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Tsuyokute New Saga",
-              "english": "New Saga",
-              "native": "強くてニューサーガ"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 86140,
@@ -4048,6 +4034,20 @@
             "title": {
               "romaji": "Tsuyokute New Saga",
               "english": null,
+              "native": "強くてニューサーガ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 85890,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tsuyokute New Saga",
+              "english": "New Saga",
               "native": "強くてニューサーガ"
             }
           }
@@ -4514,7 +4514,7 @@
   "155908": {
     "id": 155908,
     "idMal": 53410,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yuru Camp△ SEASON 3",
       "english": "Laid-Back Camp Season 3",
@@ -4554,7 +4554,7 @@
       "搖曳露營△ (第三季)"
     ],
     "averageScore": 80,
-    "popularity": 38537,
+    "popularity": 38556,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4670,20 +4670,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 104459,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Yuru Camp△ SEASON 2",
-              "english": "Laid-Back Camp Season 2",
-              "native": "ゆるキャン△ SEASON２"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 98351,
@@ -4698,16 +4684,16 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 177007,
+            "id": 104459,
             "type": "ANIME",
-            "format": "OVA",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Yuru Camp△ SEASON 3 OVA",
-              "english": "Laid-Back Camp Season 3 OVA",
-              "native": "ゆるキャン△ SEASON３OVA"
+              "romaji": "Yuru Camp△ SEASON 2",
+              "english": "Laid-Back Camp Season 2",
+              "native": "ゆるキャン△ SEASON２"
             }
           }
         },
@@ -4722,6 +4708,20 @@
               "romaji": "Yuru Camp△ SEASON 4",
               "english": null,
               "native": "ゆるキャン△ SEASON４"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 177007,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Yuru Camp△ SEASON 3 OVA",
+              "english": "Laid-Back Camp Season 3 OVA",
+              "native": "ゆるキャン△ SEASON３OVA"
             }
           }
         }
@@ -5533,7 +5533,7 @@
   "155168": {
     "id": 155168,
     "idMal": 53200,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Hataraku Maou-sama!! 2nd Season",
       "english": "The Devil is a Part-Timer! Season 2 Part 2",
@@ -5575,7 +5575,7 @@
       "The Devil is a Part-Timer! Season 3"
     ],
     "averageScore": 67,
-    "popularity": 62614,
+    "popularity": 62644,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5676,20 +5676,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 130592,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Hataraku Maou-sama!!",
-              "english": "The Devil is a Part-Timer! Season 2",
-              "native": "はたらく魔王さま！！"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 66719,
@@ -5700,6 +5686,20 @@
               "romaji": "Hataraku Maou-sama!",
               "english": "The Devil is a Part-Timer!",
               "native": "はたらく魔王さま!"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 130592,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Hataraku Maou-sama!!",
+              "english": "The Devil is a Part-Timer! Season 2",
+              "native": "はたらく魔王さま！！"
             }
           }
         },
@@ -6486,7 +6486,7 @@
   "155723": {
     "id": 155723,
     "idMal": null,
-    "updatedAt": 1798790405,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Wushen Zhuzai: Da Wei Pian",
       "english": null,
@@ -6549,7 +6549,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1798941600,
-      "timeUntilAiring": 127467,
+      "timeUntilAiring": 46533,
       "episode": 438
     },
     "relations": {
@@ -6578,7 +6578,7 @@
   "155730": {
     "id": 155730,
     "idMal": 53379,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Uchi no Kaisha no Chiisai Senpai no Hanashi",
       "english": "My Tiny Senpai",
@@ -6623,7 +6623,7 @@
       "МОЯ НЕВЫСОКАЯ КОЛЛЕГА"
     ],
     "averageScore": 67,
-    "popularity": 56156,
+    "popularity": 56190,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -7369,7 +7369,7 @@
   "155890": {
     "id": 155890,
     "idMal": 53407,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Bartender: Kami no Glass",
       "english": "BARTENDER Glass of God",
@@ -7409,7 +7409,7 @@
       "Бармен: божественный стакан"
     ],
     "averageScore": 73,
-    "popularity": 53099,
+    "popularity": 53121,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -7942,7 +7942,7 @@
   "155015": {
     "id": 155015,
     "idMal": 53150,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "ONIMUSHA",
       "english": "Onimusha",
@@ -7979,7 +7979,7 @@
     ],
     "synonyms": [],
     "averageScore": 63,
-    "popularity": 6820,
+    "popularity": 6823,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -8364,7 +8364,7 @@
   "155963": {
     "id": 155963,
     "idMal": 53421,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Dosanko Gal wa Namara Menkoi",
       "english": "Hokkaido Gals Are Super Adorable!",
@@ -8410,7 +8410,7 @@
       "غارو هوكّاديو ظريفات جدّاً"
     ],
     "averageScore": 70,
-    "popularity": 97455,
+    "popularity": 97527,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -9374,7 +9374,7 @@
   "155211": {
     "id": 155211,
     "idMal": 53111,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Yakusai-hen",
       "english": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV Part 2",
@@ -9420,7 +9420,7 @@
       "ダンまちⅣ"
     ],
     "averageScore": 82,
-    "popularity": 103951,
+    "popularity": 104018,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9566,20 +9566,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 129196,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Meikyuu-hen",
-              "english": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
-              "native": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 85162,
@@ -9590,6 +9576,20 @@
               "romaji": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
               "english": "Is It Wrong to Try to Pick Up Girls in a Dungeon?",
               "native": "ダンジョンに出会いを求めるのは間違っているだろうか"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 129196,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Meikyuu-hen",
+              "english": "Is It Wrong to Try to Pick Up Girls in a Dungeon? IV",
+              "native": "ダンジョンに出会いを求めるのは間違っているだろうかⅣ 新章 迷宮篇"
             }
           }
         },
@@ -10473,7 +10473,7 @@
   "155502": {
     "id": 155502,
     "idMal": 53287,
-    "updatedAt": 1798848119,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Love Live! Superstar!! 3rd Season",
       "english": "Love Live! Superstar!! Season 3",
@@ -10510,7 +10510,7 @@
     ],
     "synonyms": [],
     "averageScore": 78,
-    "popularity": 10009,
+    "popularity": 10008,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11046,7 +11046,7 @@
   "155418": {
     "id": 155418,
     "idMal": 53263,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
       "english": "The Great Cleric",
@@ -11092,7 +11092,7 @@
       "O Grande Clérigo"
     ],
     "averageScore": 70,
-    "popularity": 57352,
+    "popularity": 57395,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -11216,11 +11216,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 110379,
+            "id": 110380,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
@@ -11230,11 +11230,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 110380,
+            "id": 110379,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
               "romaji": "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi",
@@ -11627,7 +11627,7 @@
   "155783": {
     "id": 155783,
     "idMal": 53393,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Tengoku Daimakyou",
       "english": "Tengoku Daimakyo",
@@ -11670,7 +11670,7 @@
       "ถ้ำปีศาจแดนสวรรค์"
     ],
     "averageScore": 81,
-    "popularity": 222577,
+    "popularity": 222687,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12665,7 +12665,7 @@
   "155907": {
     "id": 155907,
     "idMal": 53411,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Buddy Daddies",
       "english": "Buddy Daddies",
@@ -12707,7 +12707,7 @@
       "Напарники-папаши"
     ],
     "averageScore": 80,
-    "popularity": 133450,
+    "popularity": 133514,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -13647,7 +13647,7 @@
   "155389": {
     "id": 155389,
     "idMal": 53237,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798882236,
     "title": {
       "romaji": "SHY",
       "english": "SHY",
@@ -13688,7 +13688,7 @@
       "СТЕСНЯШКА"
     ],
     "averageScore": 66,
-    "popularity": 36762,
+    "popularity": 36772,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14436,7 +14436,7 @@
   "155158": {
     "id": 155158,
     "idMal": 53199,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kidou Senshi Gundam: Suisei no Majo Season 2",
       "english": "Mobile Suit Gundam: The Witch from Mercury Season 2",
@@ -14479,7 +14479,7 @@
       "Мобильный воин Гандам: Ведьма с Меркурия"
     ],
     "averageScore": 78,
-    "popularity": 45292,
+    "popularity": 45305,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -15610,7 +15610,7 @@
   "155070": {
     "id": 155070,
     "idMal": 53163,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798882254,
     "title": {
       "romaji": "Kawaisugi Crisis",
       "english": "TOO CUTE CRISIS",
@@ -15648,7 +15648,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 17433,
+    "popularity": 17434,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -16479,7 +16479,7 @@
   "155089": {
     "id": 155089,
     "idMal": 53179,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Ars no Kyojuu",
       "english": "GIANT BEASTS OF ARS",
@@ -16518,7 +16518,7 @@
       "Le bestie colossali di Ars"
     ],
     "averageScore": 58,
-    "popularity": 18113,
+    "popularity": 18119,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17158,7 +17158,7 @@
   "155527": {
     "id": 155527,
     "idMal": 53300,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Ojou to Banken-kun",
       "english": "A Girl & Her Guard Dog",
@@ -17198,7 +17198,7 @@
       "องครักษ์พิทักษ์หวานใจ"
     ],
     "averageScore": 52,
-    "popularity": 31233,
+    "popularity": 31246,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -17408,7 +17408,7 @@
   "155657": {
     "id": 155657,
     "idMal": 53356,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Shuumatsu Train Doko e Iku?",
       "english": "Train to the End of the World",
@@ -17449,7 +17449,7 @@
       "Where Does the Doomsday Train Go?"
     ],
     "averageScore": 72,
-    "popularity": 41637,
+    "popularity": 41647,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17590,20 +17590,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 177405,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Wan Wan Train Doko e Iku?",
-              "english": null,
-              "native": "わんわんトレインどこへいく？"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 196391,
@@ -17614,6 +17600,20 @@
               "romaji": "Shuumatsu Train Doko e Iku?",
               "english": null,
               "native": "終末トレインどこへいく？"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 177405,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Wan Wan Train Doko e Iku?",
+              "english": null,
+              "native": "わんわんトレインどこへいく？"
             }
           }
         }
@@ -18443,7 +18443,7 @@
   "155982": {
     "id": 155982,
     "idMal": 53428,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882218,
     "title": {
       "romaji": "AYAKA",
       "english": "AYAKA",
@@ -18485,7 +18485,7 @@
       "Ayaka: A Story of Bonds and Wounds"
     ],
     "averageScore": 61,
-    "popularity": 20600,
+    "popularity": 20603,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -18581,20 +18581,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 169087,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ayagashima Kankou Annai",
-              "english": null,
-              "native": "綾ヵ島観光案内"
-            }
-          }
-        },
-        {
           "relationType": "SPIN_OFF",
           "node": {
             "id": 199792,
@@ -18605,6 +18591,20 @@
               "romaji": "AYAKA: MUZZLE FLASH BACK!!",
               "english": null,
               "native": "AYAKA-あやか- MUZZLE FLASH BACK!!"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 169087,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ayagashima Kankou Annai",
+              "english": null,
+              "native": "綾ヵ島観光案内"
             }
           }
         }
@@ -19022,7 +19022,7 @@
   "155333": {
     "id": 155333,
     "idMal": 61609,
-    "updatedAt": 1798538519,
+    "updatedAt": 1798882238,
     "title": {
       "romaji": "Ke Jin Wanjia",
       "english": null,
@@ -19065,7 +19065,7 @@
       "Wealth and Wonder"
     ],
     "averageScore": null,
-    "popularity": 365,
+    "popularity": 367,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -19111,7 +19111,7 @@
   "155348": {
     "id": 155348,
     "idMal": 53236,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "ROAD OF NARUTO",
       "english": null,
@@ -19155,7 +19155,7 @@
       "Naruto 20th Anniversary PV"
     ],
     "averageScore": 82,
-    "popularity": 21667,
+    "popularity": 21674,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -19700,7 +19700,7 @@
   "155014": {
     "id": 155014,
     "idMal": 38154,
-    "updatedAt": 1798795823,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "3-gatsu no Lion: Ugoku! Nya Shogi",
       "english": null,
@@ -19925,7 +19925,7 @@
   "155017": {
     "id": 155017,
     "idMal": 39864,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798882255,
     "title": {
       "romaji": "Petit Clover Advance",
       "english": null,
@@ -19964,7 +19964,7 @@
       "Black Clover"
     ],
     "averageScore": 66,
-    "popularity": 3688,
+    "popularity": 3693,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -20729,7 +20729,7 @@
   "155068": {
     "id": 155068,
     "idMal": 53162,
-    "updatedAt": 1798804803,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Majutsushi Orphen Hagure Tabi: Urbanrama-hen",
       "english": "Sorcerous Stabber Orphen: Chaos in Urbanrama",
@@ -20769,7 +20769,7 @@
       "Penusuk Sihir Orphen: KEKACAUAN DI URBANRAMA"
     ],
     "averageScore": 61,
-    "popularity": 5909,
+    "popularity": 5910,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -20825,20 +20825,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 117085,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Majutsushi Orphen Hagure Tabi: Kimluck-hen",
-              "english": "Sorcerous Stabber Orphen: Battle of Kimluck",
-              "native": "魔術士オーフェンはぐれ旅 キムラック編"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 69745,
@@ -20849,6 +20835,20 @@
               "romaji": "Majutsushi Orphen",
               "english": "Sorcerous Stabber Orphen: The Wayward Journey",
               "native": "魔術士オーフェン"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 117085,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Majutsushi Orphen Hagure Tabi: Kimluck-hen",
+              "english": "Sorcerous Stabber Orphen: Battle of Kimluck",
+              "native": "魔術士オーフェンはぐれ旅 キムラック編"
             }
           }
         },
@@ -21103,7 +21103,7 @@
   "155092": {
     "id": 155092,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882244,
     "title": {
       "romaji": "Douluo Dalu: Nu Shi Ao Zhan",
       "english": null,
@@ -21143,7 +21143,7 @@
       "Soul Land Part 19"
     ],
     "averageScore": 78,
-    "popularity": 1237,
+    "popularity": 1239,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -21203,7 +21203,7 @@
   "155093": {
     "id": 155093,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882244,
     "title": {
       "romaji": "Douluo Dalu: Tang Men Jueding",
       "english": null,
@@ -21243,7 +21243,7 @@
       "Soul Land Part 20"
     ],
     "averageScore": 77,
-    "popularity": 1227,
+    "popularity": 1229,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -21303,7 +21303,7 @@
   "155170": {
     "id": 155170,
     "idMal": 53258,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882242,
     "title": {
       "romaji": "Mama Katsu",
       "english": null,
@@ -22226,7 +22226,7 @@
   "155319": {
     "id": 155319,
     "idMal": 59434,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798882238,
     "title": {
       "romaji": "Shen Mu 2",
       "english": null,
@@ -22266,7 +22266,7 @@
       "Tomb of Fallen Gods 2"
     ],
     "averageScore": 65,
-    "popularity": 669,
+    "popularity": 671,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -22326,7 +22326,7 @@
   "155399": {
     "id": 155399,
     "idMal": 53246,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "EVANGELION:3.0 (-46h)",
       "english": null,
@@ -22366,7 +22366,7 @@
       "EVANGELION:3.0(-46h) YOU CAN (NOT) REDO."
     ],
     "averageScore": 73,
-    "popularity": 11340,
+    "popularity": 11349,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -22605,7 +22605,7 @@
   "155419": {
     "id": 155419,
     "idMal": 53262,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Hoshikuzu Telepath",
       "english": "Stardust Telepath",
@@ -22646,7 +22646,7 @@
       "Звёздные телепаты"
     ],
     "averageScore": 70,
-    "popularity": 26745,
+    "popularity": 26754,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -23159,7 +23159,7 @@
   "155525": {
     "id": 155525,
     "idMal": 52992,
-    "updatedAt": 1798536588,
+    "updatedAt": 1798882232,
     "title": {
       "romaji": "Aikatsu Planet! Movie",
       "english": "Aikatsu Planet! The Movie",
@@ -23198,7 +23198,7 @@
       "Gekijouban Aikatsu Planet!"
     ],
     "averageScore": 60,
-    "popularity": 830,
+    "popularity": 829,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -24382,7 +24382,7 @@
   "155625": {
     "id": 155625,
     "idMal": 53337,
-    "updatedAt": 1798623004,
+    "updatedAt": 1798882230,
     "title": {
       "romaji": "Hyouhakusha",
       "english": "Vagabond",
@@ -24416,7 +24416,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 373,
+    "popularity": 374,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -24521,7 +24521,7 @@
   "155736": {
     "id": 155736,
     "idMal": 51414,
-    "updatedAt": 1798709368,
+    "updatedAt": 1798882227,
     "title": {
       "romaji": "Uchuu Camper Chichi",
       "english": null,
@@ -24560,7 +24560,7 @@
       "Young Animator Training Project 2022"
     ],
     "averageScore": 51,
-    "popularity": 406,
+    "popularity": 407,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -24947,7 +24947,7 @@
   "155902": {
     "id": 155902,
     "idMal": 57512,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798882222,
     "title": {
       "romaji": "Yishi Zhi Zun",
       "english": null,
@@ -24986,7 +24986,7 @@
       "Ancient Lords"
     ],
     "averageScore": 60,
-    "popularity": 456,
+    "popularity": 455,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25025,7 +25025,7 @@
   "155925": {
     "id": 155925,
     "idMal": 53414,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798882220,
     "title": {
       "romaji": "LUPIN ZERO",
       "english": "Lupin ZERO",
@@ -25063,7 +25063,7 @@
     ],
     "synonyms": [],
     "averageScore": 73,
-    "popularity": 6149,
+    "popularity": 6153,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -25402,7 +25402,7 @@
   "155325": {
     "id": 155325,
     "idMal": 53477,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798882238,
     "title": {
       "romaji": "Bing Huo Mo Chu 2",
       "english": null,
@@ -25441,7 +25441,7 @@
       "The Magic Chef of Fire and Ice 2"
     ],
     "averageScore": 66,
-    "popularity": 749,
+    "popularity": 751,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25605,7 +25605,7 @@
   "155767": {
     "id": 155767,
     "idMal": 53327,
-    "updatedAt": 1798623001,
+    "updatedAt": 1798882226,
     "title": {
       "romaji": "Donna Monja TV",
       "english": null,
@@ -25644,7 +25644,7 @@
       "Guess Iono’s Partner Pokémon!"
     ],
     "averageScore": 56,
-    "popularity": 1206,
+    "popularity": 1207,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -25725,7 +25725,7 @@
   "155244": {
     "id": 155244,
     "idMal": 55655,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Cang Yuan Tu",
       "english": "The Demon Hunter",
@@ -25764,7 +25764,7 @@
       "Azure Legacy"
     ],
     "averageScore": 77,
-    "popularity": 2130,
+    "popularity": 2135,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25815,20 +25815,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 126834,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Cang Yuan Tu",
-              "english": "Azure Legacy",
-              "native": "沧元图"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 176865,
@@ -25839,6 +25825,20 @@
               "romaji": "Cang Yuan Tu: Dongning Fu Fanwai Pian",
               "english": null,
               "native": "沧元图 东宁府番外篇"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 126834,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Cang Yuan Tu",
+              "english": "Azure Legacy",
+              "native": "沧元图"
             }
           }
         }
@@ -26830,7 +26830,7 @@
   "155221": {
     "id": 155221,
     "idMal": 53905,
-    "updatedAt": 1798795817,
+    "updatedAt": 1798882240,
     "title": {
       "romaji": "Cang Lan Jue Part 2",
       "english": null,
@@ -26870,7 +26870,7 @@
       "Love Between Fairy and Devil Part 2"
     ],
     "averageScore": 69,
-    "popularity": 1072,
+    "popularity": 1073,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -26940,7 +26940,7 @@
   "155222": {
     "id": 155222,
     "idMal": null,
-    "updatedAt": 1798795817,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Wanmei Shijie 3",
       "english": null,
@@ -27087,7 +27087,7 @@
   "155328": {
     "id": 155328,
     "idMal": 53473,
-    "updatedAt": 1798363862,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Wo Zai Xianjie Zheng Jifen",
       "english": "Leveling up in a Fantasy World",
@@ -27225,7 +27225,7 @@
   "155910": {
     "id": 155910,
     "idMal": 51412,
-    "updatedAt": 1798795798,
+    "updatedAt": 1798882221,
     "title": {
       "romaji": "Tenjin",
       "english": null,
@@ -27264,7 +27264,7 @@
       "Young Animator Training Project 2022"
     ],
     "averageScore": 50,
-    "popularity": 292,
+    "popularity": 293,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -27366,7 +27366,7 @@
   "155911": {
     "id": 155911,
     "idMal": 49844,
-    "updatedAt": 1798536570,
+    "updatedAt": 1798882221,
     "title": {
       "romaji": "Kirakira Kirari☆",
       "english": null,
@@ -27403,7 +27403,7 @@
       "Young Animator Training Project 2022"
     ],
     "averageScore": 67,
-    "popularity": 785,
+    "popularity": 786,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -27808,7 +27808,7 @@
   "155291": {
     "id": 155291,
     "idMal": 53231,
-    "updatedAt": 1798536594,
+    "updatedAt": 1798882238,
     "title": {
       "romaji": "KJ File 2nd Season",
       "english": null,
@@ -27847,7 +27847,7 @@
       "Kaiju File Season 2"
     ],
     "averageScore": 48,
-    "popularity": 585,
+    "popularity": 586,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -28188,7 +28188,7 @@
   "155346": {
     "id": 155346,
     "idMal": 62296,
-    "updatedAt": 1798795815,
+    "updatedAt": 1798882237,
     "title": {
       "romaji": "Kikkake wa, KitKat de.",
       "english": null,
@@ -28227,7 +28227,7 @@
       "キットカット CM"
     ],
     "averageScore": 59,
-    "popularity": 527,
+    "popularity": 526,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -28631,7 +28631,7 @@
   "155739": {
     "id": 155739,
     "idMal": 38372,
-    "updatedAt": 1798623001,
+    "updatedAt": 1798882227,
     "title": {
       "romaji": "Magic Knight Rayearth Pilot",
       "english": "Magic Knight Rayearth Pilot",
@@ -28671,7 +28671,7 @@
     ],
     "synonyms": [],
     "averageScore": 55,
-    "popularity": 637,
+    "popularity": 638,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -28724,20 +28724,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 435,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Magic Knight Rayearth",
-              "english": "Magic Knight Rayearth",
-              "native": "魔法騎士（マジックナイト）レイアース"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 30119,
@@ -28748,6 +28734,20 @@
               "romaji": "Magic Knight Rayearth",
               "english": "Magic Knight Rayearth",
               "native": "魔法騎士レイアース"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 435,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Magic Knight Rayearth",
+              "english": "Magic Knight Rayearth",
+              "native": "魔法騎士（マジックナイト）レイアース"
             }
           }
         }
@@ -29579,7 +29579,7 @@
   "155005": {
     "id": 155005,
     "idMal": 52708,
-    "updatedAt": 1798623020,
+    "updatedAt": 1798882255,
     "title": {
       "romaji": "Unleash!!!!!",
       "english": "Unleash!!!!!",
@@ -29676,7 +29676,7 @@
   "155276": {
     "id": 155276,
     "idMal": 53242,
-    "updatedAt": 1798812011,
+    "updatedAt": 1798882239,
     "title": {
       "romaji": "WONDER LiGHT",
       "english": null,
@@ -29712,7 +29712,7 @@
       "IDOLiSH7 - WONDER LiGHT"
     ],
     "averageScore": 66,
-    "popularity": 468,
+    "popularity": 469,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -30064,7 +30064,7 @@
   "155345": {
     "id": 155345,
     "idMal": 53368,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798882237,
     "title": {
       "romaji": "Kao ni Denai Kashiwada-san to Kao ni Deru Oota-kun CM",
       "english": null,
@@ -30103,7 +30103,7 @@
       "Expressionless Kashiwada-san and Emotional Oota-kun CM"
     ],
     "averageScore": 60,
-    "popularity": 819,
+    "popularity": 820,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -30227,7 +30227,7 @@
   "155738": {
     "id": 155738,
     "idMal": 53499,
-    "updatedAt": 1798795805,
+    "updatedAt": 1798882227,
     "title": {
       "romaji": "Aikatsu! 10th STORY: Mirai e no STARWAY (2023)",
       "english": null,
@@ -30263,7 +30263,7 @@
     ],
     "synonyms": [],
     "averageScore": 79,
-    "popularity": 1380,
+    "popularity": 1381,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -30798,7 +30798,7 @@
   "155971": {
     "id": 155971,
     "idMal": 53426,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882219,
     "title": {
       "romaji": "Hyakushou Kizoku",
       "english": "Hyakusho Kizoku-the farmer's days",
@@ -30841,7 +30841,7 @@
       "Aristocracia campesina"
     ],
     "averageScore": 65,
-    "popularity": 2503,
+    "popularity": 2505,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -31260,7 +31260,7 @@
   "155496": {
     "id": 155496,
     "idMal": 53248,
-    "updatedAt": 1798709373,
+    "updatedAt": 1798882233,
     "title": {
       "romaji": "Shinmai Renkinjutsushi no Tenpo Keiei Mini Anime",
       "english": null,
@@ -31299,7 +31299,7 @@
       "Management of a Novice Alchemist Mini Anime"
     ],
     "averageScore": 55,
-    "popularity": 716,
+    "popularity": 717,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -31325,20 +31325,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 139369,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shinmai Renkinjutsushi no Tenpo Keiei",
-              "english": "Management of a Novice Alchemist",
-              "native": "新米錬金術師の店舗経営"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 160089,
@@ -31349,6 +31335,20 @@
               "romaji": "Shinmai Renkinjutsushi no Tenpo Keiei Mini Anime: Onsen",
               "english": null,
               "native": "新米錬金術師の店舗経営ミニアニメ温泉"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 139369,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shinmai Renkinjutsushi no Tenpo Keiei",
+              "english": "Management of a Novice Alchemist",
+              "native": "新米錬金術師の店舗経営"
             }
           }
         }
@@ -31844,7 +31844,7 @@
   "155740": {
     "id": 155740,
     "idMal": 49734,
-    "updatedAt": 1798848119,
+    "updatedAt": 1798882227,
     "title": {
       "romaji": "Catue Aheri Iki Shussan-shin",
       "english": null,
@@ -31884,7 +31884,7 @@
       "Princess Knight☆Catue DVD-BOX Special"
     ],
     "averageScore": 53,
-    "popularity": 336,
+    "popularity": 335,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -31989,7 +31989,7 @@
   "155775": {
     "id": 155775,
     "idMal": 55400,
-    "updatedAt": 1798709367,
+    "updatedAt": 1798882226,
     "title": {
       "romaji": "Afuregu!: Aufregendes leben",
       "english": null,
@@ -32273,7 +32273,7 @@
   "155839": {
     "id": 155839,
     "idMal": 53367,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882223,
     "title": {
       "romaji": "Shen Lan Qi Yu Wushuang Zhu 2",
       "english": null,
@@ -32313,8 +32313,8 @@
       "神澜奇域无双珠 红宝篇",
       "Shen Lan Qi Yu Wushuang Zhu: Hong Bao Pian"
     ],
-    "averageScore": 69,
-    "popularity": 396,
+    "averageScore": 70,
+    "popularity": 397,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -32394,20 +32394,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 145979,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shenlan Qiyu Wushuangzhu",
-              "english": null,
-              "native": "神澜奇域无双珠"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 166409,
@@ -32418,6 +32404,20 @@
               "romaji": "Shen Lan Qi Yu Wushuang Zhu: Tianmo Pian",
               "english": null,
               "native": "神澜奇域无双珠 天魔篇"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 145979,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shenlan Qiyu Wushuangzhu",
+              "english": null,
+              "native": "神澜奇域无双珠"
             }
           }
         }
@@ -32688,7 +32688,7 @@
   "155169": {
     "id": 155169,
     "idMal": 53257,
-    "updatedAt": 1798709382,
+    "updatedAt": 1798882242,
     "title": {
       "romaji": "Roshutsu-Kei Mahou Joshi Daisei Christhea",
       "english": null,
@@ -33098,7 +33098,7 @@
   "155391": {
     "id": 155391,
     "idMal": 53333,
-    "updatedAt": 1798709377,
+    "updatedAt": 1798882236,
     "title": {
       "romaji": "KONKON Beats",
       "english": "KONKON Beats",
@@ -33132,7 +33132,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 639,
+    "popularity": 638,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -34376,7 +34376,7 @@
   "155223": {
     "id": 155223,
     "idMal": 53206,
-    "updatedAt": 1798191032,
+    "updatedAt": 1798882240,
     "title": {
       "romaji": "Jian Wang 3: Xia Gan Yi Dan Shen Jianxin 3 Part 2",
       "english": "JX Online 3: The Adventure of Shen Jianxin, Season 3 Volume 2",
@@ -34418,7 +34418,7 @@
       "JX3: Chivalrous Hero Shen Jianxin 3 Part 2"
     ],
     "averageScore": null,
-    "popularity": 180,
+    "popularity": 181,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "CN",
@@ -34841,7 +34841,7 @@
   "155302": {
     "id": 155302,
     "idMal": 55693,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882238,
     "title": {
       "romaji": "Zhen Yang Wushen",
       "english": null,

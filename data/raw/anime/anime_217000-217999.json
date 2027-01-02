@@ -2,7 +2,7 @@
   "217725": {
     "id": 217725,
     "idMal": 64564,
-    "updatedAt": 1798621288,
+    "updatedAt": 1798880494,
     "title": {
       "romaji": "Ichijiku Kemuri",
       "english": "Fig Smoke",
@@ -36,7 +36,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 67,
-    "popularity": 778,
+    "popularity": 779,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -96,7 +96,7 @@
   "217782": {
     "id": 217782,
     "idMal": 65167,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kanojo no Tomodachi Mini Anime Gekijou",
       "english": "My Girlfriend's Friend Mini Anime",
@@ -134,7 +134,7 @@
     ],
     "synonyms": [],
     "averageScore": 44,
-    "popularity": 496,
+    "popularity": 498,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -267,7 +267,7 @@
   "217785": {
     "id": 217785,
     "idMal": 65115,
-    "updatedAt": 1798794091,
+    "updatedAt": 1798880492,
     "title": {
       "romaji": "Manshuu Ahen Squad",
       "english": null,
@@ -307,7 +307,7 @@
       "Manchuria Opium Squad"
     ],
     "averageScore": null,
-    "popularity": 505,
+    "popularity": 506,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -354,7 +354,7 @@
   "217460": {
     "id": 217460,
     "idMal": 65083,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798880499,
     "title": {
       "romaji": "LIAR GAME 2nd Season",
       "english": null,
@@ -394,7 +394,7 @@
       "LIAR GAME Season 2"
     ],
     "averageScore": null,
-    "popularity": 3536,
+    "popularity": 3550,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -610,7 +610,7 @@
   "217457": {
     "id": 217457,
     "idMal": 65080,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Houkago no Idol ni wa Himitsu ga Aru",
       "english": "Everyone’s Darling Has a Secret",
@@ -647,7 +647,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 3347,
+    "popularity": 3433,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -937,7 +937,7 @@
   "217330": {
     "id": 217330,
     "idMal": 65070,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Tensei Shitara Slime Datta Ken: Clayman REVENGE",
       "english": null,
@@ -978,7 +978,7 @@
       "TenSura: Clayman Revenge"
     ],
     "averageScore": null,
-    "popularity": 4473,
+    "popularity": 4586,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1437,7 +1437,7 @@
   "217333": {
     "id": 217333,
     "idMal": 65073,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Hell Mode: Yarikomi-zuki no Gamer wa Haisettei no Isekai de Musou Suru 3rd Season",
       "english": null,
@@ -1475,7 +1475,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 7305,
+    "popularity": 7327,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1589,7 +1589,7 @@
   "217232": {
     "id": 217232,
     "idMal": 65047,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Katainaka no Ossan, Kensei ni Naru III",
       "english": null,
@@ -1630,7 +1630,7 @@
       "From Old Country Bumpkin to Master Swordsman III"
     ],
     "averageScore": null,
-    "popularity": 6744,
+    "popularity": 6780,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1669,6 +1669,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 145614,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
+              "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won't Leave Me Alone",
+              "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 194829,
@@ -1692,20 +1706,6 @@
             "title": {
               "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
               "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won’t Leave Me Alone",
-              "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 145614,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
-              "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won't Leave Me Alone",
               "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
             }
           }
@@ -1737,7 +1737,7 @@
   "217011": {
     "id": 217011,
     "idMal": 65025,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Neko to Ryuu 2nd Season",
       "english": "The Cat and the Dragon Season 2",
@@ -1745,7 +1745,7 @@
     },
     "type": "ANIME",
     "format": "ONA",
-    "status": "NOT_YET_RELEASED",
+    "status": "RELEASING",
     "description": "The second season of <i>Neko to Ryuu</i>.<br><br>\n\n<i>Note: Streamed a week in advance of the TV broadcast on ABEMA, d anime store and Crunchyroll beginning January 2nd, 2027. Regular broadcasting began on January 9th, 2027.</i>",
     "episodes": null,
     "duration": null,
@@ -1774,7 +1774,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 4237,
+    "popularity": 4379,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1827,12 +1827,26 @@
       "site": "youtube"
     },
     "nextAiringEpisode": {
-      "airingAt": 1798893000,
-      "timeUntilAiring": 27661,
-      "episode": 1
+      "airingAt": 1799497800,
+      "timeUntilAiring": 602590,
+      "episode": 2
     },
     "relations": {
       "edges": [
+        {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 125875,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Neko to Ryuu",
+              "english": null,
+              "native": "猫と竜"
+            }
+          }
+        },
         {
           "relationType": "PREQUEL",
           "node": {
@@ -1853,20 +1867,6 @@
             "id": 117942,
             "type": "MANGA",
             "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Neko to Ryuu",
-              "english": null,
-              "native": "猫と竜"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 125875,
-            "type": "MANGA",
-            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Neko to Ryuu",
@@ -2053,8 +2053,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -2636,7 +2636,7 @@
   "217070": {
     "id": 217070,
     "idMal": 65032,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den Part 2",
       "english": "Though I Am an Inept Villainess Cour 2",
@@ -2676,7 +2676,7 @@
       "Though I Am an Inept Villainess Part 2"
     ],
     "averageScore": null,
-    "popularity": 15676,
+    "popularity": 16045,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2730,7 +2730,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799592300,
-      "timeUntilAiring": 726961,
+      "timeUntilAiring": 697090,
       "episode": 1
     },
     "relations": {
@@ -3298,7 +3298,7 @@
   "217434": {
     "id": 217434,
     "idMal": 65077,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu Part 2",
       "english": null,
@@ -3339,7 +3339,7 @@
       "Mushoku Tensei: Jobless Reincarnation Season 3 Part 2"
     ],
     "averageScore": null,
-    "popularity": 35434,
+    "popularity": 35600,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3445,20 +3445,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 178789,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
-              "english": "Mushoku Tensei: Jobless Reincarnation Season 3",
-              "native": "無職転生Ⅲ ～異世界行ったら本気だす～"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 85470,
@@ -3469,6 +3455,20 @@
               "romaji": "Mushoku Tensei: Isekai Ittara Honki Dasu",
               "english": "Mushoku Tensei: Jobless Reincarnation",
               "native": "無職転生 ～異世界行ったら本気だす～"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 178789,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Mushoku Tensei III: Isekai Ittara Honki Dasu",
+              "english": "Mushoku Tensei: Jobless Reincarnation Season 3",
+              "native": "無職転生Ⅲ ～異世界行ったら本気だす～"
             }
           }
         }
@@ -3547,7 +3547,7 @@
   "217712": {
     "id": 217712,
     "idMal": 65103,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Honzuki no Gekokujou: Kizoku-in no Jishou Tosho Iin",
       "english": null,
@@ -3587,7 +3587,7 @@
       "Ascendance of a Bookworm: Founder of the Royal Academy's So-Called Library Committee"
     ],
     "averageScore": null,
-    "popularity": 5025,
+    "popularity": 5042,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3639,20 +3639,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 127249,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Dai 4-bu - Kizoku-in no Toshokan wo Sukuitai!",
-              "english": "Ascendance of a Bookworm ~I'll do anything to become a librarian!~ Part 4 I want to save the Royal Academy's library!",
-              "native": "本好きの下剋上~司書になるためには手段を選んでいられません~ 第四部 「貴族院の図書館を救いたい！」"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 171110,
@@ -3663,6 +3649,20 @@
               "romaji": "Honzuki no Gekokujou: Ryoushu no Youjo",
               "english": "Ascendance of a Bookworm: Adopted Daughter of an Archduke",
               "native": "本好きの下剋上 領主の養女"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 127249,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen Dai 4-bu - Kizoku-in no Toshokan wo Sukuitai!",
+              "english": "Ascendance of a Bookworm ~I'll do anything to become a librarian!~ Part 4 I want to save the Royal Academy's library!",
+              "native": "本好きの下剋上~司書になるためには手段を選んでいられません~ 第四部 「貴族院の図書館を救いたい！」"
             }
           }
         }
@@ -3693,7 +3693,7 @@
   "217283": {
     "id": 217283,
     "idMal": 65052,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Phantom Busters",
       "english": null,
@@ -3732,7 +3732,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 3433,
+    "popularity": 3476,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3972,7 +3972,7 @@
   "217577": {
     "id": 217577,
     "idMal": 65007,
-    "updatedAt": 1798707693,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Mazenchu",
       "english": null,
@@ -4008,7 +4008,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 69,
+    "popularity": 70,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -4195,7 +4195,7 @@
   "217578": {
     "id": 217578,
     "idMal": 65087,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Seirei Gensouki 3",
       "english": null,
@@ -4236,7 +4236,7 @@
       "Seirei Gensouki: Spirit Chronicles Season 3"
     ],
     "averageScore": null,
-    "popularity": 6841,
+    "popularity": 6866,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4275,20 +4275,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 99587,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Seirei Gensouki",
-              "english": "Seirei Gensouki: Spirit Chronicles",
-              "native": "精霊幻想記"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 86774,
@@ -4315,6 +4301,20 @@
               "native": "精霊幻想記2"
             }
           }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 99587,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Seirei Gensouki",
+              "english": "Seirei Gensouki: Spirit Chronicles",
+              "native": "精霊幻想記"
+            }
+          }
         }
       ]
     },
@@ -4326,7 +4326,7 @@
   "217136": {
     "id": 217136,
     "idMal": 65037,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887604,
     "title": {
       "romaji": "Grand Blue Season 4",
       "english": null,
@@ -4366,7 +4366,7 @@
       "Grand Blue Dreaming Season 4"
     ],
     "averageScore": null,
-    "popularity": 10591,
+    "popularity": 10617,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4647,7 +4647,7 @@
   "217427": {
     "id": 217427,
     "idMal": 65076,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Mairimashita! Iruma-kun Movie",
       "english": null,
@@ -4687,7 +4687,7 @@
       "Welcome to Demon School! Iruma-kun Movie"
     ],
     "averageScore": null,
-    "popularity": 4121,
+    "popularity": 4130,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4757,7 +4757,7 @@
   "217013": {
     "id": 217013,
     "idMal": 65024,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yomi no Tsugai 2nd Season",
       "english": null,
@@ -4799,7 +4799,7 @@
       "Daemons of the Shadow Realm Season 2"
     ],
     "averageScore": null,
-    "popularity": 15476,
+    "popularity": 15502,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5217,7 +5217,7 @@
   "217331": {
     "id": 217331,
     "idMal": 63129,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 3 & Part 4",
       "english": null,
@@ -5256,7 +5256,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 22093,
+    "popularity": 22208,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5339,6 +5339,20 @@
           }
         },
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 86399,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Tensei Shitara Slime datta Ken",
+              "english": "That Time I Got Reincarnated as a Slime",
+              "native": "転生したらスライムだった件"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 182205,
@@ -5363,20 +5377,6 @@
               "romaji": "Tensei Shitara Slime Datta Ken 4th Season Part 5",
               "english": null,
               "native": "転生したらスライムだった件 第4期 第5クール"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 86399,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Tensei Shitara Slime datta Ken",
-              "english": "That Time I Got Reincarnated as a Slime",
-              "native": "転生したらスライムだった件"
             }
           }
         }
@@ -5407,7 +5407,7 @@
   "217433": {
     "id": 217433,
     "idMal": 65078,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Mera×Death: Shinigami to Boku no Ijou na Koi",
       "english": null,
@@ -5448,7 +5448,7 @@
       "Mera × Death: The Strange Love Between Me and the Reaper"
     ],
     "averageScore": null,
-    "popularity": 3227,
+    "popularity": 3639,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -5510,7 +5510,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799154000,
-      "timeUntilAiring": 288661,
+      "timeUntilAiring": 258790,
       "episode": 1
     },
     "relations": {
@@ -5660,7 +5660,7 @@
   "217009": {
     "id": 217009,
     "idMal": 65035,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798880508,
     "title": {
       "romaji": "Gals Fiction THE ANIMATION",
       "english": null,
@@ -5696,7 +5696,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 468,
+    "popularity": 477,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -5963,7 +5963,7 @@
   "217282": {
     "id": 217282,
     "idMal": 65409,
-    "updatedAt": 1798794101,
+    "updatedAt": 1798880503,
     "title": {
       "romaji": "GelPiyo 2",
       "english": null,
@@ -5999,7 +5999,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 64,
+    "popularity": 65,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -6409,7 +6409,7 @@
   "217714": {
     "id": 217714,
     "idMal": 65105,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Soshiki no Shukuteki to Kekkon Shitara Mecha Amai",
       "english": null,
@@ -6450,7 +6450,7 @@
       "My Sweet Marriage to My Ex-Nemesis"
     ],
     "averageScore": null,
-    "popularity": 983,
+    "popularity": 991,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -6491,20 +6491,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 185089,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Soshiki no Shukuteki to Kekkon Shitara Mecha Amai",
-              "english": "My Sweet Marriage to My Ex-Nemesis",
-              "native": "組織の宿敵と結婚したらめちゃ甘い"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 184071,
@@ -6514,6 +6500,20 @@
             "title": {
               "romaji": "Soshiki no Shukuteki to Kekkon Shitara Mecha Amai",
               "english": null,
+              "native": "組織の宿敵と結婚したらめちゃ甘い"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 185089,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Soshiki no Shukuteki to Kekkon Shitara Mecha Amai",
+              "english": "My Sweet Marriage to My Ex-Nemesis",
               "native": "組織の宿敵と結婚したらめちゃ甘い"
             }
           }
@@ -6561,7 +6561,7 @@
   "217317": {
     "id": 217317,
     "idMal": 65069,
-    "updatedAt": 1798779604,
+    "updatedAt": 1798880502,
     "title": {
       "romaji": "Elf-sensei no Toire wa Doko desu ka?",
       "english": null,
@@ -6600,7 +6600,7 @@
       "Where is elf teacher’s toilet?"
     ],
     "averageScore": null,
-    "popularity": 424,
+    "popularity": 425,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6679,7 +6679,7 @@
   "217459": {
     "id": 217459,
     "idMal": 65117,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Anemone",
       "english": null,
@@ -6715,7 +6715,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 270,
+    "popularity": 271,
     "isAdult": true,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6730,7 +6730,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1803567600,
-      "timeUntilAiring": 4702260,
+      "timeUntilAiring": 4672390,
       "episode": 2
     },
     "relations": {
@@ -6744,7 +6744,7 @@
   "217627": {
     "id": 217627,
     "idMal": 64445,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Xian Ni Movie: Shi Xian Zhi Zhan",
       "english": "Renegade Immortal: Slaying the Blood Progenitor",
@@ -6782,7 +6782,7 @@
     ],
     "synonyms": [],
     "averageScore": 75,
-    "popularity": 450,
+    "popularity": 452,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6896,7 +6896,7 @@
   "217008": {
     "id": 217008,
     "idMal": 65053,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Shin Oishinbo",
       "english": "Shin Oishinbo",
@@ -6935,7 +6935,7 @@
       "New Oishinbo"
     ],
     "averageScore": null,
-    "popularity": 692,
+    "popularity": 736,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6967,25 +6967,11 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799427600,
-      "timeUntilAiring": 562260,
+      "timeUntilAiring": 532389,
       "episode": 2
     },
     "relations": {
       "edges": [
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 1093,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Oishinbo",
-              "english": null,
-              "native": "美味しんぼ"
-            }
-          }
-        },
         {
           "relationType": "SOURCE",
           "node": {
@@ -6996,6 +6982,20 @@
             "title": {
               "romaji": "Oishinbo",
               "english": "Oishinbo",
+              "native": "美味しんぼ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 1093,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Oishinbo",
+              "english": null,
               "native": "美味しんぼ"
             }
           }
@@ -7401,7 +7401,7 @@
   "217026": {
     "id": 217026,
     "idMal": 64779,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798880508,
     "title": {
       "romaji": "Ra-On-ui Namja",
       "english": "Seeing Double",
@@ -7437,7 +7437,7 @@
     ],
     "synonyms": [],
     "averageScore": 54,
-    "popularity": 420,
+    "popularity": 422,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "KR",
@@ -7546,7 +7546,7 @@
   "217126": {
     "id": 217126,
     "idMal": 64913,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Meitantei Conan: Sanjuugou Satsujin Jiken",
       "english": "Detective Conan: The Counterfeit Case of Ultra 30",
@@ -7587,7 +7587,7 @@
       "Meitantei Conan: 30-gou Satsujin Jiken"
     ],
     "averageScore": 69,
-    "popularity": 1021,
+    "popularity": 1025,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -8400,7 +8400,7 @@
   "217329": {
     "id": 217329,
     "idMal": 65071,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Kore Kaite Shine 2nd Season",
       "english": null,
@@ -8439,7 +8439,7 @@
       "Draw This, Then Die! Season 2"
     ],
     "averageScore": null,
-    "popularity": 2329,
+    "popularity": 2342,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8553,7 +8553,7 @@
   "217458": {
     "id": 217458,
     "idMal": 65116,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Akuryou Taisan! Onegai! Shikigami-sama",
       "english": null,
@@ -8595,7 +8595,7 @@
       "Akuryou Taisan! Onegai! Iro Kamisama"
     ],
     "averageScore": null,
-    "popularity": 238,
+    "popularity": 241,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -8610,7 +8610,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1805986800,
-      "timeUntilAiring": 7121461,
+      "timeUntilAiring": 7091590,
       "episode": 2
     },
     "relations": {
@@ -8736,7 +8736,7 @@
   "217604": {
     "id": 217604,
     "idMal": 65094,
-    "updatedAt": 1798794095,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Maid nara Touzen desu.",
       "english": null,
@@ -8777,7 +8777,7 @@
       "Looks like a Job for a Maid! The Tales of a Dismissed Supermaid"
     ],
     "averageScore": null,
-    "popularity": 497,
+    "popularity": 498,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -8809,11 +8809,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 165162,
+            "id": 165166,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Maid nara Touzen desu. Bannou Meid, Nureginu Kabutte Tabi ni Deru.",
@@ -8823,11 +8823,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 165166,
+            "id": 165162,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
               "romaji": "Maid nara Touzen desu. Bannou Meid, Nureginu Kabutte Tabi ni Deru.",
@@ -8846,7 +8846,7 @@
   "217628": {
     "id": 217628,
     "idMal": null,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Wanmei Shijie 7",
       "english": null,
@@ -8884,7 +8884,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 162,
+    "popularity": 172,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -8947,7 +8947,7 @@
   "217715": {
     "id": 217715,
     "idMal": 65106,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Delta to Gamma no Rigakubu Note",
       "english": null,
@@ -8987,7 +8987,7 @@
       "The Science Notes by Delta and Gamma"
     ],
     "averageScore": null,
-    "popularity": 749,
+    "popularity": 755,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9014,20 +9014,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 212666,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Yotte, Hatsukoi wa Shoumei Sareta. Delta to Gamma no Rigakubu Note",
-              "english": null,
-              "native": "よって、初恋は証明された。-デルタとガンマの理学部ノート-"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 195519,
@@ -9038,6 +9024,20 @@
               "romaji": "Delta to Gamma no Rigakubu Note",
               "english": "Therefore, First Love Was Proven: Delta and Gamma’s Science Department Notes",
               "native": "デルタとガンマの理学部ノート"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 212666,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Yotte, Hatsukoi wa Shoumei Sareta. Delta to Gamma no Rigakubu Note",
+              "english": null,
+              "native": "よって、初恋は証明された。-デルタとガンマの理学部ノート-"
             }
           }
         }
@@ -9084,7 +9084,7 @@
   "217716": {
     "id": 217716,
     "idMal": 65104,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Dorei Kara no Kitai to Hyouka no Sei de Sakushu Dekinai no da ga",
       "english": null,
@@ -9124,7 +9124,7 @@
       "I Can't Exploit it Because of the Expectations and Evaluation from Slaves"
     ],
     "averageScore": null,
-    "popularity": 604,
+    "popularity": 607,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9193,11 +9193,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 171164,
+            "id": 164266,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Dorei Kara no Kitai to Hyouka no Sei de Sakushu Dekinai no da ga",
@@ -9207,11 +9207,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 164266,
+            "id": 171164,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
               "romaji": "Dorei Kara no Kitai to Hyouka no Sei de Sakushu Dekinai no da ga",
@@ -9263,7 +9263,7 @@
   "217717": {
     "id": 217717,
     "idMal": 65107,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kochira, Shuumatsu Teitai Iinkai.",
       "english": null,
@@ -9307,7 +9307,7 @@
       "Kochimatsu"
     ],
     "averageScore": null,
-    "popularity": 435,
+    "popularity": 437,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -9334,20 +9334,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 194621,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Kochira, Shuumatsu Teitai Iinkai.",
-              "english": null,
-              "native": "こちら、終末停滞委員会。"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 185573,
@@ -9357,6 +9343,20 @@
             "title": {
               "romaji": "Kochira, Shuumatsu Teitai Iinkai.",
               "english": "This Is the End Stagnation Committee.",
+              "native": "こちら、終末停滞委員会。"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 194621,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Kochira, Shuumatsu Teitai Iinkai.",
+              "english": null,
               "native": "こちら、終末停滞委員会。"
             }
           }
@@ -9452,7 +9452,7 @@
   "217786": {
     "id": 217786,
     "idMal": 34943,
-    "updatedAt": 1798448488,
+    "updatedAt": 1798880492,
     "title": {
       "romaji": "t7s Longing for summer Again And Again: Harukaze",
       "english": null,
@@ -9490,7 +9490,7 @@
       "Harukaze ~You were here~"
     ],
     "averageScore": null,
-    "popularity": 79,
+    "popularity": 80,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -9624,7 +9624,7 @@
   "217841": {
     "id": 217841,
     "idMal": 65118,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798880491,
     "title": {
       "romaji": "Vampire Juuji Kai",
       "english": null,
@@ -9666,7 +9666,7 @@
       "The Record of a Fallen Vampire"
     ],
     "averageScore": null,
-    "popularity": 1234,
+    "popularity": 1241,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -9819,7 +9819,7 @@
   "217941": {
     "id": 217941,
     "idMal": 65234,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Hitozuma to Netorare Ryokou Jou: Hajimete no Netorare",
       "english": null,
@@ -9855,7 +9855,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 253,
+    "popularity": 255,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -9866,7 +9866,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1802358000,
-      "timeUntilAiring": 3492660,
+      "timeUntilAiring": 3462790,
       "episode": 2
     },
     "relations": {
@@ -9937,7 +9937,7 @@
   "217624": {
     "id": 217624,
     "idMal": 65095,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "PetitCure: Precure Fairies Season 4",
       "english": null,
@@ -9974,7 +9974,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 168,
+    "popularity": 170,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10030,7 +10030,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1799314200,
-      "timeUntilAiring": 448861,
+      "timeUntilAiring": 418989,
       "episode": 15
     },
     "relations": {
@@ -10809,7 +10809,7 @@
   "217576": {
     "id": 217576,
     "idMal": null,
-    "updatedAt": 1798794095,
+    "updatedAt": 1798880497,
     "title": {
       "romaji": "Sumikko Gurashi Movie 5",
       "english": null,
@@ -10845,7 +10845,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 26,
+    "popularity": 25,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11100,7 +11100,7 @@
   "217787": {
     "id": 217787,
     "idMal": 65466,
-    "updatedAt": 1798707688,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Pop Pap Polters",
       "english": null,
@@ -11136,7 +11136,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 82,
+    "popularity": 83,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -11482,7 +11482,7 @@
   "217244": {
     "id": 217244,
     "idMal": 64866,
-    "updatedAt": 1798794102,
+    "updatedAt": 1798880503,
     "title": {
       "romaji": "Chinhage Jinaeja",
       "english": null,

@@ -2,7 +2,7 @@
   "152184": {
     "id": 152184,
     "idMal": 57192,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yeosingangnim",
       "english": "True Beauty",
@@ -41,7 +41,7 @@
       "女神降臨"
     ],
     "averageScore": 64,
-    "popularity": 14392,
+    "popularity": 14405,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "KR",
@@ -398,7 +398,7 @@
   "152207": {
     "id": 152207,
     "idMal": 52381,
-    "updatedAt": 1798848116,
+    "updatedAt": 1798882349,
     "title": {
       "romaji": "Aru Asa Dummy Head Mic ni Natteita Ore-kun no Jinsei",
       "english": null,
@@ -441,7 +441,7 @@
       "He renacido como un micrófono en forma de cabeza"
     ],
     "averageScore": 46,
-    "popularity": 8074,
+    "popularity": 8075,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -812,7 +812,7 @@
   "152137": {
     "id": 152137,
     "idMal": 52367,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Isekai Shikkaku",
       "english": "No Longer Allowed in Another World",
@@ -855,7 +855,7 @@
       "Disqualified from Another World"
     ],
     "averageScore": 71,
-    "popularity": 99188,
+    "popularity": 99249,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1823,7 +1823,7 @@
   "152765": {
     "id": 152765,
     "idMal": 52461,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
       "english": "Saving 80,000 Gold in Another World for My Retirement",
@@ -1868,7 +1868,7 @@
       "為了養老，我要在異世界存8萬枚金幣"
     ],
     "averageScore": 68,
-    "popularity": 45764,
+    "popularity": 45792,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2475,7 +2475,7 @@
   "152802": {
     "id": 152802,
     "idMal": 52505,
-    "updatedAt": 1798855205,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Dark Gathering",
       "english": "Dark Gathering",
@@ -2515,7 +2515,7 @@
       "คู่หูต่างขั้วกับภารกิจกำจัดผี"
     ],
     "averageScore": 75,
-    "popularity": 72107,
+    "popularity": 72151,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3527,7 +3527,7 @@
   "152682": {
     "id": 152682,
     "idMal": 52482,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Sasaki to Pii-chan",
       "english": "Sasaki and Peeps",
@@ -3571,7 +3571,7 @@
       "ささピー"
     ],
     "averageScore": 67,
-    "popularity": 49476,
+    "popularity": 49518,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3726,20 +3726,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 134499,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Sasaki to Pii-chan",
-              "english": "Sasaki & Peeps",
-              "native": "佐々木とピーちゃん"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 176314,
@@ -3750,6 +3736,20 @@
               "romaji": "Sasaki to Pii-chan Season 2",
               "english": "Sasaki and Peeps Season 2",
               "native": "佐々木とピーちゃん シーズン２"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 134499,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Sasaki to Pii-chan",
+              "english": "Sasaki & Peeps",
+              "native": "佐々木とピーちゃん"
             }
           }
         }
@@ -4347,7 +4347,7 @@
   "152681": {
     "id": 152681,
     "idMal": 52481,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Gimai Seikatsu",
       "english": "Days with My Stepsister",
@@ -4386,7 +4386,7 @@
       "แง้มหัวใจยัยน้องสาวจำเป็น"
     ],
     "averageScore": 72,
-    "popularity": 86237,
+    "popularity": 86284,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4472,11 +4472,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 130837,
+            "id": 126268,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Gimai Seikatsu",
@@ -4486,11 +4486,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 126268,
+            "id": 130837,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
               "romaji": "Gimai Seikatsu",
@@ -4962,7 +4962,7 @@
   "152677": {
     "id": 152677,
     "idMal": 52480,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Tantei wa Mou, Shindeiru. Season 2",
       "english": "The Detective Is Already Dead Season 2",
@@ -5008,7 +5008,7 @@
       "たんもし 2"
     ],
     "averageScore": 68,
-    "popularity": 29702,
+    "popularity": 29813,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5123,20 +5123,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 119752,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Tantei wa Mou, Shindeiru.",
-              "english": "The Detective is Already Dead",
-              "native": "探偵はもう、死んでいる。"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 128712,
@@ -5146,6 +5132,20 @@
             "title": {
               "romaji": "Tantei wa Mou, Shindeiru.",
               "english": "The Detective Is Already Dead",
+              "native": "探偵はもう、死んでいる。"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 119752,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tantei wa Mou, Shindeiru.",
+              "english": "The Detective is Already Dead",
               "native": "探偵はもう、死んでいる。"
             }
           }
@@ -5701,7 +5701,7 @@
   "152556": {
     "id": 152556,
     "idMal": 53702,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882341,
     "title": {
       "romaji": "Imouto wa GAL Kawaii",
       "english": null,
@@ -5740,7 +5740,7 @@
       "妹はGALかわいい"
     ],
     "averageScore": 65,
-    "popularity": 3674,
+    "popularity": 3676,
     "isAdult": true,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5893,7 +5893,7 @@
   "152072": {
     "id": 152072,
     "idMal": 52359,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Isekai de Mofumofu Nadenade Suru Tame ni Ganbattemasu.",
       "english": "Fluffy Paradise",
@@ -5937,7 +5937,7 @@
       "Пушистый рай"
     ],
     "averageScore": 66,
-    "popularity": 34497,
+    "popularity": 34511,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -6907,7 +6907,7 @@
   "152523": {
     "id": 152523,
     "idMal": 52446,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887604,
     "title": {
       "romaji": "Kaiko sareta Ankoku Heishi (30-dai) no Slow na Second Life",
       "english": "Chillin’ in My 30s after Getting Fired from the Demon King’s Army",
@@ -6947,7 +6947,7 @@
       "被解僱的暗黑士兵（30多歲）開始了慢生活的第二人生"
     ],
     "averageScore": 68,
-    "popularity": 69677,
+    "popularity": 69714,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -7855,7 +7855,7 @@
   "152122": {
     "id": 152122,
     "idMal": 52364,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Hirano to Kagiura",
       "english": null,
@@ -7896,7 +7896,7 @@
       "ฮิราโนะกับคางิอุระ"
     ],
     "averageScore": 76,
-    "popularity": 11057,
+    "popularity": 11061,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8172,7 +8172,7 @@
   "152211": {
     "id": 152211,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882349,
     "title": {
       "romaji": "Douluo Dalu: Ayin Fuhuo",
       "english": null,
@@ -8215,7 +8215,7 @@
       "Soul Land Part 14"
     ],
     "averageScore": 78,
-    "popularity": 1353,
+    "popularity": 1354,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -8313,7 +8313,7 @@
   "152212": {
     "id": 152212,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882349,
     "title": {
       "romaji": "Douluo Dalu: Gui Zong Zhi Lu",
       "english": null,
@@ -8356,7 +8356,7 @@
       "Soul Land Part 15"
     ],
     "averageScore": 78,
-    "popularity": 1320,
+    "popularity": 1321,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -8449,7 +8449,7 @@
   "152213": {
     "id": 152213,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882349,
     "title": {
       "romaji": "Douluo Dalu: Benfu Qianxian",
       "english": null,
@@ -8492,7 +8492,7 @@
       "Soul Land Part 16"
     ],
     "averageScore": 78,
-    "popularity": 1317,
+    "popularity": 1319,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -8590,7 +8590,7 @@
   "152292": {
     "id": 152292,
     "idMal": 52402,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882347,
     "title": {
       "romaji": "Boku ni Sefure ga Dekita Riyuu",
       "english": null,
@@ -8629,7 +8629,7 @@
       "Boku ni SeFri ga Dekita Riyuu"
     ],
     "averageScore": 70,
-    "popularity": 3476,
+    "popularity": 3479,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -8894,7 +8894,7 @@
   "152302": {
     "id": 152302,
     "idMal": 52405,
-    "updatedAt": 1798795925,
+    "updatedAt": 1798882347,
     "title": {
       "romaji": "HIGHSPEED Étoile",
       "english": "HIGHSPEED Étoile",
@@ -9000,20 +9000,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SPIN_OFF",
-          "node": {
-            "id": 170309,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "HIGHSPEED Étoile: L'Entrée de Towa et Kanata",
-              "english": null,
-              "native": "HIGHSPEED Étoile: L'Entrée de Towa et Kanata"
-            }
-          }
-        },
-        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 172678,
@@ -9024,6 +9010,20 @@
               "romaji": "Haisupi!",
               "english": null,
               "native": "はいすぴ！"
+            }
+          }
+        },
+        {
+          "relationType": "SPIN_OFF",
+          "node": {
+            "id": 170309,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "HIGHSPEED Étoile: L'Entrée de Towa et Kanata",
+              "english": null,
+              "native": "HIGHSPEED Étoile: L'Entrée de Towa et Kanata"
             }
           }
         },
@@ -9559,7 +9559,7 @@
   "152636": {
     "id": 152636,
     "idMal": 52420,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798882340,
     "title": {
       "romaji": "Blue Archive: 1.5 Shuunen Kinen Short Animation",
       "english": "Blue Archive ~ New Summer Animation PV ~",
@@ -9599,7 +9599,7 @@
       "[블루 아카이브] ~ New 여름 애니메이션 PV ~ 공개!"
     ],
     "averageScore": 69,
-    "popularity": 2842,
+    "popularity": 2846,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -10207,7 +10207,7 @@
   "152881": {
     "id": 152881,
     "idMal": 53070,
-    "updatedAt": 1798822805,
+    "updatedAt": 1798882333,
     "title": {
       "romaji": "Eroriman 2",
       "english": null,
@@ -10364,7 +10364,7 @@
   "152889": {
     "id": 152889,
     "idMal": 52522,
-    "updatedAt": 1798826405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Xianwu Zhuan",
       "english": "Legend of Xianwu",
@@ -10408,7 +10408,7 @@
       "Xianwu Emperor"
     ],
     "averageScore": 68,
-    "popularity": 1005,
+    "popularity": 1007,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10444,6 +10444,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 174707,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Xianwu Zhuan 2",
+              "english": null,
+              "native": "仙武传 第二季"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 132472,
@@ -10470,20 +10484,6 @@
               "native": "仙武帝尊"
             }
           }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 174707,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Xianwu Zhuan 2",
-              "english": null,
-              "native": "仙武传 第二季"
-            }
-          }
         }
       ]
     },
@@ -10495,7 +10495,7 @@
   "152964": {
     "id": 152964,
     "idMal": 53677,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882331,
     "title": {
       "romaji": "Bonyuu-chan wa Dashitai.",
       "english": null,
@@ -11066,7 +11066,7 @@
   "152633": {
     "id": 152633,
     "idMal": 52745,
-    "updatedAt": 1798795917,
+    "updatedAt": 1798882340,
     "title": {
       "romaji": "Liella no Uta 2",
       "english": null,
@@ -11106,7 +11106,7 @@
       "Liella’s Song 2"
     ],
     "averageScore": 68,
-    "popularity": 1618,
+    "popularity": 1615,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11144,20 +11144,6 @@
           }
         },
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 140642,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Love Live! Superstar!! 2nd Season",
-              "english": "Love Live! Superstar!! Season 2",
-              "native": "ラブライブ!スーパースター!! 2期"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 183383,
@@ -11168,6 +11154,20 @@
               "romaji": "Love Live! Superstar!! Season 3 NHK E Tokubetsu Part",
               "english": null,
               "native": "ラブライブ!スーパースター!! 3期 特別パート"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 140642,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Love Live! Superstar!! 2nd Season",
+              "english": "Love Live! Superstar!! Season 2",
+              "native": "ラブライブ!スーパースター!! 2期"
             }
           }
         },
@@ -11540,7 +11540,7 @@
   "152962": {
     "id": 152962,
     "idMal": 52575,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882331,
     "title": {
       "romaji": "I’m Your Treasure Box＊Anata wa Marine Senchou Otakara Bako kara Mitsuketa.",
       "english": "I'm Your Treasure Box * You have found captain Marine in a treasure chest",
@@ -11579,7 +11579,7 @@
       "MariBako"
     ],
     "averageScore": 78,
-    "popularity": 4428,
+    "popularity": 4429,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -11636,20 +11636,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 118123,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Holo no Graffiti",
-              "english": null,
-              "native": "ホロのぐらふぃてぃ"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 179880,
@@ -11660,6 +11646,20 @@
               "romaji": "Yuureisen-sen",
               "english": "Dead Ma’am’s Chest",
               "native": "幽霊船戦"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 118123,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Holo no Graffiti",
+              "english": null,
+              "native": "ホロのぐらふぃてぃ"
             }
           }
         }
@@ -12984,7 +12984,7 @@
   "152603": {
     "id": 152603,
     "idMal": 52892,
-    "updatedAt": 1798623113,
+    "updatedAt": 1798882340,
     "title": {
       "romaji": "Anata no France wa Donna Tokoro?",
       "english": null,
@@ -13020,7 +13020,7 @@
     ],
     "synonyms": [],
     "averageScore": 57,
-    "popularity": 501,
+    "popularity": 502,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",

@@ -2,7 +2,7 @@
   "211070": {
     "id": 211070,
     "idMal": 63970,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Pen to Wappa to Jijitsukon",
       "english": null,
@@ -42,7 +42,7 @@
       "A Pen, Handcuffs, and a Common-Law Marriage"
     ],
     "averageScore": null,
-    "popularity": 2916,
+    "popularity": 3021,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -101,7 +101,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799510400,
-      "timeUntilAiring": 645067,
+      "timeUntilAiring": 615194,
       "episode": 1
     },
     "relations": {
@@ -281,7 +281,7 @@
   "211258": {
     "id": 211258,
     "idMal": 63998,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
       "english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
@@ -321,7 +321,7 @@
       "Дневник сорокалетнего мудреца в другом мире"
     ],
     "averageScore": null,
-    "popularity": 4295,
+    "popularity": 4552,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -360,25 +360,11 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799065800,
-      "timeUntilAiring": 200466,
+      "timeUntilAiring": 170595,
       "episode": 1
     },
     "relations": {
       "edges": [
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 164730,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Arafou Kenja no Isekai Seikatsu Nikki: Kimamana Isekai Kyoushi Life",
-              "english": "The Diary of a Middle-Aged Teacher's Carefree Life in Another World",
-              "native": "アラフォー賢者の異世界生活日記 ~気ままな異世界教師ライフ~"
-            }
-          }
-        },
         {
           "relationType": "SOURCE",
           "node": {
@@ -390,6 +376,20 @@
               "romaji": "Arafou Kenja no Isekai Seikatsu Nikki",
               "english": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
               "native": "アラフォー賢者の異世界生活日記"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 164730,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Arafou Kenja no Isekai Seikatsu Nikki: Kimamana Isekai Kyoushi Life",
+              "english": "The Diary of a Middle-Aged Teacher's Carefree Life in Another World",
+              "native": "アラフォー賢者の異世界生活日記 ~気ままな異世界教師ライフ~"
             }
           }
         },
@@ -568,7 +568,7 @@
   "211496": {
     "id": 211496,
     "idMal": 64058,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kagurabachi",
       "english": "Kagurabachi",
@@ -608,7 +608,7 @@
       "KGB"
     ],
     "averageScore": null,
-    "popularity": 42215,
+    "popularity": 42813,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -717,7 +717,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1806759000,
-      "timeUntilAiring": 7893666,
+      "timeUntilAiring": 7863795,
       "episode": 1
     },
     "relations": {
@@ -1021,7 +1021,7 @@
   "211711": {
     "id": 211711,
     "idMal": 64107,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Boku no Hero Academia: I am a hero too",
       "english": "My Hero Academia: I am a hero too",
@@ -1062,7 +1062,7 @@
       "My Hero Academia: Eu também sou uma super-heroína"
     ],
     "averageScore": 76,
-    "popularity": 20722,
+    "popularity": 20772,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1126,6 +1126,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 218980,
+            "type": "MANGA",
+            "format": "ONE_SHOT",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Boku no Hero Academia: Tokubetsu Yomikiri",
+              "english": null,
+              "native": "僕のヒーローアカデミア 特別読切"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 204356,
@@ -1150,20 +1164,6 @@
               "romaji": "Boku no Hero Academia",
               "english": "My Hero Academia",
               "native": "僕のヒーローアカデミア"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 218980,
-            "type": "MANGA",
-            "format": "ONE_SHOT",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Boku no Hero Academia: Tokubetsu Yomikiri",
-              "english": null,
-              "native": "僕のヒーローアカデミア 特別読切"
             }
           }
         }
@@ -1717,7 +1717,7 @@
   "211877": {
     "id": 211877,
     "idMal": 64131,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kanojo no Tomodachi",
       "english": "My Girlfriend's Friend",
@@ -1755,7 +1755,7 @@
     ],
     "synonyms": [],
     "averageScore": 47,
-    "popularity": 17271,
+    "popularity": 17322,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2059,7 +2059,7 @@
   "211304": {
     "id": 211304,
     "idMal": 64006,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Megane, Tokidoki, Yankee-kun",
       "english": null,
@@ -2100,11 +2100,16 @@
       "Glasses With a Chance of Delinquent"
     ],
     "averageScore": null,
-    "popularity": 9811,
+    "popularity": 9950,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
     "tags": [
+      {
+        "name": "Delinquents",
+        "rank": 66,
+        "isMediaSpoiler": false
+      },
       {
         "name": "School",
         "rank": 60,
@@ -2123,11 +2128,6 @@
       {
         "name": "Primarily Teen Cast",
         "rank": 60,
-        "isMediaSpoiler": false
-      },
-      {
-        "name": "Delinquents",
-        "rank": 50,
         "isMediaSpoiler": false
       }
     ],
@@ -2233,7 +2233,7 @@
   "211778": {
     "id": 211778,
     "idMal": 64084,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Sekai Saikyou no Majo, Hajimemashita",
       "english": "The World's Strongest Witch",
@@ -2277,7 +2277,7 @@
       "แม่มดสุดแกร่งแห่งปฐพี ออกโรงแล้วค่ะ"
     ],
     "averageScore": 72,
-    "popularity": 30089,
+    "popularity": 30231,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2774,7 +2774,7 @@
   "211308": {
     "id": 211308,
     "idMal": 64012,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "THE RIBBON HERO",
       "english": "THE RIBBON HERO",
@@ -2819,7 +2819,7 @@
       "L'Héroïne au ruban"
     ],
     "averageScore": 65,
-    "popularity": 17906,
+    "popularity": 17932,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -3737,7 +3737,7 @@
   "211495": {
     "id": 211495,
     "idMal": 64059,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Boushoku no Berserk 2nd Season",
       "english": "Berserk of Gluttony Season 2",
@@ -3777,7 +3777,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 12833,
+    "popularity": 12943,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4015,7 +4015,7 @@
   "211331": {
     "id": 211331,
     "idMal": 64102,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798880640,
     "title": {
       "romaji": "Kujira wo Yumemu",
       "english": null,
@@ -4053,7 +4053,7 @@
       "Dreaming of a Whale"
     ],
     "averageScore": 67,
-    "popularity": 1122,
+    "popularity": 1125,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -4154,7 +4154,7 @@
   "211220": {
     "id": 211220,
     "idMal": 63987,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Li Xiongmao",
       "english": "Raised by Demons: Panda Li",
@@ -4190,7 +4190,7 @@
     ],
     "synonyms": [],
     "averageScore": 67,
-    "popularity": 2533,
+    "popularity": 2537,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -4224,7 +4224,7 @@
   "211607": {
     "id": 211607,
     "idMal": 64080,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798880634,
     "title": {
       "romaji": "Jujutsu Kaisen Modulo PV",
       "english": null,
@@ -4263,8 +4263,8 @@
     "synonyms": [
       "呪術廻戦 モジュロ PV"
     ],
-    "averageScore": 79,
-    "popularity": 4059,
+    "averageScore": 78,
+    "popularity": 4064,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4538,7 +4538,7 @@
   "211709": {
     "id": 211709,
     "idMal": 64104,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Go-toubun no Hanayome: Shunkashuutou",
       "english": null,
@@ -4579,7 +4579,7 @@
       "The Quintessential Quintuplets: Spring, Summer, Fall, Winter"
     ],
     "averageScore": null,
-    "popularity": 7255,
+    "popularity": 7273,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4827,7 +4827,7 @@
   "211181": {
     "id": 211181,
     "idMal": null,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798880644,
     "title": {
       "romaji": "Mu Shen Ji 4",
       "english": null,
@@ -4906,20 +4906,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 133520,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Mu Shen Ji",
-              "english": "Tales of Herding Gods",
-              "native": "牧神记"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 203953,
@@ -4944,6 +4930,20 @@
               "romaji": "Mu Shen Ji 5",
               "english": null,
               "native": "牧神记5"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 133520,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Mu Shen Ji",
+              "english": "Tales of Herding Gods",
+              "native": "牧神记"
             }
           }
         }
@@ -5304,7 +5304,7 @@
   "211338": {
     "id": 211338,
     "idMal": 64095,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798880640,
     "title": {
       "romaji": "Harem-tou e Youkoso!",
       "english": null,
@@ -5404,7 +5404,7 @@
   "211538": {
     "id": 211538,
     "idMal": 64064,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Hokuhokusei ni Kumo to Ike",
       "english": "Go with the Clouds, North-by-Northwest",
@@ -5442,7 +5442,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 2115,
+    "popularity": 2126,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5612,7 +5612,7 @@
   "211557": {
     "id": 211557,
     "idMal": 64070,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798880636,
     "title": {
       "romaji": "Furachi",
       "english": null,
@@ -5651,7 +5651,7 @@
       "Unforgivable"
     ],
     "averageScore": 67,
-    "popularity": 879,
+    "popularity": 881,
     "isAdult": true,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -5757,7 +5757,7 @@
   "211710": {
     "id": 211710,
     "idMal": 64105,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Go-toubun no Hanayome (Shinsaku OVA)",
       "english": null,
@@ -5796,7 +5796,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 6623,
+    "popularity": 6634,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6226,7 +6226,7 @@
   "211232": {
     "id": 211232,
     "idMal": 64431,
-    "updatedAt": 1798794239,
+    "updatedAt": 1798880643,
     "title": {
       "romaji": "Majo no Tani no Yoru",
       "english": null,
@@ -6264,7 +6264,7 @@
       "Night in the Valley of Witches"
     ],
     "averageScore": null,
-    "popularity": 915,
+    "popularity": 916,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6289,7 +6289,7 @@
   "211328": {
     "id": 211328,
     "idMal": 59231,
-    "updatedAt": 1798794236,
+    "updatedAt": 1798880640,
     "title": {
       "romaji": "First Line",
       "english": null,
@@ -6325,7 +6325,7 @@
     ],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 374,
+    "popularity": 375,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6364,7 +6364,7 @@
   "211189": {
     "id": 211189,
     "idMal": null,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798880643,
     "title": {
       "romaji": "Xiaozhu Peppa Pig Wanmei Jiaqi",
       "english": "Peppa Pig's Perfect Holiday",
@@ -6400,7 +6400,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 79,
+    "popularity": 80,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6587,7 +6587,7 @@
   "211270": {
     "id": 211270,
     "idMal": 63788,
-    "updatedAt": 1798362239,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Fei Ren Zai 3 Part 2",
       "english": null,
@@ -6629,7 +6629,7 @@
       "非人哉 白露篇"
     ],
     "averageScore": null,
-    "popularity": 110,
+    "popularity": 111,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -6649,20 +6649,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 195886,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Fei Ren Zai 3",
-              "english": null,
-              "native": "非人哉 第三季"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 116014,
@@ -6673,6 +6659,20 @@
               "romaji": "Fei Ren Zai",
               "english": null,
               "native": "非人哉"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 195886,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Fei Ren Zai 3",
+              "english": null,
+              "native": "非人哉 第三季"
             }
           }
         },

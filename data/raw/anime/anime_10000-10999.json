@@ -2,7 +2,7 @@
   "10012": {
     "id": 10012,
     "idMal": 10012,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Carnival Phantasm",
       "english": null,
@@ -304,20 +304,6 @@
           }
         },
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 127149,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Fate/Grand Carnival",
-              "english": "Fate/Grand Carnival",
-              "native": "Fate/Grand Carnival"
-            }
-          }
-        },
-        {
           "relationType": "CHARACTER",
           "node": {
             "id": 12565,
@@ -328,6 +314,20 @@
               "romaji": "Fate/Prototype",
               "english": null,
               "native": "Fate/Prototype"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 127149,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Fate/Grand Carnival",
+              "english": "Fate/Grand Carnival",
+              "native": "Fate/Grand Carnival"
             }
           }
         }
@@ -1077,7 +1077,7 @@
   "10080": {
     "id": 10080,
     "idMal": 10080,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kami nomi zo Shiru Sekai II",
       "english": "The World God Only Knows II",
@@ -1286,6 +1286,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 37519,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kami nomi zo Shiru Sekai",
+              "english": null,
+              "native": "神のみぞ知るセカイ"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 8525,
@@ -1310,20 +1324,6 @@
               "romaji": "Kami nomi zo Shiru Sekai: 4-nin to Idol",
               "english": "The World God Only Knows: 4 Girls and an Idol",
               "native": "神のみぞ知るセカイ　４人とアイドル"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 37519,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kami nomi zo Shiru Sekai",
-              "english": null,
-              "native": "神のみぞ知るセカイ"
             }
           }
         }
@@ -2055,7 +2055,7 @@
   "10218": {
     "id": 10218,
     "idMal": 10218,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Berserk: Ougon Jidai-hen I - Haou no Tamago",
       "english": "Berserk: The Golden Age Arc I - The Egg of the King",
@@ -2233,20 +2233,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 12113,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
-              "english": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
-              "native": "ベルセルク 黄金時代篇Ⅱ ドルドレイ攻略"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 30002,
@@ -2257,6 +2243,20 @@
               "romaji": "Berserk",
               "english": "Berserk",
               "native": "ベルセルク"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 12113,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Berserk: Ougon Jidai-hen II - Doldrey Kouryaku",
+              "english": "Berserk: The Golden Age Arc II - The Battle for Doldrey",
+              "native": "ベルセルク 黄金時代篇Ⅱ ドルドレイ攻略"
             }
           }
         },
@@ -3646,7 +3646,7 @@
   "10384": {
     "id": 10384,
     "idMal": 10384,
-    "updatedAt": 1798800486,
+    "updatedAt": 1798887604,
     "title": {
       "romaji": "Sono Hanabira ni Kuchizuke wo: Reo x Mai Diaries",
       "english": null,
@@ -3731,20 +3731,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 99361,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Sono Hanabira ni Kuchizuke wo: Risa x Miya Gekijou",
-              "english": "A Kiss For The Petals: Risa x Miya Theater",
-              "native": "その花びらにくちづけを りさみや劇場"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 7748,
@@ -3755,6 +3741,20 @@
               "romaji": "Sono Hanabira ni Kuchizuke wo: Anata to Koibito Tsunagi",
               "english": "A Kiss For The Petals - Joined in Love with You",
               "native": "その花びらにくちづけを　あなたと恋人つなぎ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 99361,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Sono Hanabira ni Kuchizuke wo: Risa x Miya Gekijou",
+              "english": "A Kiss For The Petals: Risa x Miya Theater",
+              "native": "その花びらにくちづけを りさみや劇場"
             }
           }
         }
@@ -3801,7 +3801,7 @@
   "10396": {
     "id": 10396,
     "idMal": 10396,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Ben-To",
       "english": "Ben-To",
@@ -5562,7 +5562,7 @@
   "10681": {
     "id": 10681,
     "idMal": 10681,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "BLOOD-C: The Last Dark",
       "english": "BLOOD-C: The Last Dark",
@@ -5715,6 +5715,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 67473,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Blood-C: The Last Dark",
+              "english": null,
+              "native": "ブラッド・シー　ザ・ラストダーク"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 10490,
@@ -5725,6 +5739,34 @@
               "romaji": "BLOOD-C",
               "english": "Blood-C",
               "native": "BLOOD-C"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 56182,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Blood-C",
+              "english": "Blood-C",
+              "native": "ブラッド・シー"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 861,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "xxxHOLiC",
+              "english": "xxxHOLiC",
+              "native": "XXX ホリック"
             }
           }
         },
@@ -5753,48 +5795,6 @@
               "romaji": "BLOOD THE LAST VAMPIRE",
               "english": "Blood: The Last Vampire",
               "native": "BLOOD THE LAST VAMPIRE"
-            }
-          }
-        },
-        {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 861,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "xxxHOLiC",
-              "english": "xxxHOLiC",
-              "native": "XXX ホリック"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 67473,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Blood-C: The Last Dark",
-              "english": null,
-              "native": "ブラッド・シー　ザ・ラストダーク"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 56182,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Blood-C",
-              "english": "Blood-C",
-              "native": "ブラッド・シー"
             }
           }
         }
@@ -6349,7 +6349,7 @@
   "10719": {
     "id": 10719,
     "idMal": 10719,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Boku wa Tomodachi ga Sukunai",
       "english": "Haganai",
@@ -6483,20 +6483,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 14027,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Boku wa Tomodachi ga Sukunai: Relay Shousetsu wa Ketsumatsu ga Hanpanai L(゜□゜)」",
-              "english": "Haganai: Add-on Disc",
-              "native": "僕は友達が少ない リレー小説は結末が半端ないL(゜□゜)」"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 51621,
@@ -6521,6 +6507,20 @@
               "romaji": "Boku wa Tomodachi ga Sukunai Episode 0: Yaminabe wa Bishoujo ga Zannen na Nioi(;´∀`)",
               "english": "Haganai: Episode 0",
               "native": "僕は友達が少ない 第0語 闇鍋は美少女が残念な臭い(;´∀`)"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 14027,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Boku wa Tomodachi ga Sukunai: Relay Shousetsu wa Ketsumatsu ga Hanpanai L(゜□゜)」",
+              "english": "Haganai: Add-on Disc",
+              "native": "僕は友達が少ない リレー小説は結末が半端ないL(゜□゜)」"
             }
           }
         },
@@ -7103,7 +7103,7 @@
   "10790": {
     "id": 10790,
     "idMal": 10790,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Kore wa Zombie desu ka? of the Dead",
       "english": "Is this A Zombie? of the Dead",
@@ -7277,6 +7277,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 53067,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kore wa Zombie desu ka?",
+              "english": null,
+              "native": "これはゾンビですか?"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 10209,
@@ -7301,20 +7315,6 @@
               "romaji": "Kore wa Zombie Desu ka? of the Dead: Hai, Minotake ni Attemasu",
               "english": "Is This a Zombie? Of the Dead: Yes, This Suits Me Just Fine",
               "native": "これはゾンビですか？オブ・ザ・デッ ド はい、身の丈に合ってます"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 53067,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kore wa Zombie desu ka?",
-              "english": null,
-              "native": "これはゾンビですか?"
             }
           }
         }
@@ -8443,7 +8443,7 @@
   "10020": {
     "id": 10020,
     "idMal": 10020,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai TRUE ROUTE",
       "english": null,
@@ -8562,15 +8562,15 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 10108,
+            "id": 8769,
             "type": "ANIME",
-            "format": "SPECIAL",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai Animated Commentary",
-              "english": "Oreimo Animated Commentary",
+              "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai",
+              "english": "Oreimo",
               "native": "俺の妹がこんなに可愛いわけがない"
             }
           }
@@ -8590,20 +8590,6 @@
           }
         },
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 8769,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai",
-              "english": "Oreimo",
-              "native": "俺の妹がこんなに可愛いわけがない"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 45317,
@@ -8613,6 +8599,20 @@
             "title": {
               "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai",
               "english": "Oreimo",
+              "native": "俺の妹がこんなに可愛いわけがない"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 10108,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ore no Imouto ga Konna ni Kawaii Wake ga Nai Animated Commentary",
+              "english": "Oreimo Animated Commentary",
               "native": "俺の妹がこんなに可愛いわけがない"
             }
           }
@@ -9094,7 +9094,7 @@
   "10216": {
     "id": 10216,
     "idMal": 10216,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Yondemasu yo, Azazel-san. (TV)",
       "english": "You're Being Summoned, Azazel",
@@ -9262,20 +9262,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 16241,
-            "type": "ANIME",
-            "format": "TV_SHORT",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Yondemasu yo, Azazel-san. Z",
-              "english": "You're Being Summoned, Azazel Z",
-              "native": "よんでますよ、アザゼルさん。Z"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 52114,
@@ -9286,6 +9272,20 @@
               "romaji": "Yondemasu yo, Azazel-san.",
               "english": "You're Being Summoned",
               "native": "よんでますよ、アザゼルさん。"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 16241,
+            "type": "ANIME",
+            "format": "TV_SHORT",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Yondemasu yo, Azazel-san. Z",
+              "english": "You're Being Summoned, Azazel Z",
+              "native": "よんでますよ、アザゼルさん。Z"
             }
           }
         },
@@ -10115,7 +10115,7 @@
   "10271": {
     "id": 10271,
     "idMal": 10271,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Gyakkyou Burai Kaiji: Hakairoku-hen",
       "english": "Kaiji - Against All Rules",
@@ -10251,20 +10251,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 3002,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Gyakkyou Burai Kaiji: Ultimate Survivor",
-              "english": "Kaiji - Ultimate Survivor",
-              "native": "逆境無頼カイジ Ultimate Survivor"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 33573,
@@ -10275,6 +10261,20 @@
               "romaji": "Tobaku Hakairoku Kaiji",
               "english": null,
               "native": "賭博破戒録カイジ"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 3002,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Gyakkyou Burai Kaiji: Ultimate Survivor",
+              "english": "Kaiji - Ultimate Survivor",
+              "native": "逆境無頼カイジ Ultimate Survivor"
             }
           }
         },
@@ -10912,7 +10912,7 @@
   "10465": {
     "id": 10465,
     "idMal": 10465,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Manyuu Hikenchou",
       "english": "Manyu Scroll",
@@ -11514,7 +11514,7 @@
   "10213": {
     "id": 10213,
     "idMal": 10213,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Maji de Watashi ni Koi Shinasai!",
       "english": "Majikoi: Oh! Samurai Girls",
@@ -11647,20 +11647,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 3229,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kimi ga Aruji de Shitsuji ga Ore de",
-              "english": null,
-              "native": "君が主で執事が俺で"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 50599,
@@ -11671,6 +11657,20 @@
               "romaji": "Maji de Watashi ni Koi Shinasai!",
               "english": null,
               "native": "真剣で私に恋しなさい！"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 3229,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kimi ga Aruji de Shitsuji ga Ore de",
+              "english": null,
+              "native": "君が主で執事が俺で"
             }
           }
         }
@@ -12461,7 +12461,7 @@
   "10800": {
     "id": 10800,
     "idMal": 10800,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Chihayafuru",
       "english": "Chihayafuru",
@@ -12603,20 +12603,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 14397,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Chihayafuru 2",
-              "english": "Chihayafuru 2",
-              "native": "ちはやふる 2"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 43245,
@@ -12627,6 +12613,20 @@
               "romaji": "Chihayafuru",
               "english": "Chihayafuru",
               "native": "ちはやふる"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 14397,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Chihayafuru 2",
+              "english": "Chihayafuru 2",
+              "native": "ちはやふる 2"
             }
           }
         },
@@ -13596,7 +13596,7 @@
   "10808": {
     "id": 10808,
     "idMal": 10808,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kidou Senshi Gundam AGE",
       "english": "Mobile Suit Gundam AGE",
@@ -13687,20 +13687,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SUMMARY",
-          "node": {
-            "id": 17655,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kidou Senshi Gundam AGE: MEMORY OF EDEN",
-              "english": "Mobile Suit Gundam AGE: Memory of Eden",
-              "native": "機動戦士ガンダムAGE MEMORY OF EDEN"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 60861,
@@ -13757,20 +13743,6 @@
           }
         },
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 80,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kidou Senshi Gundam",
-              "english": "Mobile Suit Gundam",
-              "native": "機動戦士ガンダム"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 136710,
@@ -13785,16 +13757,30 @@
           }
         },
         {
-          "relationType": "OTHER",
+          "relationType": "PARENT",
           "node": {
-            "id": 117779,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 80,
+            "type": "ANIME",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Gundam EXA VS",
-              "english": null,
-              "native": "ガンダム EXA VS"
+              "romaji": "Kidou Senshi Gundam",
+              "english": "Mobile Suit Gundam",
+              "native": "機動戦士ガンダム"
+            }
+          }
+        },
+        {
+          "relationType": "SUMMARY",
+          "node": {
+            "id": 17655,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kidou Senshi Gundam AGE: MEMORY OF EDEN",
+              "english": "Mobile Suit Gundam AGE: Memory of Eden",
+              "native": "機動戦士ガンダムAGE MEMORY OF EDEN"
             }
           }
         },
@@ -13809,6 +13795,20 @@
               "romaji": "Shounen to Gundam - Kidou Senshi Gundam 50-shuunen: Road to 50 - Prologue Movie",
               "english": "A boy with GUNDAM | Mobile Suit Gundam 50th Anniversary - Road to 50 - Prologue Movie",
               "native": "少年とガンダム｜機動戦士ガンダム50周年 -Road to 50- プロローグムービー"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 117779,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Gundam EXA VS",
+              "english": null,
+              "native": "ガンダム EXA VS"
             }
           }
         }
@@ -14625,7 +14625,7 @@
   "10792": {
     "id": 10792,
     "idMal": 10792,
-    "updatedAt": 1798800471,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Haramasete Seiryuu-kun!",
       "english": null,
@@ -15511,7 +15511,7 @@
   "10721": {
     "id": 10721,
     "idMal": 10721,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Mawaru Penguindrum",
       "english": "Penguindrum",
@@ -17482,7 +17482,7 @@
   "10588": {
     "id": 10588,
     "idMal": 10588,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Persona 4 the Animation",
       "english": "Persona 4 the Animation",
@@ -17651,20 +17651,6 @@
           }
         },
         {
-          "relationType": "SUMMARY",
-          "node": {
-            "id": 14267,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Persona 4 the Animation: the Factor of Hope",
-              "english": "Persona 4 The Animation: The Factor of Hope",
-              "native": "ペルソナ4 the Animation -the Factor of Hope-"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 20713,
@@ -17675,6 +17661,20 @@
               "romaji": "Persona 4 the Golden Animation",
               "english": "Persona4 the Golden ANIMATION",
               "native": "ペルソナ4 ザ・ゴールデンアニメーション"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 40580,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Persona 4",
+              "english": "Persona 4",
+              "native": "ペルソナ4"
             }
           }
         },
@@ -17707,16 +17707,16 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SUMMARY",
           "node": {
-            "id": 40580,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 14267,
+            "type": "ANIME",
+            "format": "MOVIE",
             "status": "FINISHED",
             "title": {
-              "romaji": "Persona 4",
-              "english": "Persona 4",
-              "native": "ペルソナ4"
+              "romaji": "Persona 4 the Animation: the Factor of Hope",
+              "english": "Persona 4 The Animation: The Factor of Hope",
+              "native": "ペルソナ4 the Animation -the Factor of Hope-"
             }
           }
         },
@@ -18523,7 +18523,7 @@
   "10163": {
     "id": 10163,
     "idMal": 10163,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "C: THE MONEY OF SOUL AND POSSIBILITY CONTROL",
       "english": "[C] - CONTROL - The Money and Soul of Possibility",
@@ -19304,7 +19304,7 @@
   "10408": {
     "id": 10408,
     "idMal": 10408,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Hotarubi no Mori e",
       "english": "Into the Forest of Fireflies' Light",
@@ -19612,7 +19612,7 @@
   "10490": {
     "id": 10490,
     "idMal": 10490,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "BLOOD-C",
       "english": "Blood-C",
@@ -19833,6 +19833,20 @@
           }
         },
         {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 56182,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Blood-C",
+              "english": "Blood-C",
+              "native": "ブラッド・シー"
+            }
+          }
+        },
+        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 14077,
@@ -19885,20 +19899,6 @@
               "romaji": "xxxHOLiC",
               "english": "xxxHOLiC",
               "native": "XXX ホリック"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 56182,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Blood-C",
-              "english": "Blood-C",
-              "native": "ブラッド・シー"
             }
           }
         }
@@ -20213,7 +20213,7 @@
   "10389": {
     "id": 10389,
     "idMal": 10389,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Momo e no Tegami",
       "english": "A Letter to Momo",
@@ -20704,7 +20704,7 @@
   "10015": {
     "id": 10015,
     "idMal": 10015,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Yu☆Gi☆Oh! ZEXAL",
       "english": "Yu-Gi-Oh! Zexal",
@@ -20812,6 +20812,20 @@
     "nextAiringEpisode": null,
     "relations": {
       "edges": [
+        {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 54915,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Yu☆Gi☆Oh! ZEXAL",
+              "english": "Yu-Gi-Oh! Zexal",
+              "native": "遊☆戯☆王 ZEXAL"
+            }
+          }
+        },
         {
           "relationType": "SEQUEL",
           "node": {
@@ -20921,20 +20935,6 @@
               "romaji": "Yu☆Gi☆Oh! SEVENS",
               "english": "Yu-Gi-Oh! SEVENS",
               "native": "遊☆戯☆王SEVENS"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 54915,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Yu☆Gi☆Oh! ZEXAL",
-              "english": "Yu-Gi-Oh! Zexal",
-              "native": "遊☆戯☆王 ZEXAL"
             }
           }
         },
@@ -22162,7 +22162,7 @@
   "10863": {
     "id": 10863,
     "idMal": 10863,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Steins;Gate: Oukoubakko no Poriomania",
       "english": "Steins;Gate: Egoistic Poriomania",
@@ -24096,7 +24096,7 @@
   "10165": {
     "id": 10165,
     "idMal": 10165,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Nichijou",
       "english": "Nichijou - My Ordinary Life",
@@ -25250,7 +25250,7 @@
   "10379": {
     "id": 10379,
     "idMal": 10379,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Natsume Yuujinchou San",
       "english": "Natsume's Book of Friends Season 3",
@@ -25430,6 +25430,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 31859,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Natsume Yuujinchou",
+              "english": "Natsume's Book of Friends",
+              "native": "夏目友人帳"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 5300,
@@ -25454,20 +25468,6 @@
               "romaji": "Natsume Yuujinchou Shi",
               "english": "Natsume's Book of Friends Season 4",
               "native": "夏目友人帳 肆"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 31859,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Natsume Yuujinchou",
-              "english": "Natsume's Book of Friends",
-              "native": "夏目友人帳"
             }
           }
         }
@@ -26318,7 +26318,7 @@
   "10620": {
     "id": 10620,
     "idMal": 10620,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Mirai Nikki",
       "english": "The Future Diary",
@@ -26553,6 +26553,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 30584,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Mirai Nikki",
+              "english": "Future Diary",
+              "native": "未来日記"
+            }
+          }
+        },
+        {
           "relationType": "SEQUEL",
           "node": {
             "id": 16762,
@@ -26567,15 +26581,15 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 30584,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 8460,
+            "type": "ANIME",
+            "format": "OVA",
             "status": "FINISHED",
             "title": {
-              "romaji": "Mirai Nikki",
-              "english": "Future Diary",
+              "romaji": "Mirai Nikki OVA",
+              "english": null,
               "native": "未来日記"
             }
           }
@@ -26591,20 +26605,6 @@
               "romaji": "Mirai Nikki: Ura Mirai Nikki",
               "english": "The Future Diary: Ura Mirai Nikki",
               "native": "未来日記 裏未来日記"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 8460,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Mirai Nikki OVA",
-              "english": null,
-              "native": "未来日記"
             }
           }
         }
@@ -27539,7 +27539,7 @@
   "10087": {
     "id": 10087,
     "idMal": 10087,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Fate/Zero",
       "english": "Fate/Zero",
@@ -27710,6 +27710,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 33649,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Fate/Zero",
+              "english": null,
+              "native": "Fate/Zero"
+            }
+          }
+        },
+        {
           "relationType": "SEQUEL",
           "node": {
             "id": 11741,
@@ -27724,15 +27738,15 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 33649,
+            "id": 55191,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "FINISHED",
             "title": {
               "romaji": "Fate/Zero",
-              "english": null,
+              "english": "Fate/Zero",
               "native": "Fate/Zero"
             }
           }
@@ -27748,6 +27762,20 @@
               "romaji": "Fate/Zero: Onegai! Einzbern Soudanshitsu",
               "english": "Fate/Zero: Please! Einzbern Counseling Room",
               "native": "お願い!アインツベルン相談室"
+            }
+          }
+        },
+        {
+          "relationType": "SPIN_OFF",
+          "node": {
+            "id": 154966,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Fate/strange Fake: Whispers of Dawn",
+              "english": "Fate/strange Fake -Whispers of Dawn-",
+              "native": "Fate/strange Fake -Whispers of Dawn-"
             }
           }
         },
@@ -27776,34 +27804,6 @@
               "romaji": "Fate/Zero Cafe",
               "english": "Fate/Zero Cafe",
               "native": "Fate/ゼロカフェ"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 55191,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Fate/Zero",
-              "english": "Fate/Zero",
-              "native": "Fate/Zero"
-            }
-          }
-        },
-        {
-          "relationType": "SPIN_OFF",
-          "node": {
-            "id": 154966,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Fate/strange Fake: Whispers of Dawn",
-              "english": "Fate/strange Fake -Whispers of Dawn-",
-              "native": "Fate/strange Fake -Whispers of Dawn-"
             }
           }
         }
@@ -28660,7 +28660,7 @@
   "10897": {
     "id": 10897,
     "idMal": 10897,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Boku wa Tomodachi ga Sukunai Episode 0: Yaminabe wa Bishoujo ga Zannen na Nioi(;´∀`)",
       "english": "Haganai: Episode 0",
@@ -28750,20 +28750,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 10719,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Boku wa Tomodachi ga Sukunai",
-              "english": "Haganai",
-              "native": "僕は友達が少ない"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 51621,
@@ -28773,6 +28759,20 @@
             "title": {
               "romaji": "Boku wa Tomodachi ga Sukunai",
               "english": null,
+              "native": "僕は友達が少ない"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 10719,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Boku wa Tomodachi ga Sukunai",
+              "english": "Haganai",
               "native": "僕は友達が少ない"
             }
           }
@@ -29012,7 +29012,7 @@
   "10030": {
     "id": 10030,
     "idMal": 10030,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Bakuman. 2",
       "english": null,
@@ -29132,6 +29132,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 39711,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Bakuman.",
+              "english": "Bakuman。",
+              "native": "バクマン。"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 7674,
@@ -29156,20 +29170,6 @@
               "romaji": "Bakuman. 3",
               "english": null,
               "native": "バクマン。3"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 39711,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Bakuman.",
-              "english": "Bakuman。",
-              "native": "バクマン。"
             }
           }
         },
@@ -30450,7 +30450,7 @@
   "10257": {
     "id": 10257,
     "idMal": 10257,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Pretty Rhythm: Aurora Dream",
       "english": null,
@@ -30586,48 +30586,6 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 11911,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Pretty Rhythm Shougekijou",
-              "english": null,
-              "native": "プリズム笑劇場"
-            }
-          }
-        },
-        {
-          "relationType": "OTHER",
-          "node": {
-            "id": 21409,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "KING OF PRISM by Pretty Rhythm",
-              "english": null,
-              "native": "KING OF PRISM by PrettyRhythm"
-            }
-          }
-        },
-        {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 20917,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "PriPara Movie: Minna Atsumare! Prism☆Tours",
-              "english": null,
-              "native": "劇場版プリパラ　み～んなあつまれ！プリズム☆ツアーズ"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 63967,
@@ -30652,34 +30610,6 @@
               "romaji": "Pretty Rhythm: Aurora Dream",
               "english": null,
               "native": "プリティーリズム オーロラドリーム"
-            }
-          }
-        },
-        {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 107755,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "PriPara & Kiratto Pri☆Chan: Kira Kira Memorial Live",
-              "english": null,
-              "native": "劇場版 プリパラ＆キラッとプリ☆チャン ～きらきらメモリアルライブ～"
-            }
-          }
-        },
-        {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 136206,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Pretty All Friends Selection",
-              "english": null,
-              "native": "プリティーオールフレンズセレクション"
             }
           }
         },
@@ -30754,16 +30684,30 @@
           }
         },
         {
-          "relationType": "CHARACTER",
+          "relationType": "SIDE_STORY",
           "node": {
-            "id": 184756,
+            "id": 11911,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Pretty Rhythm Shougekijou",
+              "english": null,
+              "native": "プリズム笑劇場"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 20581,
             "type": "ANIME",
             "format": "MOVIE",
             "status": "FINISHED",
             "title": {
-              "romaji": "KING OF PRISM -Your Endless Call- Minna Kirameke! Prism☆Tours",
+              "romaji": "Pretty Rhythm: All Star Selection - Prism Show☆Best Ten",
               "english": null,
-              "native": "KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ"
+              "native": "プリティーリズム・オールスターセレクション プリズムショー☆ベストテン"
             }
           }
         },
@@ -30782,16 +30726,72 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
+          "relationType": "CHARACTER",
           "node": {
-            "id": 20581,
+            "id": 20917,
             "type": "ANIME",
             "format": "MOVIE",
             "status": "FINISHED",
             "title": {
-              "romaji": "Pretty Rhythm: All Star Selection - Prism Show☆Best Ten",
+              "romaji": "PriPara Movie: Minna Atsumare! Prism☆Tours",
               "english": null,
-              "native": "プリティーリズム・オールスターセレクション プリズムショー☆ベストテン"
+              "native": "劇場版プリパラ　み～んなあつまれ！プリズム☆ツアーズ"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 107755,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "PriPara & Kiratto Pri☆Chan: Kira Kira Memorial Live",
+              "english": null,
+              "native": "劇場版 プリパラ＆キラッとプリ☆チャン ～きらきらメモリアルライブ～"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 136206,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Pretty All Friends Selection",
+              "english": null,
+              "native": "プリティーオールフレンズセレクション"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 184756,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "KING OF PRISM -Your Endless Call- Minna Kirameke! Prism☆Tours",
+              "english": null,
+              "native": "KING OF PRISM-Your Endless Call-み～んなきらめけ！プリズム☆ツアーズ"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 21409,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "KING OF PRISM by Pretty Rhythm",
+              "english": null,
+              "native": "KING OF PRISM by PrettyRhythm"
             }
           }
         }
@@ -32605,7 +32605,7 @@
   "10491": {
     "id": 10491,
     "idMal": 10491,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Higurashi no Naku Koro ni Kira",
       "english": null,
@@ -32756,6 +32756,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 158215,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Higurashi no Naku Koro ni Kira: Ayakashisenshi-hen (Tsutomu)",
+              "english": null,
+              "native": "ひぐらしのなく頃に煌 妖戦し編-努-"
+            }
+          }
+        },
+        {
           "relationType": "PARENT",
           "node": {
             "id": 1889,
@@ -32780,20 +32794,6 @@
               "romaji": "Higurashi no Naku Koro ni: Renapan Batsukoishi-hen",
               "english": null,
               "native": "ひぐらしのなく頃に れなぱん 罰恋し編"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 158215,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Higurashi no Naku Koro ni Kira: Ayakashisenshi-hen (Tsutomu)",
-              "english": null,
-              "native": "ひぐらしのなく頃に煌 妖戦し編-努-"
             }
           }
         }
@@ -34931,7 +34931,7 @@
   "10162": {
     "id": 10162,
     "idMal": 10162,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Usagi Drop",
       "english": "Bunny Drop",
@@ -35838,7 +35838,7 @@
   "10495": {
     "id": 10495,
     "idMal": 10495,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Yuru Yuri",
       "english": "YuruYuri",
@@ -35978,20 +35978,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 12403,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Yuru Yuri♪♪",
-              "english": "YuruYuri Season 2",
-              "native": "ゆるゆり♪♪"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 41593,
@@ -36002,6 +35988,20 @@
               "romaji": "Yuru Yuri",
               "english": "Yuru Yuri",
               "native": "ゆるゆり"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 12403,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Yuru Yuri♪♪",
+              "english": "YuruYuri Season 2",
+              "native": "ゆるゆり♪♪"
             }
           }
         },
@@ -36657,7 +36657,7 @@
   "10793": {
     "id": 10793,
     "idMal": 10793,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Guilty Crown",
       "english": "Guilty Crown",
@@ -36826,6 +36826,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 60871,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Guilty Crown",
+              "english": "Guilty Crown",
+              "native": "ギルティクラウン"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 13411,
@@ -36850,20 +36864,6 @@
               "romaji": "Guilty Crown: 4-koma Gekijou",
               "english": null,
               "native": "ギルクラ4コマ劇場 ぎる亭くら雲"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 60871,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Guilty Crown",
-              "english": "Guilty Crown",
-              "native": "ギルティクラウン"
             }
           }
         },
@@ -37801,7 +37801,7 @@
   "10259": {
     "id": 10259,
     "idMal": 10259,
-    "updatedAt": 1798822805,
+    "updatedAt": 1798873205,
     "title": {
       "romaji": "Da Yu Hai Tang",
       "english": "Big Fish & Begonia",
@@ -37925,20 +37925,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 109102,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Da Yu Hai Tang",
-              "english": null,
-              "native": "大鱼海棠"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 129896,
@@ -37949,6 +37935,20 @@
               "romaji": "Da Yu Hai Tang 2",
               "english": null,
               "native": "大鱼海棠2"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 109102,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Da Yu Hai Tang",
+              "english": null,
+              "native": "大鱼海棠"
             }
           }
         }
@@ -38344,7 +38344,7 @@
   "10444": {
     "id": 10444,
     "idMal": 10444,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Digimon Xros Wars: Aku no Death General to Nanatsu no Oukoku",
       "english": "Digimon Xros Wars: The Evil Death Generals and the Seven Kingdoms",
@@ -39555,7 +39555,7 @@
   "10845": {
     "id": 10845,
     "idMal": 10845,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798873205,
     "title": {
       "romaji": "Manyuu Hikenchou Specials",
       "english": null,
@@ -40548,7 +40548,7 @@
   "10119": {
     "id": 10119,
     "idMal": 10119,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Seitokai Yakuindomo OVA",
       "english": null,
@@ -40661,20 +40661,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 8675,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Seitokai Yakuindomo",
-              "english": "Seitokai Yakuindomo",
-              "native": "生徒会役員共"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 44110,
@@ -40684,6 +40670,20 @@
             "title": {
               "romaji": "Seitokai Yakuindomo",
               "english": null,
+              "native": "生徒会役員共"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 8675,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Seitokai Yakuindomo",
+              "english": "Seitokai Yakuindomo",
               "native": "生徒会役員共"
             }
           }
@@ -41223,7 +41223,7 @@
   "10161": {
     "id": 10161,
     "idMal": 10161,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "NO.6",
       "english": "No.6",
@@ -41928,7 +41928,7 @@
   "10278": {
     "id": 10278,
     "idMal": 10278,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "THE IDOLM@STER",
       "english": "The Idol Master",
@@ -42136,34 +42136,6 @@
           }
         },
         {
-          "relationType": "SPIN_OFF",
-          "node": {
-            "id": 120755,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "The IDOLM@STER Million Live!",
-              "english": "THE IDOLM@STER Million Live!",
-              "native": "アイドルマスター ミリオンライブ！"
-            }
-          }
-        },
-        {
-          "relationType": "OTHER",
-          "node": {
-            "id": 110219,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "The Idolm@ster Million Live! 4th Shuunen Kinen PV",
-              "english": null,
-              "native": "アイドルマスター ミリオンライブ！４周年記念ＰＶ"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 20693,
@@ -42174,6 +42146,48 @@
               "romaji": "THE IDOLM@STER Cinderella Girls",
               "english": "THE IDOLM@STER CINDERELLA GIRLS",
               "native": "アイドルマスターシンデレラガールズ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 162889,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "The iDOLM@STER: Shiny Colors",
+              "english": "THE iDOLM@STER SHINY COLORS",
+              "native": "アイドルマスター シャイニーカラーズ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 177498,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Gakuen IDOLM@STER: GOLD RUSH",
+              "english": null,
+              "native": "学園アイドルマスター GOLD RUSH"
+            }
+          }
+        },
+        {
+          "relationType": "SPIN_OFF",
+          "node": {
+            "id": 120755,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "The IDOLM@STER Million Live!",
+              "english": "THE IDOLM@STER Million Live!",
+              "native": "アイドルマスター ミリオンライブ！"
             }
           }
         },
@@ -42220,34 +42234,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 162889,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "The iDOLM@STER: Shiny Colors",
-              "english": "THE iDOLM@STER SHINY COLORS",
-              "native": "アイドルマスター シャイニーカラーズ"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 177498,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Gakuen IDOLM@STER: GOLD RUSH",
-              "english": null,
-              "native": "学園アイドルマスター GOLD RUSH"
-            }
-          }
-        },
-        {
           "relationType": "CHARACTER",
           "node": {
             "id": 20267,
@@ -42258,6 +42244,20 @@
               "romaji": "Wooser no Sono Higurashi: Kakusei-hen",
               "english": "Wooser's Hand-to-Mouth Life: Awakening Arc",
               "native": "うーさーのその日暮らし 覚醒編"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 110219,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "The Idolm@ster Million Live! 4th Shuunen Kinen PV",
+              "english": null,
+              "native": "アイドルマスター ミリオンライブ！４周年記念ＰＶ"
             }
           }
         }
@@ -43173,7 +43173,7 @@
   "10079": {
     "id": 10079,
     "idMal": 10079,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Hoshizora e Kakaru Hashi",
       "english": "A Bridge to the Starry Skies",
@@ -43740,7 +43740,7 @@
   "10083": {
     "id": 10083,
     "idMal": 10083,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Shiki Specials",
       "english": null,
@@ -44735,7 +44735,7 @@
   "10507": {
     "id": 10507,
     "idMal": 10507,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Inazuma Eleven GO",
       "english": null,
@@ -44873,6 +44873,20 @@
           }
         },
         {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 67999,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Inazuma Eleven GO",
+              "english": null,
+              "native": "イナズマイレブン GO"
+            }
+          }
+        },
+        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 10999,
@@ -44897,20 +44911,6 @@
               "romaji": "Inazuma Eleven GO Anthology!",
               "english": null,
               "native": "イナズマイレブンGO アンソロジー!"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 67999,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Inazuma Eleven GO",
-              "english": null,
-              "native": "イナズマイレブン GO"
             }
           }
         },
@@ -46643,7 +46643,7 @@
   "10578": {
     "id": 10578,
     "idMal": 10578,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "C³",
       "english": "C3",
@@ -48447,7 +48447,7 @@
   "10075": {
     "id": 10075,
     "idMal": 10075,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "NARUTO×UT",
       "english": null,
@@ -48543,7 +48543,7 @@
   "10321": {
     "id": 10321,
     "idMal": 10321,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Uta no☆Prince-sama♪ Maji LOVE 1000%",
       "english": "Uta no Prince Sama",
@@ -48691,6 +48691,20 @@
           }
         },
         {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 48096,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Uta no☆Prince-sama♪",
+              "english": null,
+              "native": "うたの☆プリンスさまっ♪"
+            }
+          }
+        },
+        {
           "relationType": "CHARACTER",
           "node": {
             "id": 115045,
@@ -48715,20 +48729,6 @@
               "romaji": "Uta no Prince-sama♪ Maji Love 1000% Anthology",
               "english": null,
               "native": "うたの☆プリンスさまっ♪ マジLOVE1000% アンソロジー"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 48096,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Uta no☆Prince-sama♪",
-              "english": null,
-              "native": "うたの☆プリンスさまっ♪"
             }
           }
         },
@@ -49117,7 +49117,7 @@
   "10589": {
     "id": 10589,
     "idMal": 10589,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "NARUTO: Blood Prison",
       "english": "Naruto Shippuden the Movie: Blood Prison",
@@ -49206,20 +49206,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 1735,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "NARUTO: Shippuuden",
-              "english": "Naruto: Shippuden",
-              "native": "NARUTO -ナルト- 疾風伝"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 132774,
@@ -49230,6 +49216,20 @@
               "romaji": "Gekijouban NARUTO: Blood Prison",
               "english": null,
               "native": "劇場版 NARUTO ブラッド・プリズン"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 1735,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "NARUTO: Shippuuden",
+              "english": "Naruto: Shippuden",
+              "native": "NARUTO -ナルト- 疾風伝"
             }
           }
         },
@@ -50021,7 +50021,7 @@
   "10659": {
     "id": 10659,
     "idMal": 10659,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "NARUTO: Soyokazeden - Naruto to Mashin to Mitsu no Onegai Dattebayo!!",
       "english": "Naruto, the Genie, and the Three Wishes, Believe It!",
@@ -51020,7 +51020,7 @@
   "10110": {
     "id": 10110,
     "idMal": 10110,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Mayo Chiki!",
       "english": "Mayo Chiki!",
@@ -52207,7 +52207,7 @@
   "10116": {
     "id": 10116,
     "idMal": 10116,
-    "updatedAt": 1798848067,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Crayon Shin-chan: Arashi wo Yobu Ougon no Spy Daisakusen",
       "english": null,
@@ -52437,7 +52437,7 @@
   "10294": {
     "id": 10294,
     "idMal": 10294,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Towa no Quon 1: Utakata no Kaben",
       "english": "Towanoquon: The Ephemeral Petala",
@@ -52538,20 +52538,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 10713,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Towa no Quon 2: Konton no Ranbu",
-              "english": "Towanoquon: Dancing Orchid in Chaos",
-              "native": "トワノクオン 第２章 混沌の乱舞"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 57823,
@@ -52562,6 +52548,20 @@
               "romaji": "Towa no Quon",
               "english": null,
               "native": "トワノクオン"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 10713,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Towa no Quon 2: Konton no Ranbu",
+              "english": "Towanoquon: Dancing Orchid in Chaos",
+              "native": "トワノクオン 第２章 混沌の乱舞"
             }
           }
         }
@@ -53204,7 +53204,7 @@
   "10686": {
     "id": 10686,
     "idMal": 10686,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "NARUTO: Honoo no Chuunin Shiken! Naruto vs Konohamaru!!",
       "english": null,
@@ -53705,7 +53705,7 @@
   "10798": {
     "id": 10798,
     "idMal": 10798,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "UN-GO",
       "english": "UN-GO",
@@ -53948,20 +53948,6 @@
           }
         },
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 12411,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "UN-GO: Inga Nikki",
-              "english": null,
-              "native": "UN-GO因果日記"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 64569,
@@ -53972,6 +53958,20 @@
               "romaji": "UN-GO Haisen Tantei Yuuki Shinjuurou",
               "english": null,
               "native": "UN-GO　敗戦探偵・結城新十郎"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 12411,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "UN-GO: Inga Nikki",
+              "english": null,
+              "native": "UN-GO因果日記"
             }
           }
         }
@@ -54609,7 +54609,7 @@
   "10834": {
     "id": 10834,
     "idMal": 10834,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Baka to Test to Shoukanjuu: SPINOUT! Sore ga Bokura no Nichijou",
       "english": "Baka and Test – Summon the Beasts 2 Specials",
@@ -55425,7 +55425,7 @@
   "10067": {
     "id": 10067,
     "idMal": 10067,
-    "updatedAt": 1798848298,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Angel Beats!: Another Epilogue",
       "english": null,
@@ -55589,7 +55589,7 @@
   "10378": {
     "id": 10378,
     "idMal": 10378,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Shinryaku!? Ika Musume",
       "english": "Squid Girl 2",
@@ -55738,6 +55738,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 42671,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shinryaku! Ika Musume",
+              "english": null,
+              "native": "侵略!イカ娘"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 8557,
@@ -55762,20 +55776,6 @@
               "romaji": "Shinryaku!! Ika Musume OVA",
               "english": "Squid Girl OVA",
               "native": "侵略!!イカ娘 OVA"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 42671,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shinryaku! Ika Musume",
-              "english": null,
-              "native": "侵略!イカ娘"
             }
           }
         }
@@ -56931,7 +56931,7 @@
   "10740": {
     "id": 10740,
     "idMal": 10740,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Pocket Monsters Best Wishes!: Victini to Shiroki Eiyuu Reshiram",
       "english": "Pokémon the Movie: Black—Victini and Reshiram",
@@ -58715,7 +58715,7 @@
   "10417": {
     "id": 10417,
     "idMal": 10417,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Gyo",
       "english": "GYO: Tokyo Fish Attack",
@@ -59052,7 +59052,7 @@
   "10460": {
     "id": 10460,
     "idMal": 10460,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kimi to Boku.",
       "english": "You and Me.",
@@ -59169,20 +59169,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 11739,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kimi to Boku. 2",
-              "english": "You and Me 2",
-              "native": "君と僕。2"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 38557,
@@ -59193,6 +59179,20 @@
               "romaji": "Kimi to Boku.",
               "english": null,
               "native": "君と僕。"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 11739,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kimi to Boku. 2",
+              "english": "You and Me 2",
+              "native": "君と僕。2"
             }
           }
         }
@@ -59989,7 +59989,7 @@
   "10456": {
     "id": 10456,
     "idMal": 10456,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798869605,
     "title": {
       "romaji": "Kyoukaisenjou no Horizon",
       "english": "Horizon in the Middle of Nowhere",
@@ -60101,6 +60101,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 54464,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kyoukaisenjou no Horizon",
+              "english": null,
+              "native": "境界線上のホライゾン"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 13669,
@@ -60125,34 +60139,6 @@
               "romaji": "Kyoukaisenjou no Horizon II",
               "english": "Horizon in the Middle of Nowhere II",
               "native": "境界線上のホライゾンII"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 54464,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kyoukaisenjou no Horizon",
-              "english": null,
-              "native": "境界線上のホライゾン"
-            }
-          }
-        },
-        {
-          "relationType": "OTHER",
-          "node": {
-            "id": 104211,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kyoukaisenjou no Horizon Special",
-              "english": "Horizon in the Middle of Nowhere XXI-PV",
-              "native": "境界線上のホライゾン"
             }
           }
         },
@@ -60195,6 +60181,20 @@
               "romaji": "GENESIS Series: Kyoukai Senjou no Horizon NEXT BOX - GTA Kimi to Asama de",
               "english": null,
               "native": "GENESISシリーズ　境界線上のホライゾン NEXT BOX　GTAきみとあさまで"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 104211,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kyoukaisenjou no Horizon Special",
+              "english": "Horizon in the Middle of Nowhere XXI-PV",
+              "native": "境界線上のホライゾン"
             }
           }
         }
@@ -62126,7 +62126,7 @@
   "10209": {
     "id": 10209,
     "idMal": 10209,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Kore wa Zombie desu ka? OVA",
       "english": "Is this a Zombie? OVA",
@@ -62265,6 +62265,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 53067,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kore wa Zombie desu ka?",
+              "english": null,
+              "native": "これはゾンビですか?"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 8841,
@@ -62289,20 +62303,6 @@
               "romaji": "Kore wa Zombie desu ka? of the Dead",
               "english": "Is this A Zombie? of the Dead",
               "native": "これはゾンビですか？オブ・ザ・デッド"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 53067,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kore wa Zombie desu ka?",
-              "english": null,
-              "native": "これはゾンビですか?"
             }
           }
         }
@@ -62643,7 +62643,7 @@
   "10370": {
     "id": 10370,
     "idMal": 10370,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Metal Fight Beyblade 4D",
       "english": "Beyblade: Metal Fury",
@@ -64324,7 +64324,7 @@
   "10779": {
     "id": 10779,
     "idMal": 10779,
-    "updatedAt": 1798848068,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Eroge!: H mo Game mo Kaihatsu Zanmai",
       "english": "Eroge! Sex and Gamedev",
@@ -64799,7 +64799,7 @@
   "10937": {
     "id": 10937,
     "idMal": 10937,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798869605,
     "title": {
       "romaji": "Kidou Senshi Gundam: THE ORIGIN",
       "english": "Mobile Suit Gundam: The Origin",
@@ -65015,20 +65015,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 108039,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kidou Senshi Gundam: THE ORIGIN - Zenya Akai Suisei",
-              "english": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
-              "native": "機動戦士ガンダム THE ORIGIN 前夜 赤い彗星"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 1090,
@@ -65043,16 +65029,16 @@
           }
         },
         {
-          "relationType": "OTHER",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 84123,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 108039,
+            "type": "ANIME",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Gundam EXA",
-              "english": null,
-              "native": "ガンダム EXA"
+              "romaji": "Kidou Senshi Gundam: THE ORIGIN - Zenya Akai Suisei",
+              "english": "Mobile Suit Gundam: The Origin - Advent of the Red Comet",
+              "native": "機動戦士ガンダム THE ORIGIN 前夜 赤い彗星"
             }
           }
         },
@@ -65067,6 +65053,20 @@
               "romaji": "Shounen to Gundam - Kidou Senshi Gundam 50-shuunen: Road to 50 - Prologue Movie",
               "english": "A boy with GUNDAM | Mobile Suit Gundam 50th Anniversary - Road to 50 - Prologue Movie",
               "native": "少年とガンダム｜機動戦士ガンダム50周年 -Road to 50- プロローグムービー"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 84123,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Gundam EXA",
+              "english": null,
+              "native": "ガンダム EXA"
             }
           }
         }
@@ -66016,7 +66016,7 @@
   "10155": {
     "id": 10155,
     "idMal": 10155,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Dog Days",
       "english": "Dog Days",
@@ -66142,20 +66142,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 11783,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Dog Days'",
-              "english": "Dog Days Season 2",
-              "native": "ドッグデイズ'"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 62471,
@@ -66166,6 +66152,20 @@
               "romaji": "Dog Days",
               "english": null,
               "native": "ドッグデイズ"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 11783,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Dog Days'",
+              "english": "Dog Days Season 2",
+              "native": "ドッグデイズ'"
             }
           }
         }
@@ -67389,7 +67389,7 @@
   "10033": {
     "id": 10033,
     "idMal": 10033,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Toriko",
       "english": null,
@@ -67531,6 +67531,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 37887,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Toriko",
+              "english": "Toriko",
+              "native": "トリコ"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 10074,
@@ -67545,15 +67559,15 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 37887,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 6941,
+            "type": "ANIME",
+            "format": "SPECIAL",
             "status": "FINISHED",
             "title": {
-              "romaji": "Toriko",
-              "english": "Toriko",
+              "romaji": "Toriko: Jump Super Anime Tour 2009 Special",
+              "english": null,
               "native": "トリコ"
             }
           }
@@ -67569,20 +67583,6 @@
               "romaji": "Toriko Movie: Bishokushin no Special Menu",
               "english": "Toriko the Movie: Secret Recipe of Gourmet God!",
               "native": "劇場版トリコ 美食神の超食宝 (スペシャル・メニュー)"
-            }
-          }
-        },
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 6941,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Toriko: Jump Super Anime Tour 2009 Special",
-              "english": null,
-              "native": "トリコ"
             }
           }
         },
@@ -69238,7 +69238,7 @@
   "10624": {
     "id": 10624,
     "idMal": 10624,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Mardock Scramble: The Second Combustion",
       "english": null,
@@ -69621,7 +69621,7 @@
   "10029": {
     "id": 10029,
     "idMal": 10029,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Coquelicot-zaka kara",
       "english": "From Up on Poppy Hill",
@@ -71341,7 +71341,7 @@
   "10711": {
     "id": 10711,
     "idMal": 10711,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798876805,
     "title": {
       "romaji": "Plastic Nee-san",
       "english": "Plastic Elder Sister",
@@ -72294,7 +72294,7 @@
   "10568": {
     "id": 10568,
     "idMal": 10568,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kamisama no Memochou",
       "english": "Heaven's Memo Pad",
@@ -73206,7 +73206,7 @@
   "10249": {
     "id": 10249,
     "idMal": 10249,
-    "updatedAt": 1798812010,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Toaru Majutsu no Index II Specials",
       "english": "A Certain Magical Index II Specials",
@@ -75613,7 +75613,7 @@
   "10232": {
     "id": 10232,
     "idMal": 10232,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Tamayura: hitotose",
       "english": "Tamayura: Hitotose",
@@ -75718,6 +75718,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 89385,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tamayura: Hitotose",
+              "english": null,
+              "native": "たまゆら～hitotose～"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 9055,
@@ -75756,20 +75770,6 @@
               "romaji": "Tamayura: hitotose - Attakai Kaze no Omoide Nanode",
               "english": null,
               "native": "たまゆら～hitotose～ 第5.5話「あったかい風の想い出なので」"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 89385,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Tamayura: Hitotose",
-              "english": null,
-              "native": "たまゆら～hitotose～"
             }
           }
         }
@@ -77742,7 +77742,7 @@
   "10187": {
     "id": 10187,
     "idMal": 10187,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Hen Zemi (TV)",
       "english": null,
@@ -78142,7 +78142,7 @@
   "10308": {
     "id": 10308,
     "idMal": 10308,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Sengoku Otome: Momoiro Paradox",
       "english": "Battle Girls: Time Paradox",
@@ -79234,7 +79234,7 @@
   "10519": {
     "id": 10519,
     "idMal": 10519,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798873205,
     "title": {
       "romaji": "Mahou Shoujo Sonico☆Magica",
       "english": "Puella Magi Sonico Magica",
@@ -79419,20 +79419,6 @@
           }
         },
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 9756,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Mahou Shoujo Madoka☆Magica",
-              "english": "Puella Magi Madoka Magica",
-              "native": "魔法少女まどか☆マギカ"
-            }
-          }
-        },
-        {
           "relationType": "CHARACTER",
           "node": {
             "id": 1067,
@@ -79443,6 +79429,20 @@
               "romaji": "Kishin Houkou Demonbane",
               "english": "Demonbane",
               "native": "機神咆吼デモンベイン"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 9756,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Mahou Shoujo Madoka☆Magica",
+              "english": "Puella Magi Madoka Magica",
+              "native": "魔法少女まどか☆マギカ"
             }
           }
         }
@@ -81196,7 +81196,7 @@
   "10336": {
     "id": 10336,
     "idMal": 10336,
-    "updatedAt": 1798800488,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Last Exile: Ginyoku no Fam",
       "english": "LASTEXILE -Fam, the Silver Wing",
@@ -81285,20 +81285,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 97,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Last Exile",
-              "english": "Last Exile",
-              "native": "ラストエグザイル"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 57497,
@@ -81309,6 +81295,20 @@
               "romaji": "Last Exile: Ginyoku no Fam",
               "english": null,
               "native": "ラストエグザイル-銀翼のファム-"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 97,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Last Exile",
+              "english": "Last Exile",
+              "native": "ラストエグザイル"
             }
           }
         },
@@ -83436,7 +83436,7 @@
   "10893": {
     "id": 10893,
     "idMal": 10893,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kyousougiga",
       "english": null,
@@ -83540,20 +83540,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 15359,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kyousougiga (2012)",
-              "english": null,
-              "native": "京騒戯画 (2012)"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 66619,
@@ -83564,6 +83550,20 @@
               "romaji": "Kyousou Giga",
               "english": null,
               "native": "京騒戯画"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 15359,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kyousougiga (2012)",
+              "english": null,
+              "native": "京騒戯画 (2012)"
             }
           }
         },
@@ -84448,7 +84448,7 @@
   "10106": {
     "id": 10106,
     "idMal": 10106,
-    "updatedAt": 1798848063,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Sweet Home: H na Onee-san wa Suki Desu ka?",
       "english": null,
@@ -84923,7 +84923,7 @@
   "10076": {
     "id": 10076,
     "idMal": 10076,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798866005,
     "title": {
       "romaji": "Kämpfer für die Liebe",
       "english": "Kämpfer für die Liebe",
@@ -85021,20 +85021,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 6205,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kämpfer",
-              "english": "Kämpfer",
-              "native": "けんぷファー"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 41607,
@@ -85044,6 +85030,20 @@
             "title": {
               "romaji": "Kämpfer",
               "english": null,
+              "native": "けんぷファー"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 6205,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kämpfer",
+              "english": "Kämpfer",
               "native": "けんぷファー"
             }
           }
@@ -86427,7 +86427,7 @@
   "10418": {
     "id": 10418,
     "idMal": 10418,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Deadman Wonderland: Akai Knife Tsukai",
       "english": "Deadman Wonderland: The Red Knife Wielder",
@@ -86760,7 +86760,7 @@
   "10470": {
     "id": 10470,
     "idMal": 10470,
-    "updatedAt": 1798800483,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "GOD EATER Prologue",
       "english": null,
@@ -86850,20 +86850,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 20849,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "GOD EATER",
-              "english": "God Eater",
-              "native": "GOD EATER"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 51365,
@@ -86874,6 +86860,20 @@
               "romaji": "GOD EATER: Kinki wo Yaburu Mono",
               "english": null,
               "native": "ゴッドイーター 禁忌を破る者"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 20849,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "GOD EATER",
+              "english": "God Eater",
+              "native": "GOD EATER"
             }
           }
         }
@@ -88997,7 +88997,7 @@
   "10934": {
     "id": 10934,
     "idMal": 10934,
-    "updatedAt": 1798800466,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Itsuka Tenma no Kuro Usagi OVA",
       "english": "A Dark Rabbit has Seven Lives OVA",
@@ -90480,7 +90480,7 @@
   "10017": {
     "id": 10017,
     "idMal": 10017,
-    "updatedAt": 1798800501,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Dragon Ball: Super Saiya-jin Zetsumetsu Keikaku",
       "english": "Dragon Ball: Plan to Eradicate the Super Saiyans",
@@ -90548,20 +90548,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 984,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Dragon Ball Z: Saiya-jin Zetsumetsu Keikaku",
-              "english": "Dragon Ball Z: Plan to Eradicate the Saiyans",
-              "native": "ドラゴンボールＺ サイヤ人絶滅計画"
-            }
-          }
-        },
-        {
           "relationType": "PARENT",
           "node": {
             "id": 813,
@@ -90572,6 +90558,20 @@
               "romaji": "Dragon Ball Z",
               "english": "Dragon Ball Z",
               "native": "ドラゴンボールZ"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 984,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Dragon Ball Z: Saiya-jin Zetsumetsu Keikaku",
+              "english": "Dragon Ball Z: Plan to Eradicate the Saiyans",
+              "native": "ドラゴンボールＺ サイヤ人絶滅計画"
             }
           }
         }
@@ -92834,7 +92834,7 @@
   "10668": {
     "id": 10668,
     "idMal": 10668,
-    "updatedAt": 1798848068,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Imouto Paradise!",
       "english": null,
@@ -94768,7 +94768,7 @@
   "10573": {
     "id": 10573,
     "idMal": 10573,
-    "updatedAt": 1798800480,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Tennis no Ouji-sama OVA ANOTHER STORY II: Ano Toki no Bokura",
       "english": null,
@@ -96800,7 +96800,7 @@
   "10197": {
     "id": 10197,
     "idMal": 10197,
-    "updatedAt": 1798800492,
+    "updatedAt": 1798869605,
     "title": {
       "romaji": "Nyanpire The Animation",
       "english": "Nyanpire - The Vampire Cat",
@@ -98362,7 +98362,7 @@
   "10372": {
     "id": 10372,
     "idMal": 10372,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Kamisama Dolls",
       "english": null,
@@ -112096,7 +112096,7 @@
   "10948": {
     "id": 10948,
     "idMal": 10948,
-    "updatedAt": 1798800466,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Koukaku Kidoutai: Stand Alone Complex 2nd GIG - Individual Eleven - Tachikoma no Hibi",
       "english": "Ghost in the Shell: Stand Alone Complex 2nd GIG - Individual Eleven - Tachikomatic Days",
@@ -115613,7 +115613,7 @@
   "10838": {
     "id": 10838,
     "idMal": 10838,
-    "updatedAt": 1798822805,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Double-J",
       "english": null,
@@ -116239,7 +116239,7 @@
   "10301": {
     "id": 10301,
     "idMal": 10301,
-    "updatedAt": 1798800489,
+    "updatedAt": 1798873205,
     "title": {
       "romaji": "Rio: Rainbow Gate! Special",
       "english": null,
@@ -123262,7 +123262,7 @@
   "10469": {
     "id": 10469,
     "idMal": 10469,
-    "updatedAt": 1798808405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Sayonara Zetsubou Sensei: Nyankin no Kirisuto",
       "english": null,
@@ -134116,7 +134116,7 @@
   "10950": {
     "id": 10950,
     "idMal": 10950,
-    "updatedAt": 1798800466,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Koukaku Kidoutai: Stand Alone Complex - Solid State Society 3D - Tachikoma no Hibi",
       "english": "Ghost in the Shell: Stand Alone Complex: Solid State Society 3D: Tachikomatic Days",
@@ -150282,7 +150282,7 @@
   "10870": {
     "id": 10870,
     "idMal": 10870,
-    "updatedAt": 1798800467,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Koukaku Kidoutai: STAND ALONE COMPLEX - Tachikoma na Hibi",
       "english": "Ghost in the Shell: Stand Alone Complex: Tachikomatic Days",
@@ -150400,7 +150400,7 @@
   "10947": {
     "id": 10947,
     "idMal": 10947,
-    "updatedAt": 1798800466,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Koukaku Kidoutai: Stand Alone Complex - The Laughing Man - Tachikoma no Hibi",
       "english": "Ghost in the Shell: Stand Alone Complex - The Laughing Man - Tachikomatic Days",
@@ -153118,7 +153118,7 @@
   "10859": {
     "id": 10859,
     "idMal": 10859,
-    "updatedAt": 1798714062,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Sorette♥Dakara ne!",
       "english": null,
@@ -153524,7 +153524,7 @@
   "10949": {
     "id": 10949,
     "idMal": 10949,
-    "updatedAt": 1798800466,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Koukaku Kidoutai: STAND ALONE COMPLEX - Interval",
       "english": "Ghost in the Shell: Stand Alone Complex - Interval",

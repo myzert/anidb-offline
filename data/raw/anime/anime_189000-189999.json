@@ -2,7 +2,7 @@
   "189068": {
     "id": 189068,
     "idMal": 57925,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798881188,
     "title": {
       "romaji": "Milky☆Highway",
       "english": "Milky☆Highway",
@@ -42,7 +42,7 @@
       "银河☆高速公路"
     ],
     "averageScore": 70,
-    "popularity": 4404,
+    "popularity": 4412,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -134,20 +134,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 189069,
-            "type": "ANIME",
-            "format": "TV_SHORT",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ginga Tokkyuu Milky☆Subway",
-              "english": "Milky☆Subway: The Galactic Limited Express",
-              "native": "銀河特急 ミルキー☆サブウェイ"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 201610,
@@ -157,6 +143,20 @@
             "title": {
               "romaji": "Ginga Tokkyuu Milky☆Subway",
               "english": null,
+              "native": "銀河特急 ミルキー☆サブウェイ"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 189069,
+            "type": "ANIME",
+            "format": "TV_SHORT",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ginga Tokkyuu Milky☆Subway",
+              "english": "Milky☆Subway: The Galactic Limited Express",
               "native": "銀河特急 ミルキー☆サブウェイ"
             }
           }
@@ -336,7 +336,7 @@
   "189069": {
     "id": 189069,
     "idMal": 61274,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Ginga Tokkyuu Milky☆Subway",
       "english": "Milky☆Subway: The Galactic Limited Express",
@@ -378,7 +378,7 @@
       "은하 특급 밀키★서브웨이"
     ],
     "averageScore": 78,
-    "popularity": 9789,
+    "popularity": 9799,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -495,20 +495,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 189068,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Milky☆Highway",
-              "english": "Milky☆Highway",
-              "native": "ミルキー☆ハイウェイ"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 201610,
@@ -519,6 +505,20 @@
               "romaji": "Ginga Tokkyuu Milky☆Subway",
               "english": null,
               "native": "銀河特急 ミルキー☆サブウェイ"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 189068,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Milky☆Highway",
+              "english": "Milky☆Highway",
+              "native": "ミルキー☆ハイウェイ"
             }
           }
         },
@@ -537,20 +537,6 @@
           }
         },
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 213648,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ginga Tokkyuu Milky☆Subway: PARCO Original Animation",
-              "english": null,
-              "native": "銀河特急 ミルキー☆サブウェイ PARCOオリジナルアニメーション"
-            }
-          }
-        },
-        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 213867,
@@ -561,6 +547,20 @@
               "romaji": "Milky☆Byway Spring Special: Kyoufu no Chelovin Party",
               "english": "Milky☆Byway Spring Special: Terror on Chelovin's Day",
               "native": "ミルキー☆バイウェイ スプリングスペシャル “恐怖のチェロビン・パーティー”"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 213648,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ginga Tokkyuu Milky☆Subway: PARCO Original Animation",
+              "english": null,
+              "native": "銀河特急 ミルキー☆サブウェイ PARCOオリジナルアニメーション"
             }
           }
         }
@@ -845,7 +845,7 @@
   "189258": {
     "id": 189258,
     "idMal": 61333,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798881182,
     "title": {
       "romaji": "Ao no Miburo: Serizawa Ansatsu-hen",
       "english": "Blue Miburo Season 2",
@@ -883,7 +883,7 @@
       "Ao no Miburo Season 2"
     ],
     "averageScore": 68,
-    "popularity": 4011,
+    "popularity": 4016,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -949,20 +949,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 169258,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ao no Miburo",
-              "english": "Blue Miburo",
-              "native": "青のミブロ"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 138883,
@@ -972,6 +958,20 @@
             "title": {
               "romaji": "Ao no Miburo",
               "english": "The Blue Wolves of Mibu",
+              "native": "青のミブロ"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 169258,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ao no Miburo",
+              "english": "Blue Miburo",
               "native": "青のミブロ"
             }
           }
@@ -1492,7 +1492,7 @@
   "189326": {
     "id": 189326,
     "idMal": 61339,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Jibaku Shounen Hanako-kun 2 Part 2",
       "english": "Toilet-Bound Hanako-kun Season 2 Part 2",
@@ -1535,7 +1535,7 @@
       "Toilet-bound Hanako-kun Season 2 Part 2"
     ],
     "averageScore": 81,
-    "popularity": 23804,
+    "popularity": 23830,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1626,20 +1626,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 170892,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Jibaku Shounen Hanako-kun 2",
-              "english": "Toilet-bound Hanako-kun Season 2",
-              "native": "地縛少年花子くん２"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 98842,
@@ -1650,6 +1636,20 @@
               "romaji": "Jibaku Shounen Hanako-kun",
               "english": "Toilet-Bound Hanako-kun",
               "native": "地縛少年 花子くん"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 170892,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Jibaku Shounen Hanako-kun 2",
+              "english": "Toilet-bound Hanako-kun Season 2",
+              "native": "地縛少年花子くん２"
             }
           }
         }
@@ -2513,7 +2513,7 @@
   "189832": {
     "id": 189832,
     "idMal": 61410,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798881166,
     "title": {
       "romaji": "Chotto dake Ai ga Omoi Dark Elf ga Isekai kara Oikakete Kita Mini Anime Gekijou",
       "english": null,
@@ -2553,8 +2553,8 @@
     "synonyms": [
       " Yandere Dark Elf Mini Anime "
     ],
-    "averageScore": 50,
-    "popularity": 1235,
+    "averageScore": 49,
+    "popularity": 1237,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2781,7 +2781,7 @@
   "189987": {
     "id": 189987,
     "idMal": 61425,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Ponkotsu Fuuki Iin to Skirt take ga Futekisetsu na JK no Hanashi",
       "english": "The Klutzy Class Monitor and the Girl with the Short Skirt",
@@ -2824,7 +2824,7 @@
       "Бесполезный дежурный и школьница со слишком короткой юбкой"
     ],
     "averageScore": 77,
-    "popularity": 42917,
+    "popularity": 42984,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3467,7 +3467,7 @@
   "189565": {
     "id": 189565,
     "idMal": 61359,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Osananajimi to wa Love Kome ni Naranai",
       "english": "You Can't Be In a Rom-Com with Your Childhood Friends!",
@@ -3508,7 +3508,7 @@
       "Osananajimi to wa Love Comedy ni Naranai"
     ],
     "averageScore": 63,
-    "popularity": 31409,
+    "popularity": 31459,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3768,7 +3768,7 @@
   "189323": {
     "id": 189323,
     "idMal": 61338,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Shangri-La Frontier 3rd Season",
       "english": "Shangri-La Frontier Season 3",
@@ -3813,7 +3813,7 @@
       "Thợ săn Game rác thách thức Game cấp thánh, Mùa 3"
     ],
     "averageScore": null,
-    "popularity": 48875,
+    "popularity": 49378,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3877,7 +3877,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1800172800,
-      "timeUntilAiring": 1307487,
+      "timeUntilAiring": 1277642,
       "episode": 1
     },
     "relations": {
@@ -4521,7 +4521,7 @@
   "189513": {
     "id": 189513,
     "idMal": null,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Sousou no Frieren: ●● no Mahou Part 2",
       "english": null,
@@ -4564,7 +4564,7 @@
       "Frieren: Beyond Journey's End: Magic of ??"
     ],
     "averageScore": 71,
-    "popularity": 4943,
+    "popularity": 4954,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -4619,20 +4619,6 @@
           }
         },
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 154587,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Sousou no Frieren",
-              "english": "Frieren: Beyond Journey’s End",
-              "native": "葬送のフリーレン"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 206425,
@@ -4643,6 +4629,20 @@
               "romaji": "Sousou no Frieren: ●● no Mahou Part 3",
               "english": null,
               "native": "葬送のフリーレン ～●●の魔法～ 3クール"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 154587,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Sousou no Frieren",
+              "english": "Frieren: Beyond Journey’s End",
+              "native": "葬送のフリーレン"
             }
           }
         }
@@ -4987,7 +4987,7 @@
   "189117": {
     "id": 189117,
     "idMal": 61322,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Dr. STONE: SCIENCE FUTURE Part 2",
       "english": "Dr. STONE SCIENCE FUTURE Cour 2",
@@ -5029,7 +5029,7 @@
       "ドクターストーン"
     ],
     "averageScore": 85,
-    "popularity": 95360,
+    "popularity": 95444,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5150,20 +5150,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 172019,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Dr. STONE: SCIENCE FUTURE",
-              "english": "Dr. STONE SCIENCE FUTURE",
-              "native": "Dr.STONE SCIENCE FUTURE"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 98416,
@@ -5174,6 +5160,20 @@
               "romaji": "Dr. STONE",
               "english": "Dr. STONE",
               "native": "Dr.STONE"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 172019,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Dr. STONE: SCIENCE FUTURE",
+              "english": "Dr. STONE SCIENCE FUTURE",
+              "native": "Dr.STONE SCIENCE FUTURE"
             }
           }
         },
@@ -6088,7 +6088,7 @@
   "189123": {
     "id": 189123,
     "idMal": 61323,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Ao no Hako Season 2",
       "english": "Blue Box Season 2",
@@ -6130,7 +6130,7 @@
       "La caja azul Temporada 2"
     ],
     "averageScore": 83,
-    "popularity": 61410,
+    "popularity": 61615,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6728,7 +6728,7 @@
   "189046": {
     "id": 189046,
     "idMal": 61316,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season",
       "english": "Re:ZERO -Starting Life in Another World- Season 4",
@@ -6773,7 +6773,7 @@
       "Re:ZERO – Жизнь с нуля в альтернативном мире 4"
     ],
     "averageScore": 90,
-    "popularity": 165733,
+    "popularity": 165921,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -6984,20 +6984,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 163134,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
-              "english": "Re:ZERO -Starting Life in Another World- Season 3",
-              "native": "Re:ゼロから始める異世界生活 3rd season"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 85737,
@@ -7012,16 +6998,16 @@
           }
         },
         {
-          "relationType": "SPIN_OFF",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 210687,
+            "id": 163134,
             "type": "ANIME",
-            "format": "ONA",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Re:Zero kara Hajimeru Kyuukei Jikan (Break Time) 4th Season",
-              "english": null,
-              "native": "Re:ゼロから始める休憩時間(ブレイクタイム) 4th Season"
+              "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season",
+              "english": "Re:ZERO -Starting Life in Another World- Season 3",
+              "native": "Re:ゼロから始める異世界生活 3rd season"
             }
           }
         },
@@ -7036,6 +7022,20 @@
               "romaji": "Re:Zero kara Hajimeru Isekai Seikatsu 5th Season",
               "english": null,
               "native": "Re:ゼロから始める異世界生活 5th season"
+            }
+          }
+        },
+        {
+          "relationType": "SPIN_OFF",
+          "node": {
+            "id": 210687,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Re:Zero kara Hajimeru Kyuukei Jikan (Break Time) 4th Season",
+              "english": null,
+              "native": "Re:ゼロから始める休憩時間(ブレイクタイム) 4th Season"
             }
           }
         }
@@ -7800,7 +7800,7 @@
   "189275": {
     "id": 189275,
     "idMal": 61335,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Medalist 2nd Season",
       "english": "Medalist Season 2",
@@ -7840,7 +7840,7 @@
       "金牌得主 第2季"
     ],
     "averageScore": 83,
-    "popularity": 21062,
+    "popularity": 21088,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8723,7 +8723,7 @@
   "189796": {
     "id": 189796,
     "idMal": 61398,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Make Heroine ga Oosugiru! 2nd Season",
       "english": null,
@@ -8763,7 +8763,7 @@
       "マケイン 2"
     ],
     "averageScore": null,
-    "popularity": 25095,
+    "popularity": 25123,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -8839,16 +8839,16 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 147664,
+            "id": 135276,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
-              "romaji": "Make Heroine ga Oosugiru! @comic",
+              "romaji": "Make Heroine ga Oosugiru!",
               "english": "Too Many Losing Heroines!",
-              "native": "負けヒロインが多すぎる！@comic"
+              "native": "負けヒロインが多すぎる！"
             }
           }
         },
@@ -8867,16 +8867,16 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 135276,
+            "id": 147664,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
-              "romaji": "Make Heroine ga Oosugiru!",
+              "romaji": "Make Heroine ga Oosugiru! @comic",
               "english": "Too Many Losing Heroines!",
-              "native": "負けヒロインが多すぎる！"
+              "native": "負けヒロインが多すぎる！@comic"
             }
           }
         }
@@ -8955,7 +8955,7 @@
   "189121": {
     "id": 189121,
     "idMal": 61324,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "BanG Dream! MyGO!!!!! // Ave Mujica",
       "english": null,
@@ -8994,7 +8994,7 @@
       "BanG Dream! It's MyGO!!!!! / Ave Mujica - The Die is Cast - Sequel "
     ],
     "averageScore": null,
-    "popularity": 6074,
+    "popularity": 6142,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -9038,7 +9038,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799421300,
-      "timeUntilAiring": 555987,
+      "timeUntilAiring": 526143,
       "episode": 1
     },
     "relations": {
@@ -9368,7 +9368,7 @@
   "189137": {
     "id": 189137,
     "idMal": 61325,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Douse, Koishite Shimaunda. Season 2",
       "english": "Anyway, I'm Falling in Love with You. Season 2",
@@ -9409,7 +9409,7 @@
       "ทำไงได้ ก็คนมันรักไปแล้ว ซีซัน 2"
     ],
     "averageScore": 61,
-    "popularity": 7477,
+    "popularity": 7488,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -9460,11 +9460,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
+          "relationType": "SOURCE",
           "node": {
-            "id": 175409,
-            "type": "ANIME",
-            "format": "TV",
+            "id": 125855,
+            "type": "MANGA",
+            "format": "MANGA",
             "status": "FINISHED",
             "title": {
               "romaji": "Douse, Koishite Shimaunda.",
@@ -9474,11 +9474,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 125855,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 175409,
+            "type": "ANIME",
+            "format": "TV",
             "status": "FINISHED",
             "title": {
               "romaji": "Douse, Koishite Shimaunda.",
@@ -9994,7 +9994,7 @@
   "189956": {
     "id": 189956,
     "idMal": 61418,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kusunoki no Bannin",
       "english": null,
@@ -10037,7 +10037,7 @@
       "Хранитель Камфорного Дерева"
     ],
     "averageScore": 60,
-    "popularity": 3531,
+    "popularity": 3534,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -10335,7 +10335,7 @@
   "189160": {
     "id": 189160,
     "idMal": 61334,
-    "updatedAt": 1798794773,
+    "updatedAt": 1798881185,
     "title": {
       "romaji": "Momentary Lily: Tsuzuite iku Kappou, Kappou!",
       "english": "Momentary Lily: Kappou On and On",
@@ -10375,7 +10375,7 @@
       "もめんたりー・リリィ 特別版"
     ],
     "averageScore": 60,
-    "popularity": 1756,
+    "popularity": 1758,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10680,7 +10680,7 @@
   "189602": {
     "id": 189602,
     "idMal": 61363,
-    "updatedAt": 1798794760,
+    "updatedAt": 1798881175,
     "title": {
       "romaji": "YouTuNya 3",
       "english": null,
@@ -10717,7 +10717,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 123,
+    "popularity": 124,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10987,7 +10987,7 @@
   "189716": {
     "id": 189716,
     "idMal": 61379,
-    "updatedAt": 1797552125,
+    "updatedAt": 1798881169,
     "title": {
       "romaji": "Yurukawa Mell-chan",
       "english": null,
@@ -11023,7 +11023,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 78,
+    "popularity": 79,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11082,7 +11082,7 @@
   "189733": {
     "id": 189733,
     "idMal": 61197,
-    "updatedAt": 1797336120,
+    "updatedAt": 1798881169,
     "title": {
       "romaji": "Haai! Myakumyaku desu",
       "english": null,
@@ -11121,7 +11121,7 @@
       "Ha-i! Myaku Myaku Desu"
     ],
     "averageScore": null,
-    "popularity": 87,
+    "popularity": 90,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11267,7 +11267,7 @@
   "189891": {
     "id": 189891,
     "idMal": 61411,
-    "updatedAt": 1798794754,
+    "updatedAt": 1798881165,
     "title": {
       "romaji": "Kanchigai no Atelier Meister Mini Anime",
       "english": null,
@@ -11305,7 +11305,7 @@
       "The Unaware Atelier Meister Mini Anime"
     ],
     "averageScore": 52,
-    "popularity": 556,
+    "popularity": 558,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -11446,7 +11446,7 @@
   "189892": {
     "id": 189892,
     "idMal": 61331,
-    "updatedAt": 1798794754,
+    "updatedAt": 1798881165,
     "title": {
       "romaji": "Petit Forma: Denpa Kyoku Nisshi",
       "english": "YOUR FORMA: Mini-Anime",
@@ -11486,7 +11486,7 @@
       "Petit Forma: Electrocrime Bureau Journal"
     ],
     "averageScore": 53,
-    "popularity": 334,
+    "popularity": 335,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -11590,7 +11590,7 @@
   "189893": {
     "id": 189893,
     "idMal": 60984,
-    "updatedAt": 1798794754,
+    "updatedAt": 1798881165,
     "title": {
       "romaji": "Sora-iro Utility × BIRDIE WING: Golf Girls' Story Mini Anime",
       "english": null,
@@ -11626,8 +11626,8 @@
       "Sports"
     ],
     "synonyms": [],
-    "averageScore": 56,
-    "popularity": 606,
+    "averageScore": 55,
+    "popularity": 607,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -12238,7 +12238,7 @@
   "189259": {
     "id": 189259,
     "idMal": 63096,
-    "updatedAt": 1798812011,
+    "updatedAt": 1798881182,
     "title": {
       "romaji": "Arisugawa Ren tte Honto wa Onna Nanda yo ne.",
       "english": "Ren Arisugawa Is Actually a Girl",
@@ -12281,7 +12281,7 @@
       "Only I Know She is Sexy."
     ],
     "averageScore": 54,
-    "popularity": 977,
+    "popularity": 979,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12763,7 +12763,7 @@
   "189834": {
     "id": 189834,
     "idMal": 60163,
-    "updatedAt": 1798794755,
+    "updatedAt": 1798881166,
     "title": {
       "romaji": "Naoe-kun wa Yasesasetai. (ONA)",
       "english": null,
@@ -12800,8 +12800,8 @@
       "Slice of Life"
     ],
     "synonyms": [],
-    "averageScore": 50,
-    "popularity": 214,
+    "averageScore": 49,
+    "popularity": 215,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -13244,7 +13244,7 @@
   "189425": {
     "id": 189425,
     "idMal": 61388,
-    "updatedAt": 1798794767,
+    "updatedAt": 1798881179,
     "title": {
       "romaji": "Lunatic Wars",
       "english": null,
@@ -13281,7 +13281,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 136,
+    "popularity": 138,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -14277,7 +14277,7 @@
   "189964": {
     "id": 189964,
     "idMal": 59924,
-    "updatedAt": 1798794752,
+    "updatedAt": 1798881164,
     "title": {
       "romaji": "Nuno Sanpo: Opening Movie-ppoi Anime PV",
       "english": null,
@@ -14314,7 +14314,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 115,
+    "popularity": 116,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14803,7 +14803,7 @@
   "189736": {
     "id": 189736,
     "idMal": 61310,
-    "updatedAt": 1798794757,
+    "updatedAt": 1798881169,
     "title": {
       "romaji": "Go! Go! Vehicle Zoo (ONA)",
       "english": null,
@@ -14862,20 +14862,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 188661,
-            "type": "ANIME",
-            "format": "TV_SHORT",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Go! Go! Vehicle Zoo: Norimono Star-hen",
-              "english": null,
-              "native": "ゴー！ゴー！びーくるずー のりものスター編"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 168001,
@@ -14886,6 +14872,20 @@
               "romaji": "Go! Go! Vehicle Zoo",
               "english": null,
               "native": "ゴー！ゴー！びーくるずー"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 188661,
+            "type": "ANIME",
+            "format": "TV_SHORT",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Go! Go! Vehicle Zoo: Norimono Star-hen",
+              "english": null,
+              "native": "ゴー！ゴー！びーくるずー のりものスター編"
             }
           }
         }

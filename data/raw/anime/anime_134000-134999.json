@@ -2,7 +2,7 @@
   "134131": {
     "id": 134131,
     "idMal": 48981,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Mahou Shoujo Magical Destroyers",
       "english": "Magical Destroyers",
@@ -45,7 +45,7 @@
       "Магические крушители"
     ],
     "averageScore": 60,
-    "popularity": 37589,
+    "popularity": 37598,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -847,8 +847,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -967,8 +967,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -1083,7 +1083,7 @@
   "134761": {
     "id": 134761,
     "idMal": 49073,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882947,
     "title": {
       "romaji": "Kidou Senshi Gundam SEED FREEDOM",
       "english": "Mobile Suit Gundam SEED FREEDOM",
@@ -1123,7 +1123,7 @@
     ],
     "synonyms": [],
     "averageScore": 72,
-    "popularity": 7928,
+    "popularity": 7934,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -1224,20 +1224,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 183692,
-            "type": "ANIME",
-            "format": "MOVIE",
-            "status": "NOT_YET_RELEASED",
-            "title": {
-              "romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
-              "english": "Mobile Suit Gundam SEED FREEDOM ZERO",
-              "native": "機動戦士ガンダムSEED FREEDOM ZERO"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 189296,
@@ -1248,6 +1234,20 @@
               "romaji": "Kidou Senshi Gundam SEED FREEDOM",
               "english": null,
               "native": "機動戦士ガンダムSEED FREEDOM"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 183692,
+            "type": "ANIME",
+            "format": "MOVIE",
+            "status": "NOT_YET_RELEASED",
+            "title": {
+              "romaji": "Kidou Senshi Gundam SEED FREEDOM ZERO",
+              "english": "Mobile Suit Gundam SEED FREEDOM ZERO",
+              "native": "機動戦士ガンダムSEED FREEDOM ZERO"
             }
           }
         },
@@ -2039,7 +2039,7 @@
   "134623": {
     "id": 134623,
     "idMal": 49040,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798882955,
     "title": {
       "romaji": "Lupin III: PART 6",
       "english": "LUPIN THE 3rd PART 6",
@@ -2078,7 +2078,7 @@
     ],
     "synonyms": [],
     "averageScore": 70,
-    "popularity": 9313,
+    "popularity": 9318,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3105,7 +3105,7 @@
   "134088": {
     "id": 134088,
     "idMal": 55151,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Da Zhuzai (2023)",
       "english": "The Great Ruler",
@@ -3149,7 +3149,7 @@
       "ศึกจักรพรรดิ์สวรรค์"
     ],
     "averageScore": 73,
-    "popularity": 1755,
+    "popularity": 1757,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -3175,6 +3175,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 198706,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Da Zhuzai 2",
+              "english": "The Great Ruler 2nd Season",
+              "native": "大主宰 第二季"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 86823,
@@ -3199,20 +3213,6 @@
               "romaji": "Da Zhuzai",
               "english": null,
               "native": "大主宰"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 198706,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Da Zhuzai 2",
-              "english": "The Great Ruler 2nd Season",
-              "native": "大主宰 第二季"
             }
           }
         }
@@ -3275,7 +3275,7 @@
   "134732": {
     "id": 134732,
     "idMal": 49052,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Aoashi",
       "english": "Aoashi",
@@ -3316,7 +3316,7 @@
       "Ao Ashi - Playmaker"
     ],
     "averageScore": 81,
-    "popularity": 99510,
+    "popularity": 99589,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3517,8 +3517,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -4374,7 +4374,7 @@
   "134946": {
     "id": 134946,
     "idMal": 49353,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882943,
     "title": {
       "romaji": "Usamimi Bouken-tan: Sekuhara Shinagara Sekai wo Sukue",
       "english": null,
@@ -4415,7 +4415,7 @@
       "Rabbit Ear Chronicle"
     ],
     "averageScore": 56,
-    "popularity": 2124,
+    "popularity": 2126,
     "isAdult": true,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -4644,7 +4644,7 @@
   "134252": {
     "id": 134252,
     "idMal": 48997,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Fantasy Bishoujo Juniku Oji-san to",
       "english": "Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout",
@@ -4688,7 +4688,7 @@
       "ファ美肉おじさん"
     ],
     "averageScore": 70,
-    "popularity": 68144,
+    "popularity": 68186,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5479,7 +5479,7 @@
   "134283": {
     "id": 134283,
     "idMal": 49571,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798882963,
     "title": {
       "romaji": "Tunshi Xingkong 2",
       "english": null,
@@ -5521,7 +5521,7 @@
       "Tunshi Xingkong: Zhuanzhi Lingyun"
     ],
     "averageScore": 80,
-    "popularity": 2771,
+    "popularity": 2773,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -5616,7 +5616,7 @@
   "134710": {
     "id": 134710,
     "idMal": 49053,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Given: Uragawa no Sonzai",
       "english": "given: on the other hand",
@@ -5659,7 +5659,7 @@
       "Given OVA"
     ],
     "averageScore": 80,
-    "popularity": 33715,
+    "popularity": 33731,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5935,7 +5935,7 @@
   "134288": {
     "id": 134288,
     "idMal": 49020,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882963,
     "title": {
       "romaji": "Jashin Shoukan: Inran Kyonyuu Oyako Ikenie Gishiki",
       "english": null,
@@ -5973,7 +5973,7 @@
       "Wicked Whorehouse: Busty Mother/Daughter Sacrifice"
     ],
     "averageScore": 67,
-    "popularity": 4432,
+    "popularity": 4435,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -6230,7 +6230,7 @@
   "134413": {
     "id": 134413,
     "idMal": 49026,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yuru Camp△ SEASON 2 OVA",
       "english": null,
@@ -6269,7 +6269,7 @@
       "Yuru Camp△ SEASON 2 Specials"
     ],
     "averageScore": 74,
-    "popularity": 11234,
+    "popularity": 11240,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6527,7 +6527,7 @@
   "134081": {
     "id": 134081,
     "idMal": 48962,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Xie Wang Zhui Qi: Shennü Guilai",
       "english": "Be My Wife Season 3",
@@ -6571,7 +6571,7 @@
       "The Demonic King Who Chases His Wife 3"
     ],
     "averageScore": 68,
-    "popularity": 2155,
+    "popularity": 2156,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6667,7 +6667,7 @@
   "134107": {
     "id": 134107,
     "idMal": 48956,
-    "updatedAt": 1798822805,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Wu Shang Shen Di 2",
       "english": null,
@@ -6707,7 +6707,7 @@
       "Supreme God Emperor 2"
     ],
     "averageScore": 68,
-    "popularity": 943,
+    "popularity": 942,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -6758,7 +6758,7 @@
   "134116": {
     "id": 134116,
     "idMal": 49222,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882967,
     "title": {
       "romaji": "Succubus Appli: Gakuen Saimin",
       "english": null,
@@ -6796,7 +6796,7 @@
       "Succubus Appli: Gakuen Sai*"
     ],
     "averageScore": 64,
-    "popularity": 2962,
+    "popularity": 2964,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6932,7 +6932,7 @@
   "134120": {
     "id": 134120,
     "idMal": 49066,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882967,
     "title": {
       "romaji": "Artiswitch",
       "english": "Artiswitch",
@@ -6971,7 +6971,7 @@
       "アーティスウィッチ"
     ],
     "averageScore": 70,
-    "popularity": 10708,
+    "popularity": 10715,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7052,20 +7052,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SPIN_OFF",
-          "node": {
-            "id": 145709,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Artiswitch Picture Drama",
-              "english": "Artiswitch Picture Drama",
-              "native": "Artiswitch ピクチャードラマ"
-            }
-          }
-        },
-        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 185463,
@@ -7076,6 +7062,20 @@
               "romaji": "Artiswitch: Ruru's Episodes of Memories",
               "english": null,
               "native": "Artiswitch Ruru's Episodes of Memories"
+            }
+          }
+        },
+        {
+          "relationType": "SPIN_OFF",
+          "node": {
+            "id": 145709,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Artiswitch Picture Drama",
+              "english": "Artiswitch Picture Drama",
+              "native": "Artiswitch ピクチャードラマ"
             }
           }
         }
@@ -7360,7 +7360,7 @@
   "134469": {
     "id": 134469,
     "idMal": 49944,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882959,
     "title": {
       "romaji": "Shishunki no Obenkyou",
       "english": "Sex Studies",
@@ -7396,7 +7396,7 @@
     ],
     "synonyms": [],
     "averageScore": 73,
-    "popularity": 4697,
+    "popularity": 4701,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -7568,7 +7568,7 @@
   "134099": {
     "id": 134099,
     "idMal": 55186,
-    "updatedAt": 1798710100,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Shu Tian Fu Mo Lu",
       "english": "The Guardian Legend",
@@ -7611,7 +7611,7 @@
       "一路向西游"
     ],
     "averageScore": 56,
-    "popularity": 682,
+    "popularity": 683,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -7639,7 +7639,7 @@
   "134095": {
     "id": 134095,
     "idMal": 55745,
-    "updatedAt": 1798812011,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Nitian Xie Shen (2023)",
       "english": null,
@@ -7680,7 +7680,7 @@
       "逆天邪神3D"
     ],
     "averageScore": 71,
-    "popularity": 1206,
+    "popularity": 1207,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -7711,6 +7711,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 184872,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Nitian Xie Shen: Nian Fan",
+              "english": null,
+              "native": "逆天邪神 年番"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 131073,
@@ -7735,20 +7749,6 @@
               "romaji": "Nitian Xie Shen",
               "english": "Against the Gods",
               "native": "逆天邪神"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 184872,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Nitian Xie Shen: Nian Fan",
-              "english": null,
-              "native": "逆天邪神 年番"
             }
           }
         }
@@ -8037,7 +8037,7 @@
   "134070": {
     "id": 134070,
     "idMal": 48954,
-    "updatedAt": 1798623735,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Hairpin Double",
       "english": null,
@@ -8073,7 +8073,7 @@
     ],
     "synonyms": [],
     "averageScore": 44,
-    "popularity": 797,
+    "popularity": 798,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -8408,7 +8408,7 @@
   "134045": {
     "id": 134045,
     "idMal": 48890,
-    "updatedAt": 1798796539,
+    "updatedAt": 1798882969,
     "title": {
       "romaji": "Ling Long Special",
       "english": null,
@@ -8451,7 +8451,7 @@
       "Ling Long Tebie Pian"
     ],
     "averageScore": 74,
-    "popularity": 886,
+    "popularity": 887,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -8551,7 +8551,7 @@
   "134047": {
     "id": 134047,
     "idMal": 41339,
-    "updatedAt": 1798710101,
+    "updatedAt": 1798882969,
     "title": {
       "romaji": "BLUE: line・step・brush",
       "english": null,
@@ -8591,7 +8591,7 @@
       "Blue: Line Step Brush"
     ],
     "averageScore": 58,
-    "popularity": 1386,
+    "popularity": 1387,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -8897,7 +8897,7 @@
   "134101": {
     "id": 134101,
     "idMal": 48965,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Shen Lan Qi Yu Wushuang Zhu",
       "english": "The Land of Miracles",
@@ -8935,7 +8935,7 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 893,
+    "popularity": 895,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -9003,20 +9003,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 145979,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shenlan Qiyu Wushuangzhu",
-              "english": null,
-              "native": "神澜奇域无双珠"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 155839,
@@ -9027,6 +9013,20 @@
               "romaji": "Shen Lan Qi Yu Wushuang Zhu 2",
               "english": null,
               "native": "神澜奇域无双珠 第二季"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 145979,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shenlan Qiyu Wushuangzhu",
+              "english": null,
+              "native": "神澜奇域无双珠"
             }
           }
         }
@@ -9121,7 +9121,7 @@
   "134090": {
     "id": 134090,
     "idMal": 48964,
-    "updatedAt": 1798470061,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "You Yao 2",
       "english": null,
@@ -9161,7 +9161,7 @@
       "Are you OK 2"
     ],
     "averageScore": null,
-    "popularity": 450,
+    "popularity": 451,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -9306,7 +9306,7 @@
   "134168": {
     "id": 134168,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882966,
     "title": {
       "romaji": "Douluo Dalu: Shan Yu Yu Lai",
       "english": null,
@@ -9351,7 +9351,7 @@
       "Soul Land Part 9"
     ],
     "averageScore": 79,
-    "popularity": 1880,
+    "popularity": 1881,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -9622,7 +9622,7 @@
   "134462": {
     "id": 134462,
     "idMal": 51430,
-    "updatedAt": 1798710092,
+    "updatedAt": 1798882959,
     "title": {
       "romaji": "Real Melancholy",
       "english": "Real Melancholy",
@@ -9656,7 +9656,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 63,
-    "popularity": 598,
+    "popularity": 597,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10132,7 +10132,7 @@
   "134089": {
     "id": 134089,
     "idMal": 50657,
-    "updatedAt": 1798364609,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Feng Qi Luoyang: Shen Ji Shaonian",
       "english": "Luoyang",
@@ -10169,7 +10169,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 261,
+    "popularity": 262,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -10390,7 +10390,7 @@
   "134102": {
     "id": 134102,
     "idMal": 50920,
-    "updatedAt": 1798796538,
+    "updatedAt": 1798882968,
     "title": {
       "romaji": "Shi Shaoxia Ganjue Hao Gudan",
       "english": null,
@@ -10428,7 +10428,7 @@
       "Hero Shi Feels Lonely"
     ],
     "averageScore": null,
-    "popularity": 368,
+    "popularity": 369,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",

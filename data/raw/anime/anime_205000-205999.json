@@ -2,7 +2,7 @@
   "205054": {
     "id": 205054,
     "idMal": 63266,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Tensei Akujo no Kuro Rekishi OVA",
       "english": "The Dark History of the Reincarnated Villainess: Yomi, Jealousy, and a Birthday / Iana and Sol's Feverish Day",
@@ -44,7 +44,7 @@
       "The Dark History of the Reincarnated Villainess Episode 13"
     ],
     "averageScore": 70,
-    "popularity": 2752,
+    "popularity": 2759,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -393,7 +393,7 @@
   "205068": {
     "id": 205068,
     "idMal": 64683,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Wollum Jogyonim",
       "english": "One-Room TA",
@@ -433,7 +433,7 @@
       "ワンルームTAさん"
     ],
     "averageScore": 77,
-    "popularity": 5031,
+    "popularity": 5040,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "KR",
@@ -624,7 +624,7 @@
   "205081": {
     "id": 205081,
     "idMal": 63212,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kaguya-sama wa Kokurasetai: Kanketsu-hen",
       "english": null,
@@ -665,7 +665,7 @@
       "Kaguya-sama: Love is War - Final Chapter"
     ],
     "averageScore": null,
-    "popularity": 19945,
+    "popularity": 19981,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -707,20 +707,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 86635,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
-              "english": "Kaguya-sama: Love is War",
-              "native": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 194884,
@@ -731,6 +717,20 @@
               "romaji": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
               "english": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
               "native": "かぐや様は告らせたい 大人への階段"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 86635,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
+              "english": "Kaguya-sama: Love is War",
+              "native": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～"
             }
           }
         }
@@ -744,7 +744,7 @@
   "205130": {
     "id": 205130,
     "idMal": 63215,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Historié",
       "english": null,
@@ -782,7 +782,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 10179,
+    "popularity": 10428,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -841,7 +841,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799425380,
-      "timeUntilAiring": 560052,
+      "timeUntilAiring": 530205,
       "episode": 1
     },
     "relations": {
@@ -1381,7 +1381,7 @@
   "205432": {
     "id": 205432,
     "idMal": 63254,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru 2nd Season",
       "english": null,
@@ -1425,7 +1425,7 @@
       "Yami Healer"
     ],
     "averageScore": null,
-    "popularity": 11153,
+    "popularity": 11174,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1452,6 +1452,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 145950,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru",
+              "english": "The Brilliant Healer's New Life in the Shadows",
+              "native": "一瞬で治療していたのに役立たずと追放された天才治癒師、闇ヒーラーとして楽しく生きる"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 175872,
@@ -1471,20 +1485,6 @@
             "id": 150600,
             "type": "MANGA",
             "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru",
-              "english": "The Brilliant Healer's New Life in the Shadows",
-              "native": "一瞬で治療していたのに役立たずと追放された天才治癒師、闇ヒーラーとして楽しく生きる"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 145950,
-            "type": "MANGA",
-            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer Toshite Tanoshiku Ikiru",
@@ -1624,7 +1624,7 @@
   "205772": {
     "id": 205772,
     "idMal": 63276,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798880775,
     "title": {
       "romaji": "Candy Caries",
       "english": null,
@@ -1660,7 +1660,7 @@
     ],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 868,
+    "popularity": 871,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -1995,7 +1995,7 @@
   "205896": {
     "id": 205896,
     "idMal": 63292,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "english": "Full Clearing Another World under a Goddess with Zero Believers",
@@ -2035,7 +2035,7 @@
       "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
     ],
     "averageScore": 66,
-    "popularity": 34846,
+    "popularity": 35134,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2444,7 +2444,7 @@
   "205909": {
     "id": 205909,
     "idMal": 63293,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Hotaru no Yomeiri",
       "english": "Firefly Wedding",
@@ -2486,7 +2486,7 @@
       "HotaYome"
     ],
     "averageScore": 77,
-    "popularity": 76162,
+    "popularity": 76541,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2606,20 +2606,6 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 218938,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Hotaru no Yomeiri: Choitashi",
-              "english": null,
-              "native": "ホタルの嫁入り ちょいたし"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 221606,
@@ -2630,6 +2616,20 @@
               "romaji": "Hotaru no Yomeiri 2nd Season",
               "english": null,
               "native": "ホタルの嫁入り 第2期"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 218938,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Hotaru no Yomeiri: Choitashi",
+              "english": null,
+              "native": "ホタルの嫁入り ちょいたし"
             }
           }
         }
@@ -3124,7 +3124,7 @@
   "205794": {
     "id": 205794,
     "idMal": null,
-    "updatedAt": 1798707960,
+    "updatedAt": 1798880774,
     "title": {
       "romaji": "BREACH",
       "english": "BREACH",
@@ -3161,7 +3161,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 153,
+    "popularity": 152,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -3291,7 +3291,7 @@
   "205430": {
     "id": 205430,
     "idMal": 63256,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Boukensha License wo Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita no de Nonbiri Jinsei wo Ouka Suru",
       "english": "I Lost My Adventurer's License, but It's Fine Because I Have an Adorable Daughter Now",
@@ -3329,7 +3329,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 4321,
+    "popularity": 4513,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3383,7 +3383,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799074800,
-      "timeUntilAiring": 209472,
+      "timeUntilAiring": 179625,
       "episode": 1
     },
     "relations": {
@@ -3487,7 +3487,7 @@
   "205444": {
     "id": 205444,
     "idMal": 63253,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798880781,
     "title": {
       "romaji": "Majo no Tabitabi Movie",
       "english": null,
@@ -3533,7 +3533,7 @@
       "Странствующая ведьма"
     ],
     "averageScore": null,
-    "popularity": 6049,
+    "popularity": 6061,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3600,12 +3600,12 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
+          "relationType": "SOURCE",
           "node": {
-            "id": 112609,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
+            "id": 98741,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
             "title": {
               "romaji": "Majo no Tabitabi",
               "english": "Wandering Witch: The Journey of Elaina",
@@ -3614,12 +3614,12 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 98741,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "RELEASING",
+            "id": 112609,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
             "title": {
               "romaji": "Majo no Tabitabi",
               "english": "Wandering Witch: The Journey of Elaina",
@@ -3682,7 +3682,7 @@
   "205289": {
     "id": 205289,
     "idMal": 63221,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798880784,
     "title": {
       "romaji": "Norman the Snowman: Kodomo-tachi no Hitotsuboshi",
       "english": null,
@@ -3721,7 +3721,7 @@
       "ノーマン・ザ・スノーマン 3"
     ],
     "averageScore": null,
-    "popularity": 226,
+    "popularity": 232,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -3825,7 +3825,7 @@
   "205290": {
     "id": 205290,
     "idMal": 62728,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798880784,
     "title": {
       "romaji": "Jian Lai 2",
       "english": "Sword of Coming 2nd Season",
@@ -3867,7 +3867,7 @@
       "Sword of Coming 2nd Season "
     ],
     "averageScore": 75,
-    "popularity": 632,
+    "popularity": 635,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -3918,7 +3918,7 @@
   "205375": {
     "id": 205375,
     "idMal": 63235,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798880783,
     "title": {
       "romaji": "Long Zu 3",
       "english": null,
@@ -3963,7 +3963,7 @@
       "Dragon Raja III: The Tide of Dark Moon"
     ],
     "averageScore": null,
-    "popularity": 2269,
+    "popularity": 2274,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -4348,7 +4348,7 @@
   "205905": {
     "id": 205905,
     "idMal": 62340,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Guangyin Zhi Wai",
       "english": "Beyond Time's Gaze",
@@ -4390,7 +4390,7 @@
       "Beyond the Timescape"
     ],
     "averageScore": 79,
-    "popularity": 1494,
+    "popularity": 1498,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -4519,7 +4519,7 @@
   "205966": {
     "id": 205966,
     "idMal": null,
-    "updatedAt": 1798812011,
+    "updatedAt": 1798880769,
     "title": {
       "romaji": "ZERO RISE",
       "english": null,
@@ -4557,7 +4557,7 @@
       "ゼロライズ"
     ],
     "averageScore": null,
-    "popularity": 624,
+    "popularity": 625,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -4678,7 +4678,7 @@
   "205941": {
     "id": 205941,
     "idMal": 61840,
-    "updatedAt": 1798808405,
+    "updatedAt": 1798880770,
     "title": {
       "romaji": "Yuanshen: Chen Jian Xing Lu",
       "english": "Genshin Impact \"Star Odyssey\"",
@@ -4718,7 +4718,7 @@
       "원신 속세를 떠도는 수정별"
     ],
     "averageScore": 70,
-    "popularity": 559,
+    "popularity": 560,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "CN",
@@ -4963,7 +4963,7 @@
   "205374": {
     "id": 205374,
     "idMal": 62702,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Chu Wu",
       "english": "The Crow",
@@ -5002,7 +5002,7 @@
       "คำสาปอีกา"
     ],
     "averageScore": null,
-    "popularity": 439,
+    "popularity": 447,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -5041,7 +5041,7 @@
   "205619": {
     "id": 205619,
     "idMal": 63268,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798880778,
     "title": {
       "romaji": "Koi Shita Hito wa, Imouto no Kawari ni Shindekure to Itta.",
       "english": null,
@@ -5081,7 +5081,7 @@
       "The Person I Loved Asked Me to Die in My Sister's Stead"
     ],
     "averageScore": null,
-    "popularity": 606,
+    "popularity": 608,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -5148,7 +5148,7 @@
   "205154": {
     "id": 205154,
     "idMal": 63222,
-    "updatedAt": 1798794381,
+    "updatedAt": 1798880787,
     "title": {
       "romaji": "Noto Hantou Fukkou Ouen Kikaku",
       "english": null,
@@ -5190,7 +5190,7 @@
       "能登半島復興応援企画—七尾編— "
     ],
     "averageScore": 57,
-    "popularity": 250,
+    "popularity": 252,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -5418,7 +5418,7 @@
   "205372": {
     "id": 205372,
     "idMal": 62685,
-    "updatedAt": 1798792795,
+    "updatedAt": 1798880783,
     "title": {
       "romaji": "Mang Huang Ji (2027)",
       "english": "Mang Wasteland Period",
@@ -5457,7 +5457,7 @@
       "The Desolate Era"
     ],
     "averageScore": null,
-    "popularity": 185,
+    "popularity": 186,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -5715,7 +5715,7 @@
   "205307": {
     "id": 205307,
     "idMal": 63245,
-    "updatedAt": 1798794378,
+    "updatedAt": 1798880784,
     "title": {
       "romaji": "Shirube",
       "english": null,
@@ -5749,7 +5749,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 446,
+    "popularity": 447,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -5843,7 +5843,7 @@
   "205536": {
     "id": 205536,
     "idMal": null,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798880779,
     "title": {
       "romaji": "Kaseijin",
       "english": "Martian",
@@ -5877,7 +5877,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 247,
+    "popularity": 248,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -5927,7 +5927,7 @@
   "205962": {
     "id": 205962,
     "idMal": 63295,
-    "updatedAt": 1798794363,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Starlight Project: Itsuka Dareka ni Todoku ■■■",
       "english": null,
@@ -5966,7 +5966,7 @@
       "Revue Starlight (Shinsaku Animation)"
     ],
     "averageScore": null,
-    "popularity": 3093,
+    "popularity": 3092,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -6044,7 +6044,7 @@
   "205752": {
     "id": 205752,
     "idMal": null,
-    "updatedAt": 1798707960,
+    "updatedAt": 1798880775,
     "title": {
       "romaji": "Overd",
       "english": null,
@@ -6078,7 +6078,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 123,
+    "popularity": 122,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7016,7 +7016,7 @@
   "205278": {
     "id": 205278,
     "idMal": null,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yobi to Amari",
       "english": "Yobi and Amari: Story of Spares",
@@ -7052,7 +7052,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 52,
+    "popularity": 53,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7325,7 +7325,7 @@
   "205907": {
     "id": 205907,
     "idMal": 59637,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Huo Wang",
       "english": "Huo Wang",
@@ -7368,8 +7368,8 @@
       "Dao Gui Yi Xian",
       "道诡异仙"
     ],
-    "averageScore": 66,
-    "popularity": 1179,
+    "averageScore": 64,
+    "popularity": 1206,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -7462,9 +7462,9 @@
       "site": "youtube"
     },
     "nextAiringEpisode": {
-      "airingAt": 1798884000,
-      "timeUntilAiring": 18672,
-      "episode": 7
+      "airingAt": 1799488800,
+      "timeUntilAiring": 593625,
+      "episode": 8
     },
     "relations": {
       "edges": [

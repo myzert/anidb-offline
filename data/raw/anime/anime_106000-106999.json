@@ -2,7 +2,7 @@
   "106320": {
     "id": 106320,
     "idMal": 33750,
-    "updatedAt": 1798848100,
+    "updatedAt": 1798884205,
     "title": {
       "romaji": "Boku no Yayoi-san 2",
       "english": null,
@@ -38,7 +38,7 @@
     ],
     "synonyms": [],
     "averageScore": 53,
-    "popularity": 1322,
+    "popularity": 1323,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -123,7 +123,7 @@
   "106862": {
     "id": 106862,
     "idMal": 38936,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798884188,
     "title": {
       "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note - Hakamori to Neko to Majutsu-shi",
       "english": "Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note - A Grave Keeper, a Cat, and a Mage",
@@ -162,7 +162,7 @@
     ],
     "synonyms": [],
     "averageScore": 70,
-    "popularity": 27886,
+    "popularity": 27893,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -695,7 +695,7 @@
   "106863": {
     "id": 106863,
     "idMal": 38924,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Nekopara",
       "english": "Nekopara",
@@ -733,7 +733,7 @@
     ],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 60897,
+    "popularity": 60918,
     "isAdult": false,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -1696,7 +1696,7 @@
   "106319": {
     "id": 106319,
     "idMal": 38830,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Hachi-nan tte, Sore wa Nai deshou!",
       "english": "The 8th Son? Are You Kidding Me?",
@@ -1735,7 +1735,7 @@
       "ผมเนี่ยนะ...ชายแปด!"
     ],
     "averageScore": 61,
-    "popularity": 87016,
+    "popularity": 87076,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2538,7 +2538,7 @@
   "106509": {
     "id": 106509,
     "idMal": 38793,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Tensei Shitara Slime Datta Ken OVA",
       "english": "That Time I Got Reincarnated as a Slime OAD",
@@ -2585,7 +2585,7 @@
       "Moi, quand je me réincarne en Slime OAD"
     ],
     "averageScore": 73,
-    "popularity": 89356,
+    "popularity": 89396,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2698,20 +2698,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 101280,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Tensei Shitara Slime Datta Ken",
-              "english": "That Time I Got Reincarnated as a Slime",
-              "native": "転生したらスライムだった件"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 86399,
@@ -2720,6 +2706,20 @@
             "status": "RELEASING",
             "title": {
               "romaji": "Tensei Shitara Slime datta Ken",
+              "english": "That Time I Got Reincarnated as a Slime",
+              "native": "転生したらスライムだった件"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 101280,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tensei Shitara Slime Datta Ken",
               "english": "That Time I Got Reincarnated as a Slime",
               "native": "転生したらスライムだった件"
             }
@@ -3601,7 +3601,7 @@
   "106479": {
     "id": 106479,
     "idMal": 38790,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
       "english": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
@@ -3649,7 +3649,7 @@
       "Бофури. Я боюсь боли, так что качаю только защиту"
     ],
     "averageScore": 73,
-    "popularity": 189812,
+    "popularity": 189918,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3804,20 +3804,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 103853,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
-              "english": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
-              "native": "痛いのは嫌なので防御力に極振りしたいと思います。"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 116867,
@@ -3828,6 +3814,20 @@
               "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu. 2",
               "english": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2",
               "native": "痛いのは嫌なので防御力に極振りしたいと思います。2"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 103853,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Itai no wa Iya nano de Bougyoryoku ni Kyokufuri Shitai to Omoimasu.",
+              "english": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense.",
+              "native": "痛いのは嫌なので防御力に極振りしたいと思います。"
             }
           }
         }
@@ -4635,7 +4635,7 @@
   "106578": {
     "id": 106578,
     "idMal": 38866,
-    "updatedAt": 1798848100,
+    "updatedAt": 1798884197,
     "title": {
       "romaji": "Seikatsu Shuukan THE ANIMATION",
       "english": null,
@@ -4671,7 +4671,7 @@
     ],
     "synonyms": [],
     "averageScore": 70,
-    "popularity": 8149,
+    "popularity": 8151,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4921,7 +4921,7 @@
   "106625": {
     "id": 106625,
     "idMal": 38883,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Haikyuu!! TO THE TOP",
       "english": "HAIKYU!! TO THE TOP",
@@ -4964,7 +4964,7 @@
       "排球少年!! 第四季"
     ],
     "averageScore": 83,
-    "popularity": 302339,
+    "popularity": 302465,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5862,7 +5862,7 @@
   "106286": {
     "id": 106286,
     "idMal": 38826,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Tenki no Ko",
       "english": "Weathering With You",
@@ -5909,7 +5909,7 @@
       "Дитя погоды"
     ],
     "averageScore": 81,
-    "popularity": 369002,
+    "popularity": 369144,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6699,7 +6699,7 @@
   "106240": {
     "id": 106240,
     "idMal": 38816,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "HELLO WORLD",
       "english": null,
@@ -6740,7 +6740,7 @@
       "ハロー・ワールド"
     ],
     "averageScore": 73,
-    "popularity": 100207,
+    "popularity": 100240,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -6846,6 +6846,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "ADAPTATION",
+          "node": {
+            "id": 110599,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "HELLO WORLD",
+              "english": "HELLO WORLD: The Manga",
+              "native": "HELLO WORLD"
+            }
+          }
+        },
+        {
           "relationType": "SPIN_OFF",
           "node": {
             "id": 111733,
@@ -6870,20 +6884,6 @@
               "romaji": "Hello (LoveCome) World",
               "english": null,
               "native": "はろー（らぶこめ）わーるど"
-            }
-          }
-        },
-        {
-          "relationType": "ADAPTATION",
-          "node": {
-            "id": 110599,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "HELLO WORLD",
-              "english": "HELLO WORLD: The Manga",
-              "native": "HELLO WORLD"
             }
           }
         },
@@ -7122,7 +7122,7 @@
   "106051": {
     "id": 106051,
     "idMal": 38787,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Senryuu Shoujo",
       "english": "Senryu Girl",
@@ -7160,7 +7160,7 @@
     ],
     "synonyms": [],
     "averageScore": 71,
-    "popularity": 57897,
+    "popularity": 57908,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -7728,7 +7728,7 @@
   "106495": {
     "id": 106495,
     "idMal": 30514,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884200,
     "title": {
       "romaji": "Nisekoimonogatari",
       "english": "Nisekoimonogatari",
@@ -7764,7 +7764,7 @@
     ],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 13095,
+    "popularity": 13097,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -7926,7 +7926,7 @@
   "106503": {
     "id": 106503,
     "idMal": 38853,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884199,
     "title": {
       "romaji": "EX-ARM",
       "english": "EX-ARM",
@@ -7965,7 +7965,7 @@
       "Экс-Арм"
     ],
     "averageScore": 21,
-    "popularity": 25927,
+    "popularity": 25932,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8513,7 +8513,7 @@
   "106918": {
     "id": 106918,
     "idMal": 38959,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note",
       "english": "Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note",
@@ -8554,7 +8554,7 @@
       "Досье лорда Эль-Меллоя II"
     ],
     "averageScore": 73,
-    "popularity": 55622,
+    "popularity": 55637,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -8690,20 +8690,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 106862,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note - Hakamori to Neko to Majutsu-shi",
-              "english": "Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note - A Grave Keeper, a Cat, and a Mage",
-              "native": "ロード・エルメロイⅡ世の事件簿 {魔眼蒐集列車} Grace note 墓守と猫と魔術師"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 87197,
@@ -8718,16 +8704,16 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "PREQUEL",
           "node": {
-            "id": 103075,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
+            "id": 106862,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
             "title": {
-              "romaji": "Lord El-Melloi II-sei no Jikenbo",
-              "english": null,
-              "native": "ロード・エルメロイII世の事件簿"
+              "romaji": "Lord El-Melloi II-sei no Jikenbo: \"Rail Zeppelin\" Grace note - Hakamori to Neko to Majutsu-shi",
+              "english": "Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note - A Grave Keeper, a Cat, and a Mage",
+              "native": "ロード・エルメロイⅡ世の事件簿 {魔眼蒐集列車} Grace note 墓守と猫と魔術師"
             }
           }
         },
@@ -8756,6 +8742,20 @@
               "romaji": "Fate/Zero 2nd Season",
               "english": "Fate/Zero Season 2",
               "native": "Fate/Zero 2ndシーズン"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 103075,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Lord El-Melloi II-sei no Jikenbo",
+              "english": null,
+              "native": "ロード・エルメロイII世の事件簿"
             }
           }
         }
@@ -9605,7 +9605,7 @@
   "106967": {
     "id": 106967,
     "idMal": 38935,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Miru Tights",
       "english": null,
@@ -9645,7 +9645,7 @@
       "丝袜视界"
     ],
     "averageScore": 61,
-    "popularity": 50389,
+    "popularity": 50405,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -9716,20 +9716,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 110738,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Miru Tights: Cosplay Satsuei Tights",
-              "english": null,
-              "native": "みるタイツ コスプレ撮影タイツ"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 113534,
@@ -9740,6 +9726,20 @@
               "romaji": "Miru Tights Special Booklet",
               "english": null,
               "native": "Miru Tights Special Booklet"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 110738,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Miru Tights: Cosplay Satsuei Tights",
+              "english": null,
+              "native": "みるタイツ コスプレ撮影タイツ"
             }
           }
         }
@@ -9934,7 +9934,7 @@
   "106206": {
     "id": 106206,
     "idMal": 38770,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798884210,
     "title": {
       "romaji": "Meitantei Conan: Konjou no Fist",
       "english": "Detective Conan: The Fist of Blue Sapphire",
@@ -9982,7 +9982,7 @@
       "Case Closed: The Fist of Blue Sapphire"
     ],
     "averageScore": 77,
-    "popularity": 10200,
+    "popularity": 10204,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10073,20 +10073,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 235,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Meitantei Conan",
-              "english": "Detective Conan",
-              "native": "名探偵コナン"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 218560,
@@ -10097,6 +10083,20 @@
               "romaji": "Meitantei Conan: Konjou no Fist",
               "english": null,
               "native": "名探偵コナン 紺青の拳"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 235,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Meitantei Conan",
+              "english": "Detective Conan",
+              "native": "名探偵コナン"
             }
           }
         }
@@ -10699,7 +10699,7 @@
   "106165": {
     "id": 106165,
     "idMal": 38797,
-    "updatedAt": 1798797780,
+    "updatedAt": 1798884211,
     "title": {
       "romaji": "Papa Datte, Shitai",
       "english": "Even a Dad Still Wants It...",
@@ -10740,7 +10740,7 @@
       "Hasta un Padre Merece..."
     ],
     "averageScore": 53,
-    "popularity": 6031,
+    "popularity": 6034,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -10985,7 +10985,7 @@
   "106223": {
     "id": 106223,
     "idMal": 38768,
-    "updatedAt": 1798826405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Black Clover: All Mahou Kishi Kanshasai",
       "english": "Black Clover: The All Magic Knights Thanksgiving Festa",
@@ -11027,7 +11027,7 @@
       "JSAF2018 オール魔法騎士感謝祭"
     ],
     "averageScore": 62,
-    "popularity": 11440,
+    "popularity": 11446,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -11690,7 +11690,7 @@
   "106287": {
     "id": 106287,
     "idMal": 37966,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798884206,
     "title": {
       "romaji": "Pocket Monsters: Mewtwo no Gyakushuu EVOLUTION",
       "english": "Pokémon: Mewtwo Strikes Back—Evolution",
@@ -11739,7 +11739,7 @@
       "Pokémon: Mewtwo slår tillbaka – Evolution"
     ],
     "averageScore": 62,
-    "popularity": 10712,
+    "popularity": 10716,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -11813,16 +11813,16 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "ADAPTATION",
           "node": {
-            "id": 528,
-            "type": "ANIME",
-            "format": "MOVIE",
+            "id": 114318,
+            "type": "MANGA",
+            "format": "MANGA",
             "status": "FINISHED",
             "title": {
-              "romaji": "Pocket Monsters: Mewtwo no Gyakushuu",
-              "english": "Pokémon: The First Movie",
-              "native": "ポケットモンスター ミュウツーの逆襲"
+              "romaji": "Pocket Monsters: Mewtwo no Gyakushuu Evolution",
+              "english": "Pokémon: Mewtwo Strikes Back—Evolution",
+              "native": "ポケットモンスター ミュウツーの逆襲 EVOLUTION"
             }
           }
         },
@@ -11841,16 +11841,16 @@
           }
         },
         {
-          "relationType": "ADAPTATION",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 114318,
-            "type": "MANGA",
-            "format": "MANGA",
+            "id": 528,
+            "type": "ANIME",
+            "format": "MOVIE",
             "status": "FINISHED",
             "title": {
-              "romaji": "Pocket Monsters: Mewtwo no Gyakushuu Evolution",
-              "english": "Pokémon: Mewtwo Strikes Back—Evolution",
-              "native": "ポケットモンスター ミュウツーの逆襲 EVOLUTION"
+              "romaji": "Pocket Monsters: Mewtwo no Gyakushuu",
+              "english": "Pokémon: The First Movie",
+              "native": "ポケットモンスター ミュウツーの逆襲"
             }
           }
         }
@@ -12601,7 +12601,7 @@
   "106494": {
     "id": 106494,
     "idMal": 38815,
-    "updatedAt": 1798797768,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Aggressive Retsuko: We Wish You A Metal Christmas",
       "english": "Aggretsuko: We Wish You A Metal Christmas",
@@ -12643,7 +12643,7 @@
       "Aggretsuko: Wesołych Świąt i metalowego Nowego Roku"
     ],
     "averageScore": 71,
-    "popularity": 15494,
+    "popularity": 15498,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -13097,7 +13097,7 @@
   "106893": {
     "id": 106893,
     "idMal": 38940,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Cop Craft",
       "english": "Cop Craft",
@@ -13138,7 +13138,7 @@
       "COP CRAFT มือปราบ 2 โลก"
     ],
     "averageScore": 64,
-    "popularity": 39700,
+    "popularity": 39713,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -13686,7 +13686,7 @@
   "106579": {
     "id": 106579,
     "idMal": 38865,
-    "updatedAt": 1798797765,
+    "updatedAt": 1798884197,
     "title": {
       "romaji": "Bitch Gakuen ga Seijun na Hazu ga Nai!!? The Animation",
       "english": null,
@@ -13722,7 +13722,7 @@
     ],
     "synonyms": [],
     "averageScore": 60,
-    "popularity": 1645,
+    "popularity": 1646,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -13868,7 +13868,7 @@
   "106154": {
     "id": 106154,
     "idMal": 38799,
-    "updatedAt": 1798819206,
+    "updatedAt": 1798884212,
     "title": {
       "romaji": "Koukaku Kidoutai: SAC_2045",
       "english": "Ghost in the Shell: SAC_2045",
@@ -13909,7 +13909,7 @@
       "โกสต์ อิน เดอะ เชลล์: SAC_2045"
     ],
     "averageScore": 62,
-    "popularity": 13576,
+    "popularity": 13583,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14549,7 +14549,7 @@
   "106493": {
     "id": 106493,
     "idMal": 38530,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798884200,
     "title": {
       "romaji": "Doraemon: Nobita no Getsumen Tansa-ki",
       "english": "Doraemon the Movie 2019: Nobita's Chronicle of the Moon Exploration",
@@ -14589,7 +14589,7 @@
       "โดราเอมอน เดอะ มูฟวี่ ตอน โนบิตะสำรวจดินแดนจันทรา"
     ],
     "averageScore": 72,
-    "popularity": 2364,
+    "popularity": 2366,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14819,7 +14819,7 @@
   "106506": {
     "id": 106506,
     "idMal": 37755,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884199,
     "title": {
       "romaji": "Golden Kamuy: Golden Douga Gekijou",
       "english": null,
@@ -14859,7 +14859,7 @@
       "Golden Kamuy Short Anime: Golden Douga Gekijou"
     ],
     "averageScore": 63,
-    "popularity": 3298,
+    "popularity": 3299,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -14956,20 +14956,6 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 154125,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Golden Kamuy: Golden Douga Gekijou Specials",
-              "english": null,
-              "native": "ゴールデンカムイ 「ゴールデン道画劇場」 Specials"
-            }
-          }
-        },
-        {
           "relationType": "PARENT",
           "node": {
             "id": 142343,
@@ -14980,6 +14966,20 @@
               "romaji": "Golden Kamuy 4th Season",
               "english": "Golden Kamuy Season 4",
               "native": "ゴールデンカムイ 第四期"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 154125,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Golden Kamuy: Golden Douga Gekijou Specials",
+              "english": null,
+              "native": "ゴールデンカムイ 「ゴールデン道画劇場」 Specials"
             }
           }
         }
@@ -15476,7 +15476,7 @@
   "106169": {
     "id": 106169,
     "idMal": 38431,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798884211,
     "title": {
       "romaji": "PERSONA5 the Animation: Dark Sun...",
       "english": "PERSONA5 the Animation: Dark Sun...",
@@ -15514,7 +15514,7 @@
     ],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 14307,
+    "popularity": 14311,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -16142,7 +16142,7 @@
   "106896": {
     "id": 106896,
     "idMal": 38431,
-    "updatedAt": 1798808405,
+    "updatedAt": 1798884187,
     "title": {
       "romaji": "PERSONA5 the Animation: Stars and Ours",
       "english": "PERSONA5 the Animation: Stars and Ours",
@@ -16541,7 +16541,7 @@
   "106239": {
     "id": 106239,
     "idMal": 38814,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798884209,
     "title": {
       "romaji": "Nobunaga-sensei no Osanazuma",
       "english": "Nobunaga teacher's young bride",
@@ -16582,7 +16582,7 @@
       "La novia del maestro Nobunaga"
     ],
     "averageScore": 48,
-    "popularity": 24046,
+    "popularity": 24059,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -17179,7 +17179,7 @@
   "106149": {
     "id": 106149,
     "idMal": 38798,
-    "updatedAt": 1798797780,
+    "updatedAt": 1798884212,
     "title": {
       "romaji": "Tsuma ga Kirei ni Natta Wake",
       "english": null,
@@ -17439,7 +17439,7 @@
   "106915": {
     "id": 106915,
     "idMal": 38958,
-    "updatedAt": 1798797755,
+    "updatedAt": 1798884186,
     "title": {
       "romaji": "Manga de Wakaru! Fate/Grand Order",
       "english": "Learning with Manga! Fate/Grand Order",
@@ -17480,7 +17480,7 @@
       "Learning with Manga! FGO"
     ],
     "averageScore": 74,
-    "popularity": 8891,
+    "popularity": 8890,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -18105,7 +18105,7 @@
   "106894": {
     "id": 106894,
     "idMal": 38920,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798884187,
     "title": {
       "romaji": "Kochoki: Wakaki Nobunaga",
       "english": "Kochoki",
@@ -18144,7 +18144,7 @@
     ],
     "synonyms": [],
     "averageScore": 61,
-    "popularity": 8539,
+    "popularity": 8540,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -19072,7 +19072,7 @@
   "106568": {
     "id": 106568,
     "idMal": 38860,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884197,
     "title": {
       "romaji": "BAKUMATSU Crisis",
       "english": "BAKUMATSU Crisis",
@@ -19108,7 +19108,7 @@
     ],
     "synonyms": [],
     "averageScore": 51,
-    "popularity": 3150,
+    "popularity": 3153,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -19766,7 +19766,7 @@
   "106921": {
     "id": 106921,
     "idMal": null,
-    "updatedAt": 1798711301,
+    "updatedAt": 1798884186,
     "title": {
       "romaji": "Tokyo Ghetto",
       "english": "Tokyo Ghetto",
@@ -19802,7 +19802,7 @@
     ],
     "synonyms": [],
     "averageScore": 76,
-    "popularity": 1328,
+    "popularity": 1329,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -19885,7 +19885,7 @@
   "106246": {
     "id": 106246,
     "idMal": 38824,
-    "updatedAt": 1798761689,
+    "updatedAt": 1798884209,
     "title": {
       "romaji": "Baby I Love You Daze",
       "english": null,
@@ -19924,7 +19924,7 @@
       "ロッテ×BUMP OF CHICKEN "
     ],
     "averageScore": 73,
-    "popularity": 5698,
+    "popularity": 5701,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -19978,7 +19978,7 @@
   "106146": {
     "id": 106146,
     "idMal": 38181,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798884212,
     "title": {
       "romaji": "CHAINSAW BUNNY",
       "english": null,
@@ -20016,7 +20016,7 @@
     ],
     "synonyms": [],
     "averageScore": 49,
-    "popularity": 2389,
+    "popularity": 2390,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -20178,7 +20178,7 @@
   "106433": {
     "id": 106433,
     "idMal": 38851,
-    "updatedAt": 1798538579,
+    "updatedAt": 1798884202,
     "title": {
       "romaji": "Virtual-san wa Miteiru",
       "english": "VIRTUALSAN - LOOKING",
@@ -20215,7 +20215,7 @@
     ],
     "synonyms": [],
     "averageScore": 45,
-    "popularity": 4277,
+    "popularity": 4278,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -20311,20 +20311,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 115931,
-            "type": "ANIME",
-            "format": "MUSIC",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Hitogata",
-              "english": null,
-              "native": "ヒトガタ"
-            }
-          }
-        },
-        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 117396,
@@ -20377,6 +20363,20 @@
               "romaji": "Lunatic Wars",
               "english": null,
               "native": "ルナティックウォーズ"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 115931,
+            "type": "ANIME",
+            "format": "MUSIC",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Hitogata",
+              "english": null,
+              "native": "ヒトガタ"
             }
           }
         }
@@ -21081,7 +21081,7 @@
   "106492": {
     "id": 106492,
     "idMal": 23933,
-    "updatedAt": 1798797768,
+    "updatedAt": 1798884200,
     "title": {
       "romaji": "Kyutai Panic Adventure!",
       "english": null,
@@ -21120,7 +21120,7 @@
       "Сфера панического приключения"
     ],
     "averageScore": 43,
-    "popularity": 1174,
+    "popularity": 1175,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -21138,6 +21138,20 @@
     "nextAiringEpisode": null,
     "relations": {
       "edges": [
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 107256,
+            "type": "ANIME",
+            "format": "SPECIAL",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kyutai Panic Adventure Returns!!!",
+              "english": null,
+              "native": "球体パニックアドベンチャーリターンズ!!!"
+            }
+          }
+        },
         {
           "relationType": "CHARACTER",
           "node": {
@@ -21177,20 +21191,6 @@
               "romaji": "ONE PIECE",
               "english": "ONE PIECE",
               "native": "ONE PIECE"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 107256,
-            "type": "ANIME",
-            "format": "SPECIAL",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kyutai Panic Adventure Returns!!!",
-              "english": null,
-              "native": "球体パニックアドベンチャーリターンズ!!!"
             }
           }
         }
@@ -21809,7 +21809,7 @@
   "106499": {
     "id": 106499,
     "idMal": 34325,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798884200,
     "title": {
       "romaji": "Pocket Monsters XY&Z Tokubetsu-hen",
       "english": "Pokémon the Series: XYZ Specials",
@@ -21852,7 +21852,7 @@
       "A Lenda de X, Y e Z!"
     ],
     "averageScore": 69,
-    "popularity": 5055,
+    "popularity": 5058,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -22199,7 +22199,7 @@
   "106508": {
     "id": 106508,
     "idMal": 38719,
-    "updatedAt": 1798538576,
+    "updatedAt": 1798884199,
     "title": {
       "romaji": "Fight League: Gear Gadget Generators",
       "english": "Fight League: Gear Gadget Generators",
@@ -22238,7 +22238,7 @@
     ],
     "synonyms": [],
     "averageScore": 53,
-    "popularity": 1948,
+    "popularity": 1949,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -22440,7 +22440,7 @@
   "106571": {
     "id": 106571,
     "idMal": 39663,
-    "updatedAt": 1798624985,
+    "updatedAt": 1798884197,
     "title": {
       "romaji": "Hi no Tori: Dogo Onsen-hen",
       "english": null,
@@ -22477,7 +22477,7 @@
       "Dogo REBORN Project"
     ],
     "averageScore": 45,
-    "popularity": 691,
+    "popularity": 692,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -22995,7 +22995,7 @@
   "106690": {
     "id": 106690,
     "idMal": 38895,
-    "updatedAt": 1798797761,
+    "updatedAt": 1798884193,
     "title": {
       "romaji": "DOUBLE DECKER! Doug & Kirill: EXTRA",
       "english": "DOUBLE DECKER! DOUG & KIRILL EX",
@@ -23038,7 +23038,7 @@
       "DOUBLE DECKER! DOUG & KIRILL: Detective Buzz-Cut and the Steamy Murder Mystery Case!"
     ],
     "averageScore": 67,
-    "popularity": 2369,
+    "popularity": 2371,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -23404,7 +23404,7 @@
   "106750": {
     "id": 106750,
     "idMal": 38915,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Kyochuu Rettou",
       "english": "The Island of Giant Insects",
@@ -23447,7 +23447,7 @@
       "Kyochu Retto"
     ],
     "averageScore": 37,
-    "popularity": 7962,
+    "popularity": 7965,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -23861,7 +23861,7 @@
   "106858": {
     "id": 106858,
     "idMal": 38672,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798884189,
     "title": {
       "romaji": "Precure Miracle Universe",
       "english": null,
@@ -23901,7 +23901,7 @@
       "Movie Precure Miracle Universe"
     ],
     "averageScore": 64,
-    "popularity": 2234,
+    "popularity": 2236,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -24863,7 +24863,7 @@
   "106895": {
     "id": 106895,
     "idMal": 31593,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798884187,
     "title": {
       "romaji": "Rokka no Yuusha Picture Drama",
       "english": "Rokka: Braves of the Six Flowers Picture Drama",
@@ -24902,7 +24902,7 @@
     ],
     "synonyms": [],
     "averageScore": 59,
-    "popularity": 3584,
+    "popularity": 3585,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -25120,7 +25120,7 @@
   "106927": {
     "id": 106927,
     "idMal": 35390,
-    "updatedAt": 1798819206,
+    "updatedAt": 1798884186,
     "title": {
       "romaji": "Osekisho",
       "english": "At the Border Checkpoint",
@@ -25154,7 +25154,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 31,
-    "popularity": 492,
+    "popularity": 493,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -25740,7 +25740,7 @@
   "106215": {
     "id": 106215,
     "idMal": 38473,
-    "updatedAt": 1798538588,
+    "updatedAt": 1798884210,
     "title": {
       "romaji": "Itsuka Aeru Kimi ni",
       "english": null,
@@ -25777,7 +25777,7 @@
     ],
     "synonyms": [],
     "averageScore": 51,
-    "popularity": 1229,
+    "popularity": 1230,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -26320,7 +26320,7 @@
   "106570": {
     "id": 106570,
     "idMal": 38678,
-    "updatedAt": 1798538574,
+    "updatedAt": 1798884197,
     "title": {
       "romaji": "Kimi no Matsu Basho e",
       "english": null,
@@ -26361,7 +26361,7 @@
       "Kimi no Matsu Mirai e"
     ],
     "averageScore": 53,
-    "popularity": 809,
+    "popularity": 810,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -27080,7 +27080,7 @@
   "106542": {
     "id": 106542,
     "idMal": 30896,
-    "updatedAt": 1798797766,
+    "updatedAt": 1798884198,
     "title": {
       "romaji": "Love Live School idol project!: μ's →NEXT LoveLive! 2014 - ENDLESS PARADE Encore Animation 0209Ver.",
       "english": null,
@@ -27118,7 +27118,7 @@
       " Encore Animation 0209Ver. "
     ],
     "averageScore": 63,
-    "popularity": 1909,
+    "popularity": 1908,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -27283,7 +27283,7 @@
   "106923": {
     "id": 106923,
     "idMal": 39944,
-    "updatedAt": 1798797754,
+    "updatedAt": 1798884186,
     "title": {
       "romaji": "TOKIMEKI Runners",
       "english": null,
@@ -27319,7 +27319,7 @@
       "Love Live! Perfect Dream Project TOKIMEKI Runners"
     ],
     "averageScore": 68,
-    "popularity": 2178,
+    "popularity": 2176,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -28053,7 +28053,7 @@
   "106438": {
     "id": 106438,
     "idMal": 38403,
-    "updatedAt": 1798538579,
+    "updatedAt": 1798884202,
     "title": {
       "romaji": "Chuusotsu Worker kara Hajimeru Koukou Seikatsu",
       "english": null,
@@ -28093,7 +28093,7 @@
       "中卒労働者〈ワーカー〉から始める高校生活"
     ],
     "averageScore": null,
-    "popularity": 464,
+    "popularity": 465,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -28331,7 +28331,7 @@
   "106507": {
     "id": 106507,
     "idMal": 27589,
-    "updatedAt": 1798624987,
+    "updatedAt": 1798884199,
     "title": {
       "romaji": "47 Todoufuken",
       "english": null,
@@ -29585,7 +29585,7 @@
   "106607": {
     "id": 106607,
     "idMal": 38881,
-    "updatedAt": 1798538573,
+    "updatedAt": 1798884196,
     "title": {
       "romaji": "Jimoto ga Japan",
       "english": "I'm From Japan",
@@ -29622,7 +29622,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 676,
+    "popularity": 677,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -30260,7 +30260,7 @@
   "106606": {
     "id": 106606,
     "idMal": 33119,
-    "updatedAt": 1798819206,
+    "updatedAt": 1798884196,
     "title": {
       "romaji": "Tokyogurashi!",
       "english": null,
@@ -30410,7 +30410,7 @@
   "106674": {
     "id": 106674,
     "idMal": 38803,
-    "updatedAt": 1798711319,
+    "updatedAt": 1798884193,
     "title": {
       "romaji": "Anima Yell! Ouen Douga",
       "english": null,
@@ -30448,7 +30448,7 @@
     ],
     "synonyms": [],
     "averageScore": 52,
-    "popularity": 920,
+    "popularity": 922,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",

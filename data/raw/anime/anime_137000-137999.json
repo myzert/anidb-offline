@@ -2,7 +2,7 @@
   "137337": {
     "id": 137337,
     "idMal": 49521,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882870,
     "title": {
       "romaji": "Non Non Biyori: Nonstop - Bukatsu wo Ganbatta",
       "english": "Non Non Biyori Nonstop: Our Club Worked Hard",
@@ -42,7 +42,7 @@
       "のんのんびより のんすとっぷ OAD"
     ],
     "averageScore": 80,
-    "popularity": 11334,
+    "popularity": 11341,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -95,20 +95,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 109403,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Non Non Biyori: Nonstop",
-              "english": "Non Non Biyori Nonstop",
-              "native": "のんのんびより のんすとっぷ"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 134719,
@@ -119,6 +105,20 @@
               "romaji": "Non Non Biyori Remember",
               "english": null,
               "native": "のんのんびより りめんばー"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 109403,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Non Non Biyori: Nonstop",
+              "english": "Non Non Biyori Nonstop",
+              "native": "のんのんびより のんすとっぷ"
             }
           }
         }
@@ -497,7 +497,7 @@
   "137653": {
     "id": 137653,
     "idMal": 55809,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Xian Ni",
       "english": "Renegade Immortal",
@@ -538,7 +538,7 @@
       "Pemberontak Abadi"
     ],
     "averageScore": 83,
-    "popularity": 7221,
+    "popularity": 7234,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -589,7 +589,7 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1799028000,
-      "timeUntilAiring": 162752,
+      "timeUntilAiring": 132985,
       "episode": 174
     },
     "relations": {
@@ -759,7 +759,7 @@
   "137671": {
     "id": 137671,
     "idMal": 51289,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Zhe Tian",
       "english": "Shrouding the Heavens",
@@ -799,7 +799,7 @@
       "Shrounding the Heavens"
     ],
     "averageScore": 75,
-    "popularity": 2216,
+    "popularity": 2218,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -975,7 +975,7 @@
   "137909": {
     "id": 137909,
     "idMal": 49612,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
       "english": "Ningen Fushin: Adventurers Who Don’t Believe in Humanity Will Save the World",
@@ -1016,7 +1016,7 @@
       "Tampaknya para Petualang Misantropis Akan Menyelamatkan Dunia"
     ],
     "averageScore": 62,
-    "popularity": 72267,
+    "popularity": 72304,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -1112,11 +1112,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 114627,
+            "id": 137910,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "FINISHED",
             "title": {
               "romaji": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
@@ -1126,11 +1126,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 137910,
+            "id": 114627,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "FINISHED",
             "title": {
               "romaji": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
@@ -1704,7 +1704,7 @@
   "137683": {
     "id": 137683,
     "idMal": 51836,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Douluo Dalu 2: Jueshi Tangmen",
       "english": "Soul Land 2: The Peerless Tang Clan",
@@ -1747,7 +1747,7 @@
       "Soul Land 2: Peerless Tang Sect"
     ],
     "averageScore": 78,
-    "popularity": 3245,
+    "popularity": 3253,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -1793,25 +1793,11 @@
     "trailer": null,
     "nextAiringEpisode": {
       "airingAt": 1799460000,
-      "timeUntilAiring": 594750,
+      "timeUntilAiring": 564985,
       "episode": 187
     },
     "relations": {
       "edges": [
-        {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 86558,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Douluo Dalu II: Jueshi Tangmen",
-              "english": "Soul Land 2: The Unrivaled Tang Sect",
-              "native": "斗罗大陆2 绝世唐门"
-            }
-          }
-        },
         {
           "relationType": "PREQUEL",
           "node": {
@@ -1827,20 +1813,6 @@
           }
         },
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 195879,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shen Yin Wangzuo Movie: Yi Lai Ke Si Chuanqi",
-              "english": null,
-              "native": "神印王座剧场版 伊莱克斯传奇"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 206876,
@@ -1851,6 +1823,34 @@
               "romaji": "Douluo Dalu: Shenjie Chuanshuo",
               "english": null,
               "native": "斗罗大陆之神界传说"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 86558,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Douluo Dalu II: Jueshi Tangmen",
+              "english": "Soul Land 2: The Unrivaled Tang Sect",
+              "native": "斗罗大陆2 绝世唐门"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 195879,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shen Yin Wangzuo Movie: Yi Lai Ke Si Chuanqi",
+              "english": null,
+              "native": "神印王座剧场版 伊莱克斯传奇"
             }
           }
         }
@@ -2009,7 +2009,7 @@
   "137667": {
     "id": 137667,
     "idMal": 49818,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Guimi Zhi Zhu: Xiaochou Pian",
       "english": "Lord of Mysteries",
@@ -2059,7 +2059,7 @@
       "LoM"
     ],
     "averageScore": 85,
-    "popularity": 127272,
+    "popularity": 127474,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -2255,6 +2255,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 206874,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "NOT_YET_RELEASED",
+            "title": {
+              "romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
+              "english": "Lord of Mysteries Season 2",
+              "native": "诡秘之主 无面人篇​"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 125291,
@@ -2293,20 +2307,6 @@
               "romaji": "Guimi Zhi Zhu Specials",
               "english": "Lord of Mysteries Specials",
               "native": "诡秘之主 特别篇"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 206874,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "NOT_YET_RELEASED",
-            "title": {
-              "romaji": "Guimi Zhi Zhu: Wu Mian Ren Pian",
-              "english": "Lord of Mysteries Season 2",
-              "native": "诡秘之主 无面人篇​"
             }
           }
         },
@@ -2760,7 +2760,7 @@
   "137908": {
     "id": 137908,
     "idMal": 49613,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Chiyu Mahou no Machigatta Tsukaikata",
       "english": "The Wrong Way to Use Healing Magic",
@@ -2803,7 +2803,7 @@
       "الطريقة الخاطئة لاستخدام سحر الشفاء"
     ],
     "averageScore": 75,
-    "popularity": 138504,
+    "popularity": 138633,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2921,20 +2921,6 @@
           }
         },
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 99775,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Chiyu Mahou no Machigatta Tsukaikata: Senjou wo Kakeru Kaifuku Youin",
-              "english": "The Wrong Way to Use Healing Magic",
-              "native": "治癒魔法の間違った使い方 ~戦場を駆ける回復要員~"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 179981,
@@ -2945,6 +2931,20 @@
               "romaji": "Chiyu Mahou no Machigatta Tsukaikata 2nd Season",
               "english": "The Wrong Way to Use Healing Magic Season 2",
               "native": "治癒魔法の間違った使い方 第2期"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 99775,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Chiyu Mahou no Machigatta Tsukaikata: Senjou wo Kakeru Kaifuku Youin",
+              "english": "The Wrong Way to Use Healing Magic",
+              "native": "治癒魔法の間違った使い方 ~戦場を駆ける回復要員~"
             }
           }
         }
@@ -3788,7 +3788,7 @@
   "137281": {
     "id": 137281,
     "idMal": 49520,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Aharen-san wa Hakarenai",
       "english": "Aharen-san wa Hakarenai",
@@ -3829,7 +3829,7 @@
       "Aharen Is Unfathomable"
     ],
     "averageScore": 71,
-    "popularity": 133413,
+    "popularity": 133481,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3964,20 +3964,6 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 147728,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Aharen-san wa Hakarenai Mini",
-              "english": null,
-              "native": "阿波連さんははかれない ミニ"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 179979,
@@ -3988,6 +3974,20 @@
               "romaji": "Aharen-san wa Hakarenai Season 2",
               "english": "Aharen-san wa Hakarenai Season 2",
               "native": "阿波連さんははかれない season2"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 147728,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Aharen-san wa Hakarenai Mini",
+              "english": null,
+              "native": "阿波連さんははかれない ミニ"
             }
           }
         }
@@ -4524,7 +4524,7 @@
   "137662": {
     "id": 137662,
     "idMal": 62927,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Fangkai Nage Nüwu",
       "english": "Release that Witch",
@@ -4565,7 +4565,7 @@
       "Fangkai Nage Nuwu"
     ],
     "averageScore": 80,
-    "popularity": 20160,
+    "popularity": 20190,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -4760,7 +4760,7 @@
   "137822": {
     "id": 137822,
     "idMal": 49596,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Blue Lock",
       "english": "BLUE LOCK",
@@ -4801,7 +4801,7 @@
       " بلو لوك"
     ],
     "averageScore": 79,
-    "popularity": 342229,
+    "popularity": 342437,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5736,7 +5736,7 @@
   "137633": {
     "id": 137633,
     "idMal": 49556,
-    "updatedAt": 1798796435,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Love All Play",
       "english": "Love All Play",
@@ -5772,7 +5772,7 @@
     ],
     "synonyms": [],
     "averageScore": 62,
-    "popularity": 14183,
+    "popularity": 14187,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -6335,7 +6335,7 @@
   "137819": {
     "id": 137819,
     "idMal": 49590,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Yojouhan Time Machine Blues",
       "english": "The Tatami Time Machine Blues",
@@ -6379,7 +6379,7 @@
       "Tatami: La máquina del tiempo"
     ],
     "averageScore": 81,
-    "popularity": 26448,
+    "popularity": 26453,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -7219,7 +7219,7 @@
   "137309": {
     "id": 137309,
     "idMal": 49515,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882871,
     "title": {
       "romaji": "Digimon Ghost Game",
       "english": "Digimon Ghost Game",
@@ -7260,7 +7260,7 @@
     ],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 9319,
+    "popularity": 9322,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -8221,7 +8221,7 @@
   "137804": {
     "id": 137804,
     "idMal": 49483,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kobayashi-san Chi no Maidragon S: Mini Dra EX",
       "english": "Miss Kobayashi's Dragon Maid S: Miniature Dragon EX",
@@ -8261,7 +8261,7 @@
       "Mini Dragon EX"
     ],
     "averageScore": 72,
-    "popularity": 14788,
+    "popularity": 14790,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -8597,7 +8597,7 @@
   "137740": {
     "id": 137740,
     "idMal": 49587,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Wan Sheng Jie 3",
       "english": "All Saints Street 3",
@@ -8636,7 +8636,7 @@
     ],
     "synonyms": [],
     "averageScore": 79,
-    "popularity": 4464,
+    "popularity": 4469,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -8774,20 +8774,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 122497,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Wan Sheng Jie 2",
-              "english": "All Saints Street 2",
-              "native": "万圣街 2"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 118367,
@@ -8798,6 +8784,20 @@
               "romaji": "Wan Sheng Jie",
               "english": null,
               "native": "万圣街"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 122497,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Wan Sheng Jie 2",
+              "english": "All Saints Street 2",
+              "native": "万圣街 2"
             }
           }
         },
@@ -9267,7 +9267,7 @@
   "137726": {
     "id": 137726,
     "idMal": 49572,
-    "updatedAt": 1798812010,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Quanzhi Fashi 6",
       "english": null,
@@ -9308,7 +9308,7 @@
       "Full-Time Magister Ⅵ"
     ],
     "averageScore": 70,
-    "popularity": 7511,
+    "popularity": 7514,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -9392,7 +9392,7 @@
   "137075": {
     "id": 137075,
     "idMal": 49661,
-    "updatedAt": 1798796449,
+    "updatedAt": 1798882877,
     "title": {
       "romaji": "VOY@GER",
       "english": null,
@@ -9432,7 +9432,7 @@
       "THE IDOLM@STER Series Concept Movie 2021"
     ],
     "averageScore": 75,
-    "popularity": 3170,
+    "popularity": 3171,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -10023,7 +10023,7 @@
   "137144": {
     "id": 137144,
     "idMal": 50041,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882876,
     "title": {
       "romaji": "Uchuu no Kisetsu",
       "english": null,
@@ -10059,7 +10059,7 @@
       "Space Season"
     ],
     "averageScore": 65,
-    "popularity": 934,
+    "popularity": 935,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10099,7 +10099,7 @@
   "137227": {
     "id": 137227,
     "idMal": 49505,
-    "updatedAt": 1798848110,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Deji Meets Girl",
       "english": "Deiji Meets Girl",
@@ -10136,7 +10136,7 @@
     ],
     "synonyms": [],
     "averageScore": 60,
-    "popularity": 11345,
+    "popularity": 11349,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10192,20 +10192,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 141959,
-            "type": "ANIME",
-            "format": "MUSIC",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Otogibanashi no Youna Kiseki",
-              "english": "Miracle",
-              "native": "お伽話のような奇跡"
-            }
-          }
-        },
-        {
           "relationType": "ADAPTATION",
           "node": {
             "id": 148233,
@@ -10216,6 +10202,20 @@
               "romaji": "Deji Meets Girl",
               "english": null,
               "native": "でーじミーツガール"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 141959,
+            "type": "ANIME",
+            "format": "MUSIC",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Otogibanashi no Youna Kiseki",
+              "english": "Miracle",
+              "native": "お伽話のような奇跡"
             }
           }
         }
@@ -10350,7 +10350,7 @@
   "137247": {
     "id": 137247,
     "idMal": 49514,
-    "updatedAt": 1798623642,
+    "updatedAt": 1798882873,
     "title": {
       "romaji": "Gensou Sangokushi: Tengen Reishinki",
       "english": "Fantasia Sango - Realm of Legends",
@@ -10386,7 +10386,7 @@
     ],
     "synonyms": [],
     "averageScore": 44,
-    "popularity": 7014,
+    "popularity": 7016,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -10707,7 +10707,7 @@
   "137264": {
     "id": 137264,
     "idMal": 49524,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882873,
     "title": {
       "romaji": "Onaho Kyoushitsu: Joshi Zenin Ninshin Keikaku The Animation",
       "english": "Ona Hole Class Room The Animation",
@@ -10743,7 +10743,7 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 3583,
+    "popularity": 3587,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -11046,7 +11046,7 @@
   "137310": {
     "id": 137310,
     "idMal": 49523,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882871,
     "title": {
       "romaji": "Digimon Adventure 02 THE BEGINNING",
       "english": "Digimon Adventure 02 The Beginning",
@@ -11088,7 +11088,7 @@
       "Digimon Adventure 02: Începutul"
     ],
     "averageScore": 67,
-    "popularity": 5660,
+    "popularity": 5662,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -11204,20 +11204,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 1313,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Digimon Adventure 02",
-              "english": "Digimon: Digital Monsters 02",
-              "native": "デジモンアドベンチャー０２"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 108260,
@@ -11242,6 +11228,20 @@
               "romaji": "Digimon Adventure: BEYOND",
               "english": "Digimon Adventure-BEYOND-",
               "native": "デジモンアドベンチャー-BEYOND-"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 1313,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Digimon Adventure 02",
+              "english": "Digimon: Digital Monsters 02",
+              "native": "デジモンアドベンチャー０２"
             }
           }
         }
@@ -11740,7 +11740,7 @@
   "137312": {
     "id": 137312,
     "idMal": 49519,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Hakozume: Kouban Joshi no Gyakushuu",
       "english": "Police in a Pod",
@@ -11781,7 +11781,7 @@
       " ฮาโกะซึเมะ สู้ตายตำรวจสาวป้อมยาม"
     ],
     "averageScore": 68,
-    "popularity": 18863,
+    "popularity": 18871,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12290,7 +12290,7 @@
   "137341": {
     "id": 137341,
     "idMal": 49533,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882870,
     "title": {
       "romaji": "Uchi no Shishou wa Shippo ga Nai",
       "english": "My Master Has No Tail",
@@ -12331,7 +12331,7 @@
       "我家師傅沒有尾巴"
     ],
     "averageScore": 64,
-    "popularity": 11282,
+    "popularity": 11287,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -12801,7 +12801,7 @@
   "137612": {
     "id": 137612,
     "idMal": 41141,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798882864,
     "title": {
       "romaji": "Princess Principal: Crown Handler - Chapter 3",
       "english": null,
@@ -12842,7 +12842,7 @@
       "Princess Principal Movie 3"
     ],
     "averageScore": 77,
-    "popularity": 7385,
+    "popularity": 7389,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -12997,20 +12997,6 @@
           }
         },
         {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 166977,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Princess Principal: Crown Handler - Chapter 3: Cost for Custom Cars",
-              "english": null,
-              "native": "プリンセス・プリンシパル Crown Handler 第3章「Cost for Custom Cars」"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 186716,
@@ -13021,6 +13007,20 @@
               "romaji": "Princess Principal: Crown Handler - Chapter 4",
               "english": null,
               "native": "プリンセス・プリンシパル Crown Handler 第4章"
+            }
+          }
+        },
+        {
+          "relationType": "SIDE_STORY",
+          "node": {
+            "id": 166977,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Princess Principal: Crown Handler - Chapter 3: Cost for Custom Cars",
+              "english": null,
+              "native": "プリンセス・プリンシパル Crown Handler 第3章「Cost for Custom Cars」"
             }
           }
         }
@@ -13425,7 +13425,7 @@
   "137643": {
     "id": 137643,
     "idMal": 50633,
-    "updatedAt": 1798796435,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Jiandao Di Yi Xian",
       "english": null,
@@ -13464,7 +13464,7 @@
       "Supreme Sword God"
     ],
     "averageScore": 58,
-    "popularity": 516,
+    "popularity": 517,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -13677,7 +13677,7 @@
   "137660": {
     "id": 137660,
     "idMal": 56963,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Jin Zhan Fashi",
       "english": "The Melee Mage",
@@ -13718,7 +13718,7 @@
       "Virtual World: Close Combat Mage"
     ],
     "averageScore": 68,
-    "popularity": 1340,
+    "popularity": 1343,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -13824,7 +13824,7 @@
   "137670": {
     "id": 137670,
     "idMal": 49774,
-    "updatedAt": 1798796429,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Hen Chun Hen Aimei",
       "english": null,
@@ -13866,7 +13866,7 @@
       "So Pure So Flirtatious"
     ],
     "averageScore": null,
-    "popularity": 929,
+    "popularity": 930,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -13906,7 +13906,7 @@
   "137672": {
     "id": 137672,
     "idMal": 59389,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Jian Lai",
       "english": "Sword of Coming",
@@ -13945,7 +13945,7 @@
       "Sword of Coming"
     ],
     "averageScore": 73,
-    "popularity": 1518,
+    "popularity": 1521,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14083,7 +14083,7 @@
   "137673": {
     "id": 137673,
     "idMal": 50114,
-    "updatedAt": 1798796429,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Yuan Zun",
       "english": null,
@@ -14125,7 +14125,7 @@
       "Venerable Yuan"
     ],
     "averageScore": 68,
-    "popularity": 1181,
+    "popularity": 1183,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14218,7 +14218,7 @@
   "137674": {
     "id": 137674,
     "idMal": 49742,
-    "updatedAt": 1798848112,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Xiuluo Wu Shen",
       "english": null,
@@ -14258,7 +14258,7 @@
       "Martial God Asura"
     ],
     "averageScore": 68,
-    "popularity": 896,
+    "popularity": 898,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14281,20 +14281,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 127053,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Xiuluo Wu Shen",
-              "english": "Martial God Asura",
-              "native": "修罗武神"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 206358,
@@ -14305,6 +14291,20 @@
               "romaji": "Xiuluo Wushen 2",
               "english": null,
               "native": "修罗武神 第2季"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 127053,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Xiuluo Wu Shen",
+              "english": "Martial God Asura",
+              "native": "修罗武神"
             }
           }
         }
@@ -14335,7 +14335,7 @@
   "137680": {
     "id": 137680,
     "idMal": 60526,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Quanqiu Gao Wu",
       "english": null,
@@ -14376,7 +14376,7 @@
       "Global Martial Arts"
     ],
     "averageScore": 65,
-    "popularity": 1268,
+    "popularity": 1270,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14537,7 +14537,7 @@
   "137728": {
     "id": 137728,
     "idMal": 51039,
-    "updatedAt": 1798796428,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Dou Po Cangqiong: Nian Fan",
       "english": null,
@@ -14580,7 +14580,7 @@
       " 斗破苍穹年番 迦南学院"
     ],
     "averageScore": 83,
-    "popularity": 3147,
+    "popularity": 3149,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14672,7 +14672,7 @@
   "137729": {
     "id": 137729,
     "idMal": 49701,
-    "updatedAt": 1798819206,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Dou Po Cangqiong: San Nian Zhi Yue",
       "english": null,
@@ -14716,7 +14716,7 @@
       "Dou Po Cangqiong Specials 3: San Nian Zhi Yue"
     ],
     "averageScore": 83,
-    "popularity": 2675,
+    "popularity": 2677,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -14973,7 +14973,7 @@
   "137730": {
     "id": 137730,
     "idMal": 51038,
-    "updatedAt": 1798796427,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Dou Po Cangqiong: Yuanqi",
       "english": null,
@@ -15012,7 +15012,7 @@
       "Battle Through the Heavens: The Origin"
     ],
     "averageScore": 75,
-    "popularity": 1383,
+    "popularity": 1386,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -15069,7 +15069,7 @@
             "id": 85453,
             "type": "MANGA",
             "format": "MANGA",
-            "status": "RELEASING",
+            "status": "FINISHED",
             "title": {
               "romaji": "Dou Po Cangqiong",
               "english": "Battle Through the Heavens",
@@ -15152,7 +15152,7 @@
   "137734": {
     "id": 137734,
     "idMal": 49599,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Ani ni Tsukeru Kusuri wa Nai! 5",
       "english": null,
@@ -15193,7 +15193,7 @@
       "Kuai Ba Wo Ge Dai Zou 5"
     ],
     "averageScore": 71,
-    "popularity": 5916,
+    "popularity": 5918,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -15265,20 +15265,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 120046,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ani ni Tsukeru Kusuri wa Nai! 4",
-              "english": "Take My Brother Away! 4",
-              "native": "兄に付ける薬はない！4"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 98808,
@@ -15289,6 +15275,20 @@
               "romaji": "Kuai Ba Wo Ge Dai Zou",
               "english": null,
               "native": "快把我哥带走"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 120046,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ani ni Tsukeru Kusuri wa Nai! 4",
+              "english": "Take My Brother Away! 4",
+              "native": "兄に付ける薬はない！4"
             }
           }
         }
@@ -15543,7 +15543,7 @@
   "137735": {
     "id": 137735,
     "idMal": 49559,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Quanzhi Gaoshou 3",
       "english": null,
@@ -15581,7 +15581,7 @@
       "The King's Avatar S3"
     ],
     "averageScore": 71,
-    "popularity": 13106,
+    "popularity": 13116,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -15638,20 +15638,6 @@
           }
         },
         {
-          "relationType": "OTHER",
-          "node": {
-            "id": 185726,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Quanzhi Gaoshou: Rongyao Xiao Juchang",
-              "english": null,
-              "native": "全职高手荣耀小剧场"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 198705,
@@ -15662,6 +15648,20 @@
               "romaji": "Quanzhi Gaoshou 4",
               "english": null,
               "native": "全职高手4"
+            }
+          }
+        },
+        {
+          "relationType": "OTHER",
+          "node": {
+            "id": 185726,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Quanzhi Gaoshou: Rongyao Xiao Juchang",
+              "english": null,
+              "native": "全职高手荣耀小剧场"
             }
           }
         }
@@ -15788,7 +15788,7 @@
   "137738": {
     "id": 137738,
     "idMal": 50667,
-    "updatedAt": 1798796427,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Xingchen Bian: Po Tian Mi Ju",
       "english": null,
@@ -15832,7 +15832,7 @@
       "Stellar Transformations 4"
     ],
     "averageScore": 73,
-    "popularity": 1150,
+    "popularity": 1152,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -15927,7 +15927,7 @@
   "137742": {
     "id": 137742,
     "idMal": 49574,
-    "updatedAt": 1798830003,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Yi Nian Yongheng: Chuancheng Pian",
       "english": null,
@@ -15969,7 +15969,7 @@
       "A Will Eternal 2"
     ],
     "averageScore": 80,
-    "popularity": 2918,
+    "popularity": 2921,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -16511,7 +16511,7 @@
   "137821": {
     "id": 137821,
     "idMal": 49580,
-    "updatedAt": 1798822805,
+    "updatedAt": 1798882853,
     "title": {
       "romaji": "Shiawase nara Niku wo Morou! The Animation",
       "english": null,
@@ -16549,7 +16549,7 @@
       "Happiness is a Meat Explosion!"
     ],
     "averageScore": 52,
-    "popularity": 1348,
+    "popularity": 1349,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -16697,7 +16697,7 @@
   "137877": {
     "id": 137877,
     "idMal": 49605,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Ganbare, Douki-chan",
       "english": "GANBARE DOUKICHAN",
@@ -16739,7 +16739,7 @@
       "สู้เขาน้องหนูเพื่อนร่วมงาน"
     ],
     "averageScore": 63,
-    "popularity": 44939,
+    "popularity": 44950,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -17043,7 +17043,7 @@
   "137898": {
     "id": 137898,
     "idMal": 49592,
-    "updatedAt": 1798796422,
+    "updatedAt": 1798882849,
     "title": {
       "romaji": "Tensai Ouji no Akaji Kokka Saisei Jutsu: Short Drama",
       "english": null,
@@ -17081,7 +17081,7 @@
       "The Genius Prince's Guide to Raising a Nation Out of Debt"
     ],
     "averageScore": 54,
-    "popularity": 1677,
+    "popularity": 1678,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17107,20 +17107,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 129190,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Tensai Ouji no Akaji Kokka Saisei Jutsu",
-              "english": "The Genius Prince's Guide to Raising a Nation Out of Debt",
-              "native": "天才王子の赤字国家再生術"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 144336,
@@ -17131,6 +17117,20 @@
               "romaji": "Tensai Ouji no Akaji Kokka Saisei Jutsu: Short Drama Specials",
               "english": null,
               "native": "天才王子の赤字国家再生術 ショートドラマ"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 129190,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Tensai Ouji no Akaji Kokka Saisei Jutsu",
+              "english": "The Genius Prince's Guide to Raising a Nation Out of Debt",
+              "native": "天才王子の赤字国家再生術"
             }
           }
         }
@@ -17235,7 +17235,7 @@
   "137916": {
     "id": 137916,
     "idMal": 51057,
-    "updatedAt": 1798796420,
+    "updatedAt": 1798882848,
     "title": {
       "romaji": "Rainy Boots",
       "english": null,
@@ -17269,7 +17269,7 @@
     "genres": [],
     "synonyms": [],
     "averageScore": 71,
-    "popularity": 675,
+    "popularity": 674,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -17321,7 +17321,7 @@
   "137686": {
     "id": 137686,
     "idMal": 49794,
-    "updatedAt": 1798848112,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Yan Wang",
       "english": null,
@@ -17361,7 +17361,7 @@
       "颜王怪画廊",
       "Yan Wang Guai Hualang"
     ],
-    "averageScore": 56,
+    "averageScore": 55,
     "popularity": 792,
     "isAdult": false,
     "source": "ORIGINAL",
@@ -17421,7 +17421,7 @@
   "137621": {
     "id": 137621,
     "idMal": 49551,
-    "updatedAt": 1798819206,
+    "updatedAt": 1798882864,
     "title": {
       "romaji": "Hanabi-chan wa Okure-gachi",
       "english": "Hanabichan ~The girl who popped out of the game world~",
@@ -17462,7 +17462,7 @@
       "Hanabi-chan is Often Late"
     ],
     "averageScore": 58,
-    "popularity": 2632,
+    "popularity": 2633,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -17882,7 +17882,7 @@
   "137757": {
     "id": 137757,
     "idMal": null,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798882854,
     "title": {
       "romaji": "Wanmei Shijie 2",
       "english": null,
@@ -18034,7 +18034,7 @@
   "137308": {
     "id": 137308,
     "idMal": 49522,
-    "updatedAt": 1798537227,
+    "updatedAt": 1798882871,
     "title": {
       "romaji": "Toutotsu ni Egypt Shin 2",
       "english": "Oh, Suddenly Egyptian God Season 2",
@@ -18073,7 +18073,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 1557,
+    "popularity": 1558,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -18643,7 +18643,7 @@
   "137296": {
     "id": 137296,
     "idMal": 50405,
-    "updatedAt": 1798710005,
+    "updatedAt": 1798882871,
     "title": {
       "romaji": "Tianbao Fuyao Lu 3",
       "english": null,
@@ -18682,7 +18682,7 @@
       "Legend of Exorcism 3"
     ],
     "averageScore": null,
-    "popularity": 747,
+    "popularity": 748,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -18736,7 +18736,7 @@
   "137697": {
     "id": 137697,
     "idMal": 49565,
-    "updatedAt": 1798812011,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Aoao Dai Bu",
       "english": null,
@@ -18774,7 +18774,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 843,
+    "popularity": 844,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -19069,7 +19069,7 @@
   "137682": {
     "id": 137682,
     "idMal": 58001,
-    "updatedAt": 1798105270,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Kuang Wang",
       "english": "The Westward: Asura",
@@ -19110,7 +19110,7 @@
       "Xi Xing Ji: Kuang Wang"
     ],
     "averageScore": null,
-    "popularity": 329,
+    "popularity": 330,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -19182,6 +19182,20 @@
           }
         },
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 219034,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kuang Wang 2",
+              "english": "Asura S2",
+              "native": "狂王2"
+            }
+          }
+        },
+        {
           "relationType": "PARENT",
           "node": {
             "id": 153493,
@@ -19206,20 +19220,6 @@
               "romaji": "Long Hun",
               "english": null,
               "native": "龙魂"
-            }
-          }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 219034,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kuang Wang 2",
-              "english": "Asura S2",
-              "native": "狂王2"
             }
           }
         }
@@ -19250,7 +19250,7 @@
   "137709": {
     "id": 137709,
     "idMal": 51397,
-    "updatedAt": 1798623625,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Bai Yue Er",
       "english": null,
@@ -19288,7 +19288,7 @@
       "The White Moon"
     ],
     "averageScore": 58,
-    "popularity": 227,
+    "popularity": 228,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -19319,7 +19319,7 @@
   "137978": {
     "id": 137978,
     "idMal": 51427,
-    "updatedAt": 1798796419,
+    "updatedAt": 1798882847,
     "title": {
       "romaji": "Po",
       "english": "Po",
@@ -19355,7 +19355,7 @@
     ],
     "synonyms": [],
     "averageScore": 60,
-    "popularity": 895,
+    "popularity": 894,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -19436,7 +19436,7 @@
   "137664": {
     "id": 137664,
     "idMal": 64375,
-    "updatedAt": 1798623626,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Cheng Huang Lu",
       "english": null,
@@ -19472,7 +19472,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 171,
+    "popularity": 172,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -19497,7 +19497,7 @@
   "137704": {
     "id": 137704,
     "idMal": 51390,
-    "updatedAt": 1798796428,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Xing Yu Siwan Nian",
       "english": null,
@@ -19539,7 +19539,7 @@
       "Xiuzhen Siwan Nian"
     ],
     "averageScore": 71,
-    "popularity": 984,
+    "popularity": 985,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -19945,7 +19945,7 @@
   "137102": {
     "id": 137102,
     "idMal": 49771,
-    "updatedAt": 1798796449,
+    "updatedAt": 1798882877,
     "title": {
       "romaji": "Fire Emblem Heroes: Part 2 - Mini Chara Theater",
       "english": "Fire Emblem Heroes - Book II - Chibi Playhouse",
@@ -19987,7 +19987,7 @@
       "FEH"
     ],
     "averageScore": 57,
-    "popularity": 330,
+    "popularity": 331,
     "isAdult": false,
     "source": "VIDEO_GAME",
     "countryOfOrigin": "JP",
@@ -20211,7 +20211,7 @@
   "137138": {
     "id": 137138,
     "idMal": 42317,
-    "updatedAt": 1798537232,
+    "updatedAt": 1798882876,
     "title": {
       "romaji": "Cosmos",
       "english": null,
@@ -20248,7 +20248,7 @@
     ],
     "synonyms": [],
     "averageScore": 61,
-    "popularity": 858,
+    "popularity": 859,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -20348,7 +20348,7 @@
   "137180": {
     "id": 137180,
     "idMal": 43398,
-    "updatedAt": 1798623643,
+    "updatedAt": 1798882875,
     "title": {
       "romaji": "feather (overdrive version)",
       "english": "Feather (Overdrive Version)",
@@ -20406,7 +20406,7 @@
   "137182": {
     "id": 137182,
     "idMal": 43418,
-    "updatedAt": 1798537231,
+    "updatedAt": 1798882875,
     "title": {
       "romaji": "Citrus (Music)",
       "english": "Citrus (Music)",
@@ -20439,7 +20439,7 @@
     "bannerImage": null,
     "genres": [],
     "synonyms": [],
-    "averageScore": 54,
+    "averageScore": 53,
     "popularity": 228,
     "isAdult": false,
     "source": "ORIGINAL",
@@ -20551,7 +20551,7 @@
   "137663": {
     "id": 137663,
     "idMal": 49573,
-    "updatedAt": 1798855206,
+    "updatedAt": 1798884005,
     "title": {
       "romaji": "Ya She",
       "english": null,
@@ -20589,7 +20589,7 @@
       "Silent House"
     ],
     "averageScore": 67,
-    "popularity": 1536,
+    "popularity": 1538,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -20743,7 +20743,7 @@
   "137725": {
     "id": 137725,
     "idMal": 50271,
-    "updatedAt": 1798537211,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Hua Jianghu: Buliang Ren 5",
       "english": null,
@@ -20783,7 +20783,7 @@
       "Painting Rivers and Lakes 5"
     ],
     "averageScore": 64,
-    "popularity": 276,
+    "popularity": 277,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -20863,7 +20863,7 @@
   "137799": {
     "id": 137799,
     "idMal": 49760,
-    "updatedAt": 1798796426,
+    "updatedAt": 1798882853,
     "title": {
       "romaji": "Zoku Oujo & Onna Kishi W Dogehin Roshutsu: Chijoku no Misemono Dorei",
       "english": null,
@@ -20904,7 +20904,7 @@
       "Sequel The Princess and the Female Knight's Double Vulgar Exposure: Humiliating Exhibit Slaves"
     ],
     "averageScore": 52,
-    "popularity": 1204,
+    "popularity": 1203,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -20970,7 +20970,7 @@
   "137850": {
     "id": 137850,
     "idMal": 50042,
-    "updatedAt": 1798796423,
+    "updatedAt": 1798882850,
     "title": {
       "romaji": "Yoru no Pierrot (TeddyLoid Remix)",
       "english": "Yoru no Pierrot (Teddyloid Remix)",
@@ -21006,7 +21006,7 @@
     ],
     "synonyms": [],
     "averageScore": 69,
-    "popularity": 1085,
+    "popularity": 1084,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -21119,7 +21119,7 @@
   "137097": {
     "id": 137097,
     "idMal": 46735,
-    "updatedAt": 1798537233,
+    "updatedAt": 1798882877,
     "title": {
       "romaji": "Chocomatsu-san: Valentine's Day-hen",
       "english": null,
@@ -21156,8 +21156,8 @@
     "synonyms": [
       "Mr. Osomatsu Valentine's Day Shorts"
     ],
-    "averageScore": 56,
-    "popularity": 516,
+    "averageScore": 55,
+    "popularity": 517,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -21381,7 +21381,7 @@
   "137106": {
     "id": 137106,
     "idMal": 48409,
-    "updatedAt": 1798537233,
+    "updatedAt": 1798882877,
     "title": {
       "romaji": "Chocomatsu-san: White Day-hen",
       "english": null,
@@ -21419,7 +21419,7 @@
       "Mr. Osomatsu White Day Shorts"
     ],
     "averageScore": 54,
-    "popularity": 455,
+    "popularity": 456,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -21643,7 +21643,7 @@
   "137666": {
     "id": 137666,
     "idMal": 51287,
-    "updatedAt": 1798804803,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Emo Faze",
       "english": "Law of Devil",
@@ -21681,7 +21681,7 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 980,
+    "popularity": 982,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -21714,20 +21714,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 109420,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "CANCELLED",
-            "title": {
-              "romaji": "Emo Faze",
-              "english": null,
-              "native": "恶魔法则"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 205906,
@@ -21738,6 +21724,20 @@
               "romaji": "Emo Faze 2",
               "english": null,
               "native": "恶魔法则2"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 109420,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "CANCELLED",
+            "title": {
+              "romaji": "Emo Faze",
+              "english": null,
+              "native": "恶魔法则"
             }
           }
         }
@@ -22505,7 +22505,7 @@
   "137639": {
     "id": 137639,
     "idMal": 53849,
-    "updatedAt": 1798709992,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Kyouki Sanmyaku: Naked Peak - Pilot Film",
       "english": null,
@@ -22547,7 +22547,7 @@
       "Mountains of Madness -Summit of Deities- | PILOT FILM"
     ],
     "averageScore": 65,
-    "popularity": 1393,
+    "popularity": 1395,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -22614,7 +22614,7 @@
   "137649": {
     "id": 137649,
     "idMal": 51274,
-    "updatedAt": 1798018883,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Fengyun Bian",
       "english": null,
@@ -22653,7 +22653,7 @@
       "เมฆาวายุ"
     ],
     "averageScore": null,
-    "popularity": 224,
+    "popularity": 225,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -22699,7 +22699,7 @@
   "137677": {
     "id": 137677,
     "idMal": 50636,
-    "updatedAt": 1798623625,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Li Ba Shanhe Xi Zitang",
       "english": null,
@@ -22735,7 +22735,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 228,
+    "popularity": 229,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -22801,7 +22801,7 @@
   "137698": {
     "id": 137698,
     "idMal": 51385,
-    "updatedAt": 1798537212,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Kaiju Yi Zuo Shan",
       "english": null,
@@ -22840,7 +22840,7 @@
       "我有一座山寨"
     ],
     "averageScore": null,
-    "popularity": 204,
+    "popularity": 205,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -22857,20 +22857,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 141581,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Kaiju Yi Zuo Shan",
-              "english": "Rise of the Mountain Chief",
-              "native": "开局一座山"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 168178,
@@ -22881,6 +22867,20 @@
               "romaji": "Kaiju Yi Zuo Shan 2",
               "english": null,
               "native": "开局一座山2"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 141581,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Kaiju Yi Zuo Shan",
+              "english": "Rise of the Mountain Chief",
+              "native": "开局一座山"
             }
           }
         }
@@ -22894,7 +22894,7 @@
   "137761": {
     "id": 137761,
     "idMal": null,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798882854,
     "title": {
       "romaji": "Douluo Dalu: Chongfan Haotian",
       "english": null,
@@ -22939,7 +22939,7 @@
       "Soul Land Part 10"
     ],
     "averageScore": 79,
-    "popularity": 1742,
+    "popularity": 1743,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -23113,7 +23113,7 @@
   "137885": {
     "id": 137885,
     "idMal": 55009,
-    "updatedAt": 1798796422,
+    "updatedAt": 1798882850,
     "title": {
       "romaji": "Huyao Xiao Hongniang: Wu Mu",
       "english": null,
@@ -23156,7 +23156,7 @@
       "狐妖小红娘11 无暮"
     ],
     "averageScore": null,
-    "popularity": 445,
+    "popularity": 444,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -23204,20 +23204,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 130323,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Huyao Xiao Hongniang: Liang Sheng Hua",
-              "english": null,
-              "native": "狐妖小红娘 两生花"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 99091,
@@ -23228,6 +23214,20 @@
               "romaji": "Huyao Xiao Hongniang",
               "english": "Fox Spirit Matchmaker",
               "native": "狐妖小红娘"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 130323,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Huyao Xiao Hongniang: Liang Sheng Hua",
+              "english": null,
+              "native": "狐妖小红娘 两生花"
             }
           }
         },
@@ -23384,7 +23384,7 @@
   "137895": {
     "id": 137895,
     "idMal": 21471,
-    "updatedAt": 1798796422,
+    "updatedAt": 1798882849,
     "title": {
       "romaji": "Mirai Koushi SACLA: Harima Sakura",
       "english": null,
@@ -23425,7 +23425,7 @@
       "Mirai Koushi Harima SACLA"
     ],
     "averageScore": 55,
-    "popularity": 889,
+    "popularity": 888,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -24198,7 +24198,7 @@
   "137602": {
     "id": 137602,
     "idMal": 52265,
-    "updatedAt": 1798796436,
+    "updatedAt": 1798882864,
     "title": {
       "romaji": "Chong Chu Diqiu",
       "english": null,
@@ -24240,7 +24240,7 @@
       "Xing You Ji: Chong Chu Diqiu"
     ],
     "averageScore": null,
-    "popularity": 203,
+    "popularity": 204,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -24286,7 +24286,7 @@
   "137613": {
     "id": 137613,
     "idMal": 49284,
-    "updatedAt": 1798808405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Shabake",
       "english": null,
@@ -24322,7 +24322,7 @@
     ],
     "synonyms": [],
     "averageScore": 49,
-    "popularity": 299,
+    "popularity": 302,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -24348,20 +24348,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "CHARACTER",
-          "node": {
-            "id": 115064,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Shabake",
-              "english": null,
-              "native": "しゃばけ"
-            }
-          }
-        },
-        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 184997,
@@ -24371,6 +24357,20 @@
             "title": {
               "romaji": "Shabake",
               "english": "Shabake",
+              "native": "しゃばけ"
+            }
+          }
+        },
+        {
+          "relationType": "CHARACTER",
+          "node": {
+            "id": 115064,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Shabake",
+              "english": null,
               "native": "しゃばけ"
             }
           }
@@ -24536,7 +24536,7 @@
   "137642": {
     "id": 137642,
     "idMal": 49750,
-    "updatedAt": 1798537214,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Juedai Shuang Jiao",
       "english": null,
@@ -24572,7 +24572,7 @@
       "Legendary Twins"
     ],
     "averageScore": 61,
-    "popularity": 394,
+    "popularity": 395,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25019,7 +25019,7 @@
   "137647": {
     "id": 137647,
     "idMal": 59183,
-    "updatedAt": 1798848299,
+    "updatedAt": 1798882863,
     "title": {
       "romaji": "Taiping Tianshu: Jiang Hun Juexing",
       "english": null,
@@ -25316,7 +25316,7 @@
   "137675": {
     "id": 137675,
     "idMal": 50521,
-    "updatedAt": 1798537212,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Shen Yi Jiu Xiaojie",
       "english": null,
@@ -25356,7 +25356,7 @@
       "Great Doctor Miss Nine"
     ],
     "averageScore": 58,
-    "popularity": 467,
+    "popularity": 468,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25427,7 +25427,7 @@
   "137676": {
     "id": 137676,
     "idMal": 51291,
-    "updatedAt": 1798364495,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Duo Xuan Shi",
       "english": "The Fallen Master",
@@ -25472,7 +25472,7 @@
       "堕玄师动画"
     ],
     "averageScore": 61,
-    "popularity": 345,
+    "popularity": 347,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25543,7 +25543,7 @@
   "137678": {
     "id": 137678,
     "idMal": 50378,
-    "updatedAt": 1798537212,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Renjian Zui Deyi",
       "english": null,
@@ -25581,7 +25581,7 @@
       "Proud Swordsman"
     ],
     "averageScore": 58,
-    "popularity": 420,
+    "popularity": 421,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -25627,7 +25627,7 @@
   "137679": {
     "id": 137679,
     "idMal": 51361,
-    "updatedAt": 1796553794,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Mo You Ji",
       "english": null,
@@ -25663,7 +25663,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 144,
+    "popularity": 145,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "CN",
@@ -25810,7 +25810,7 @@
   "137684": {
     "id": 137684,
     "idMal": 57078,
-    "updatedAt": 1798623625,
+    "updatedAt": 1798882862,
     "title": {
       "romaji": "Gei Wo Lai Ge Xiao Heshang",
       "english": null,
@@ -25846,7 +25846,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 61,
+    "popularity": 62,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -25880,7 +25880,7 @@
   "137685": {
     "id": 137685,
     "idMal": 51383,
-    "updatedAt": 1798537212,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Wo Jian Qile Yi Di Shuxing",
       "english": null,
@@ -25921,7 +25921,7 @@
       "Attribute Collection"
     ],
     "averageScore": 58,
-    "popularity": 495,
+    "popularity": 496,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -26030,7 +26030,7 @@
   "137706": {
     "id": 137706,
     "idMal": 51392,
-    "updatedAt": 1798623625,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Shi Shi Chuanshuo",
       "english": null,
@@ -26070,7 +26070,7 @@
       "Legend of Supreme Soldier"
     ],
     "averageScore": null,
-    "popularity": 273,
+    "popularity": 274,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -26101,7 +26101,7 @@
   "137708": {
     "id": 137708,
     "idMal": 58754,
-    "updatedAt": 1798018881,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Xiao Bing Chuanqi",
       "english": null,
@@ -26140,7 +26140,7 @@
       "Legend of Soldier"
     ],
     "averageScore": null,
-    "popularity": 263,
+    "popularity": 265,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -26342,7 +26342,7 @@
   "137715": {
     "id": 137715,
     "idMal": 57015,
-    "updatedAt": 1798191645,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Wu Shuang Shu",
       "english": null,
@@ -26380,7 +26380,7 @@
       "Heroine"
     ],
     "averageScore": null,
-    "popularity": 135,
+    "popularity": 136,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -26460,7 +26460,7 @@
   "137736": {
     "id": 137736,
     "idMal": 51791,
-    "updatedAt": 1798796427,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Xi Xing Ji 4",
       "english": null,
@@ -26503,7 +26503,7 @@
       "西行纪 第四季"
     ],
     "averageScore": 63,
-    "popularity": 309,
+    "popularity": 310,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -26557,6 +26557,20 @@
           }
         },
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 153493,
+            "type": "ANIME",
+            "format": "ONA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Xi Xing Ji: Nian Fan",
+              "english": null,
+              "native": "西行纪 年番"
+            }
+          }
+        },
+        {
           "relationType": "SIDE_STORY",
           "node": {
             "id": 138611,
@@ -26583,20 +26597,6 @@
               "native": "西行纪之暗影魔城"
             }
           }
-        },
-        {
-          "relationType": "SEQUEL",
-          "node": {
-            "id": 153493,
-            "type": "ANIME",
-            "format": "ONA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Xi Xing Ji: Nian Fan",
-              "english": null,
-              "native": "西行纪 年番"
-            }
-          }
         }
       ]
     },
@@ -26608,7 +26608,7 @@
   "137739": {
     "id": 137739,
     "idMal": 49569,
-    "updatedAt": 1798537211,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Xue Ying Lingzhu 3",
       "english": null,
@@ -26649,7 +26649,7 @@
       "Snow Eagle Lord 3"
     ],
     "averageScore": 67,
-    "popularity": 643,
+    "popularity": 644,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -26695,7 +26695,7 @@
   "137743": {
     "id": 137743,
     "idMal": 50280,
-    "updatedAt": 1798018880,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Jing: Shuang Cheng",
       "english": "The Mirror: Twin Cities",
@@ -26737,7 +26737,7 @@
       "Cermin: Kota Kembar"
     ],
     "averageScore": null,
-    "popularity": 285,
+    "popularity": 286,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -26783,7 +26783,7 @@
   "137745": {
     "id": 137745,
     "idMal": 51198,
-    "updatedAt": 1798537211,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Xing Hai Qishi: Xinghuo Chongran",
       "english": null,
@@ -26824,7 +26824,7 @@
       "Xing Hai Qishi: Wanjie Pian"
     ],
     "averageScore": 60,
-    "popularity": 255,
+    "popularity": 256,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -27203,7 +27203,7 @@
   "137800": {
     "id": 137800,
     "idMal": 49861,
-    "updatedAt": 1798796426,
+    "updatedAt": 1798882853,
     "title": {
       "romaji": "Unison",
       "english": "Unison",
@@ -27239,7 +27239,7 @@
     ],
     "synonyms": [],
     "averageScore": 73,
-    "popularity": 2660,
+    "popularity": 2659,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -27593,7 +27593,7 @@
   "137892": {
     "id": 137892,
     "idMal": 41844,
-    "updatedAt": 1798537206,
+    "updatedAt": 1798882849,
     "title": {
       "romaji": "Au Tabi ni, Atarashii",
       "english": null,
@@ -27629,7 +27629,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 94,
+    "popularity": 95,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -27935,7 +27935,7 @@
   "137712": {
     "id": 137712,
     "idMal": null,
-    "updatedAt": 1798837202,
+    "updatedAt": 1798882861,
     "title": {
       "romaji": "Tian Wai Tian",
       "english": null,
@@ -27971,7 +27971,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 130,
+    "popularity": 131,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -28005,7 +28005,7 @@
   "137700": {
     "id": 137700,
     "idMal": null,
-    "updatedAt": 1798709990,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Liaotian Qun De Richang Shenghuo",
       "english": null,
@@ -28111,7 +28111,7 @@
   "137741": {
     "id": 137741,
     "idMal": 59367,
-    "updatedAt": 1796553791,
+    "updatedAt": 1798882860,
     "title": {
       "romaji": "Fengyu Lang Qiao: Kunlun Mo Le",
       "english": null,
@@ -28147,7 +28147,7 @@
       "风雨廊桥2"
     ],
     "averageScore": null,
-    "popularity": 72,
+    "popularity": 74,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "CN",
@@ -28193,7 +28193,7 @@
   "137939": {
     "id": 137939,
     "idMal": 58033,
-    "updatedAt": 1798709982,
+    "updatedAt": 1798882847,
     "title": {
       "romaji": "Kore wa, Watashi no Monogatari.",
       "english": "This is my story.",
@@ -28229,7 +28229,7 @@
     ],
     "synonyms": [],
     "averageScore": 61,
-    "popularity": 788,
+    "popularity": 787,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",

@@ -2,7 +2,7 @@
   "194213": {
     "id": 194213,
     "idMal": 61813,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "ghost／yoru no hate",
       "english": "ghost – end of night",
@@ -38,7 +38,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 10564,
+    "popularity": 10731,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -67,7 +67,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1802271600,
-      "timeUntilAiring": 3406282,
+      "timeUntilAiring": 3376436,
       "episode": 1
     },
     "relations": {
@@ -397,7 +397,7 @@
   "194453": {
     "id": 194453,
     "idMal": null,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "Ninja Kamui: Red Vendetta",
       "english": null,
@@ -438,7 +438,7 @@
       "Ninja Kamui Season 2"
     ],
     "averageScore": null,
-    "popularity": 2908,
+    "popularity": 2909,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -494,7 +494,7 @@
   "194884": {
     "id": 194884,
     "idMal": 61903,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kaguya-sama wa Kokurasetai: Otona e no Kaidan",
       "english": "Kaguya-sama: Love Is War -Stairway to Adulthood-",
@@ -535,7 +535,7 @@
       "Kaguya-sama: Love Is War - The Grown-Up Staircase"
     ],
     "averageScore": 84,
-    "popularity": 57294,
+    "popularity": 57365,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -1158,7 +1158,7 @@
   "194207": {
     "id": 194207,
     "idMal": 62039,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Pan Dorobou",
       "english": null,
@@ -1197,7 +1197,7 @@
       "PANDOROBO"
     ],
     "averageScore": 53,
-    "popularity": 656,
+    "popularity": 659,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -1492,7 +1492,7 @@
   "194317": {
     "id": 194317,
     "idMal": 61831,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Saikyou no Ousama, Nidome no Jinsei wa Nani wo Suru? 2nd Season",
       "english": "The Beginning After the End Season 2",
@@ -1533,7 +1533,7 @@
       "Начало после конца 2"
     ],
     "averageScore": 65,
-    "popularity": 51449,
+    "popularity": 51492,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -2324,7 +2324,7 @@
   "194829": {
     "id": 194829,
     "idMal": 61897,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Katainaka no Ossan, Kensei ni Naru II",
       "english": "From Old Country Bumpkin to Master Swordsman II",
@@ -2366,7 +2366,7 @@
       "De Caipira a Mestre Espadachim 2ª Temporada"
     ],
     "averageScore": 72,
-    "popularity": 52047,
+    "popularity": 52098,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2475,6 +2475,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SOURCE",
+          "node": {
+            "id": 145614,
+            "type": "MANGA",
+            "format": "NOVEL",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
+              "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won't Leave Me Alone",
+              "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
+            }
+          }
+        },
+        {
           "relationType": "PREQUEL",
           "node": {
             "id": 179955,
@@ -2512,20 +2526,6 @@
             "title": {
               "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
               "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won’t Leave Me Alone",
-              "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
-            }
-          }
-        },
-        {
-          "relationType": "SOURCE",
-          "node": {
-            "id": 145614,
-            "type": "MANGA",
-            "format": "NOVEL",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Katainaka no Ossan, Kensei ni Naru: Tada no Inaka no Kenjutsu Shihan datta noni, Taisei Shita Deshi-tachi ga Ore wo Houttekurenai Ken",
-              "english": "From Old Country Bumpkin to Master Swordsman: My Hotshot Disciples Are All Grown Up Now, and They Won't Leave Me Alone",
               "native": "片田舎のおっさん、剣聖になる ～ただの田舎の剣術師範だったのに、大成した弟子たちが俺を放ってくれない件～"
             }
           }
@@ -3051,7 +3051,7 @@
   "194219": {
     "id": 194219,
     "idMal": 61814,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Oni no Hanayome",
       "english": "The Ogre's Bride",
@@ -3092,7 +3092,7 @@
       "เจ้าสาวแห่งโชคชะตากับคุณชายยักษ์แห่งอายาคาชิ"
     ],
     "averageScore": 69,
-    "popularity": 27933,
+    "popularity": 27970,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -3158,20 +3158,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 172089,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Oni no Hanayome",
-              "english": "The Ogre's Bride",
-              "native": "鬼の花嫁"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 172091,
@@ -3181,6 +3167,20 @@
             "title": {
               "romaji": "Oni no Hanayome",
               "english": null,
+              "native": "鬼の花嫁"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 172089,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Oni no Hanayome",
+              "english": "The Ogre's Bride",
               "native": "鬼の花嫁"
             }
           }
@@ -3616,7 +3616,7 @@
   "194393": {
     "id": 194393,
     "idMal": 61839,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891204,
     "title": {
       "romaji": "Aishiteru Game wo Owarasetai",
       "english": "I Want to End this Love Game",
@@ -3654,7 +3654,7 @@
     ],
     "synonyms": [],
     "averageScore": 75,
-    "popularity": 68578,
+    "popularity": 68671,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -3972,7 +3972,7 @@
   "194088": {
     "id": 194088,
     "idMal": 61793,
-    "updatedAt": 1798844406,
+    "updatedAt": 1798881067,
     "title": {
       "romaji": "Yami Shibai 15",
       "english": "Theatre of Darkness: Yamishibai 15",
@@ -4011,7 +4011,7 @@
       "Yamishibai: Japanese Ghost Stories Fifteenth Season"
     ],
     "averageScore": 53,
-    "popularity": 1361,
+    "popularity": 1362,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -4132,7 +4132,7 @@
   "194028": {
     "id": 194028,
     "idMal": 61782,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kirei ni Shitemoraemasu ka.",
       "english": "Wash It All Away",
@@ -4175,7 +4175,7 @@
       "KiniShite"
     ],
     "averageScore": 67,
-    "popularity": 25046,
+    "popularity": 25068,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4510,7 +4510,7 @@
   "194030": {
     "id": 194030,
     "idMal": 61756,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Gacha wo Mawashite Nakama wo Fuyasu: Saikyou no Bishoujo Gundan wo Tsukuriagero",
       "english": "Gacha Girl Corps",
@@ -4553,7 +4553,7 @@
       "Gacha Girls Corps"
     ],
     "averageScore": null,
-    "popularity": 5418,
+    "popularity": 5588,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -4595,7 +4595,7 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799324700,
-      "timeUntilAiring": 459382,
+      "timeUntilAiring": 429536,
       "episode": 1
     },
     "relations": {
@@ -4879,7 +4879,7 @@
   "194742": {
     "id": 194742,
     "idMal": 61884,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Maou no Musume wa Yasashi Sugiru!!",
       "english": "The Demon King's Daughter is Too Kind!!",
@@ -4920,7 +4920,7 @@
       "ลูกสาวของจอมมารจิตใจดีเกินไป!!"
     ],
     "averageScore": 71,
-    "popularity": 24032,
+    "popularity": 24063,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5770,7 +5770,7 @@
   "194712": {
     "id": 194712,
     "idMal": 63046,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798881053,
     "title": {
       "romaji": "Nukitashi THE ANIMATION OVA",
       "english": null,
@@ -5806,7 +5806,7 @@
     ],
     "synonyms": [],
     "averageScore": 64,
-    "popularity": 4780,
+    "popularity": 4790,
     "isAdult": true,
     "source": "VISUAL_NOVEL",
     "countryOfOrigin": "JP",
@@ -6073,7 +6073,7 @@
   "194724": {
     "id": 194724,
     "idMal": 61872,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Nyuugaku Youhei",
       "english": "Teenage Mercenary",
@@ -6112,7 +6112,7 @@
       "Iphagyongbyeong (입학용병)"
     ],
     "averageScore": null,
-    "popularity": 4599,
+    "popularity": 4615,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6203,7 +6203,7 @@
   "194403": {
     "id": 194403,
     "idMal": 60645,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Boku no Hero Academia THE MOVIE: YOU'RE NEXT - A PIECE OF CAKE",
       "english": null,
@@ -6240,7 +6240,7 @@
     ],
     "synonyms": [],
     "averageScore": 67,
-    "popularity": 3361,
+    "popularity": 3366,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -6859,7 +6859,7 @@
   "194447": {
     "id": 194447,
     "idMal": 61851,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Isekai Quartet 3",
       "english": "Isekai Quartet 3",
@@ -6899,7 +6899,7 @@
       "Квартет попаданцев 3"
     ],
     "averageScore": 74,
-    "popularity": 17897,
+    "popularity": 17912,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -7880,7 +7880,7 @@
   "194872": {
     "id": 194872,
     "idMal": 61834,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798881047,
     "title": {
       "romaji": "Golden Kamuy: Inazuma Goutou to Mamushi no Ogin/Shimaenaga",
       "english": null,
@@ -7920,7 +7920,7 @@
       "Golden Kamuy: The Lightning Robber and the Viper Ogin/Shimaenaga"
     ],
     "averageScore": 69,
-    "popularity": 3820,
+    "popularity": 3822,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8038,7 +8038,7 @@
   "194087": {
     "id": 194087,
     "idMal": 62349,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798881067,
     "title": {
       "romaji": "Hitozuma no Kuchibiru wa Kan Chu-Hi no Aji ga Shite OVA",
       "english": "Chuhai Lips: Canned Flavor of Married Women OVA",
@@ -8081,7 +8081,7 @@
       "Chuhai Lips: Canned Flavor of Married Women: In the Aftermath of Yui Koriyama"
     ],
     "averageScore": 55,
-    "popularity": 2247,
+    "popularity": 2251,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -8248,7 +8248,7 @@
   "194167": {
     "id": 194167,
     "idMal": 61806,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Love Live! Hasunosora Jogakuin School Idol Club: Bloom Garden Party",
       "english": null,
@@ -8285,7 +8285,7 @@
     ],
     "synonyms": [],
     "averageScore": 73,
-    "popularity": 3540,
+    "popularity": 3546,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -8322,7 +8322,7 @@
       },
       {
         "name": "Yuri",
-        "rank": 66,
+        "rank": 65,
         "isMediaSpoiler": false
       },
       {
@@ -8351,6 +8351,20 @@
     "relations": {
       "edges": [
         {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 210157,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "NOT_YET_RELEASED",
+            "title": {
+              "romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+              "english": null,
+              "native": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ"
+            }
+          }
+        },
+        {
           "relationType": "ALTERNATIVE",
           "node": {
             "id": 15051,
@@ -8361,20 +8375,6 @@
               "romaji": "Love Live! School idol project",
               "english": "Love Live! School Idol Project",
               "native": "ラブライブ! School idol project"
-            }
-          }
-        },
-        {
-          "relationType": "SIDE_STORY",
-          "node": {
-            "id": 173509,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Love Live! flowers*: Hasunosora Jogakuin School Idol Club",
-              "english": null,
-              "native": "ラブライブ！flowers* -蓮ノ空女学院スクールアイドルクラブ-"
             }
           }
         },
@@ -8421,16 +8421,16 @@
           }
         },
         {
-          "relationType": "SEQUEL",
+          "relationType": "SIDE_STORY",
           "node": {
-            "id": 210157,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "NOT_YET_RELEASED",
+            "id": 173509,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
             "title": {
-              "romaji": "Love Live! Hasunosora Jogakuin School Idol Club",
+              "romaji": "Love Live! flowers*: Hasunosora Jogakuin School Idol Club",
               "english": null,
-              "native": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ"
+              "native": "ラブライブ！flowers* -蓮ノ空女学院スクールアイドルクラブ-"
             }
           }
         }
@@ -9014,7 +9014,7 @@
   "194318": {
     "id": 194318,
     "idMal": 61830,
-    "updatedAt": 1798833605,
+    "updatedAt": 1798881061,
     "title": {
       "romaji": "Yoroi Shinden Samurai Troopers",
       "english": "Yoroi-Shinden Samurai Troopers",
@@ -9054,7 +9054,7 @@
       "ตำนานใหม่ ซามูไรทรูปเปอร์"
     ],
     "averageScore": 58,
-    "popularity": 4760,
+    "popularity": 4758,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -9120,20 +9120,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 1264,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Yoroiden Samurai Troopers",
-              "english": "Ronin Warriors",
-              "native": "鎧伝サムライトルーパー"
-            }
-          }
-        },
-        {
           "relationType": "SEQUEL",
           "node": {
             "id": 209800,
@@ -9144,6 +9130,20 @@
               "romaji": "Yoroi Shinden Samurai Troopers Part 2",
               "english": "Yoroi-Shinden Samurai Troopers Cour 2",
               "native": "鎧真伝サムライトルーパー 第2クール"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 1264,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Yoroiden Samurai Troopers",
+              "english": "Ronin Warriors",
+              "native": "鎧伝サムライトルーパー"
             }
           }
         }
@@ -9934,7 +9934,7 @@
   "194353": {
     "id": 194353,
     "idMal": 62316,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Choro Mesu Days",
       "english": null,
@@ -9970,7 +9970,7 @@
     ],
     "synonyms": [],
     "averageScore": 68,
-    "popularity": 1525,
+    "popularity": 1526,
     "isAdult": true,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -10099,7 +10099,7 @@
   "194389": {
     "id": 194389,
     "idMal": 62005,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798881060,
     "title": {
       "romaji": "Koala Enikki",
       "english": "Koala's Diary",
@@ -10137,8 +10137,8 @@
       "Koala's Diary",
       "บันทึกไดอารีของโคอาล่า"
     ],
-    "averageScore": 58,
-    "popularity": 609,
+    "averageScore": 57,
+    "popularity": 610,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -10243,7 +10243,7 @@
   "194390": {
     "id": 194390,
     "idMal": 61841,
-    "updatedAt": 1798535438,
+    "updatedAt": 1798881060,
     "title": {
       "romaji": "Katachi",
       "english": "Pain Give Form",
@@ -10282,7 +10282,7 @@
     ],
     "synonyms": [],
     "averageScore": 65,
-    "popularity": 271,
+    "popularity": 272,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10379,7 +10379,7 @@
   "194706": {
     "id": 194706,
     "idMal": 61865,
-    "updatedAt": 1798794641,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Bousei no Volicia Dai Ni Shou: Gunjou",
       "english": null,
@@ -10420,7 +10420,7 @@
       "​Volicia of Pluto Chapter 2: Ultramarine​"
     ],
     "averageScore": 60,
-    "popularity": 775,
+    "popularity": 776,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10539,7 +10539,7 @@
   "194835": {
     "id": 194835,
     "idMal": 61891,
-    "updatedAt": 1798840805,
+    "updatedAt": 1798881048,
     "title": {
       "romaji": "Onimomomomo",
       "english": "TOUGEN ANKI Mini Anime",
@@ -10577,7 +10577,7 @@
       "Tougen Anki Original Mini Anime"
     ],
     "averageScore": 59,
-    "popularity": 709,
+    "popularity": 713,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10897,7 +10897,7 @@
   "194879": {
     "id": 194879,
     "idMal": 61108,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798881047,
     "title": {
       "romaji": "Mumei no Jinsei",
       "english": null,
@@ -10937,7 +10937,7 @@
       "Jinsei"
     ],
     "averageScore": 61,
-    "popularity": 1113,
+    "popularity": 1114,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -11610,7 +11610,7 @@
   "194116": {
     "id": 194116,
     "idMal": 64019,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798881066,
     "title": {
       "romaji": "Saishuu Gakushou Hibike! Euphonium - Kouhen",
       "english": null,
@@ -11650,7 +11650,7 @@
       "Sound! Euphonium, The Final Movie Part 2"
     ],
     "averageScore": 76,
-    "popularity": 3745,
+    "popularity": 3751,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -11955,7 +11955,7 @@
   "194218": {
     "id": 194218,
     "idMal": 60995,
-    "updatedAt": 1798708239,
+    "updatedAt": 1798881064,
     "title": {
       "romaji": "Glow Embrace",
       "english": null,
@@ -12711,7 +12711,7 @@
   "194945": {
     "id": 194945,
     "idMal": 63521,
-    "updatedAt": 1798621835,
+    "updatedAt": 1798881045,
     "title": {
       "romaji": "Charisma Sabira",
       "english": null,
@@ -12747,7 +12747,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 109,
+    "popularity": 110,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -13041,16 +13041,16 @@
   "194832": {
     "id": 194832,
     "idMal": null,
-    "updatedAt": 1798794638,
+    "updatedAt": 1798888514,
     "title": {
       "romaji": "Oshiri Tantei 9 Part 2",
       "english": null,
-      "native": "おしりたんてい(第9シリーズ)"
+      "native": "おしりたんてい シーズン9 Part 2"
     },
     "type": "ANIME",
     "format": "TV",
     "status": "FINISHED",
-    "description": "The second part of <i>Oshiri Tantei 9</i>.",
+    "description": "The second part of the ninth season of <i>Oshiri Tantei</i>.",
     "episodes": 7,
     "duration": 20,
     "season": "FALL",
@@ -13076,7 +13076,8 @@
       "Comedy"
     ],
     "synonyms": [
-      "Butt Detective 9 Part 2"
+      "Butt Detective 9 Part 2",
+      "おしりたんてい 第9期 Part 2"
     ],
     "averageScore": null,
     "popularity": 93,
@@ -13106,9 +13107,23 @@
             "format": "TV",
             "status": "FINISHED",
             "title": {
-              "romaji": "Oshiri Tantei 9",
+              "romaji": "Oshiri Tantei Season 9",
               "english": null,
-              "native": "おしりたんてい(第9シリーズ)"
+              "native": "おしりたんてい シーズン9"
+            }
+          }
+        },
+        {
+          "relationType": "SEQUEL",
+          "node": {
+            "id": 201910,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Oshiri Tantei Season 10",
+              "english": null,
+              "native": "おしりたんてい シーズン10"
             }
           }
         }

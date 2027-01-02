@@ -2,7 +2,7 @@
   "181440": {
     "id": 181440,
     "idMal": 59843,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Aldnoah.Zero: Ame no Danshou - The Penultimate Truth",
       "english": "ALDNOAH.ZERO: The Penultimate Truth",
@@ -45,7 +45,7 @@
       "ALDNOAH.ZERO: Let Justice Be Done, Though The Heavens Fall."
     ],
     "averageScore": 63,
-    "popularity": 4864,
+    "popularity": 4867,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -425,7 +425,7 @@
   "181284": {
     "id": 181284,
     "idMal": 59835,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kirio Fanclub",
       "english": "Kirio Fan Club",
@@ -466,7 +466,7 @@
       "คิริโอะแฟนคลับ"
     ],
     "averageScore": 68,
-    "popularity": 10958,
+    "popularity": 10971,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -816,7 +816,7 @@
   "181641": {
     "id": 181641,
     "idMal": 59873,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san Season 2",
       "english": null,
@@ -859,7 +859,7 @@
       "Roshidere 2"
     ],
     "averageScore": null,
-    "popularity": 55639,
+    "popularity": 55779,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -940,11 +940,11 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
+          "relationType": "SOURCE",
           "node": {
-            "id": 152404,
+            "id": 130687,
             "type": "MANGA",
-            "format": "MANGA",
+            "format": "NOVEL",
             "status": "RELEASING",
             "title": {
               "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
@@ -968,11 +968,11 @@
           }
         },
         {
-          "relationType": "SOURCE",
+          "relationType": "ALTERNATIVE",
           "node": {
-            "id": 130687,
+            "id": 152404,
             "type": "MANGA",
-            "format": "NOVEL",
+            "format": "MANGA",
             "status": "RELEASING",
             "title": {
               "romaji": "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san",
@@ -1159,8 +1159,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -1322,7 +1322,7 @@
   "181841": {
     "id": 181841,
     "idMal": 59898,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "CITY THE ANIMATION",
       "english": "CITY THE ANIMATION",
@@ -1359,7 +1359,7 @@
     ],
     "synonyms": [],
     "averageScore": 80,
-    "popularity": 49529,
+    "popularity": 49555,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -2283,7 +2283,7 @@
   "181244": {
     "id": 181244,
     "idMal": 59833,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3: BONUS STAGE",
       "english": "KONOSUBA -God's Blessing on This Wonderful World! 3 -BONUS STAGE-",
@@ -2327,7 +2327,7 @@
       "この素晴らしい世界に祝福を！３ OVA"
     ],
     "averageScore": 80,
-    "popularity": 45400,
+    "popularity": 45439,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2398,20 +2398,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PARENT",
-          "node": {
-            "id": 136804,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
-              "english": "KONOSUBA -God's blessing on this wonderful world! 3",
-              "native": "この素晴らしい世界に祝福を！３"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 116223,
@@ -2422,6 +2408,20 @@
               "romaji": "Kono Subarashii Sekai ni Shukufuku wo! Yorimichi!",
               "english": null,
               "native": "この素晴らしい世界に祝福を！ よりみち！"
+            }
+          }
+        },
+        {
+          "relationType": "PARENT",
+          "node": {
+            "id": 136804,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kono Subarashii Sekai ni Shukufuku wo! 3",
+              "english": "KONOSUBA -God's blessing on this wonderful world! 3",
+              "native": "この素晴らしい世界に祝福を！３"
             }
           }
         }
@@ -2766,7 +2766,7 @@
   "181447": {
     "id": 181447,
     "idMal": 59846,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
       "english": "May I Ask for One Final Thing?",
@@ -2810,7 +2810,7 @@
       "สุดท้ายนี้ขอเพียงอย่างหนึ่งได้ไหมคะ"
     ],
     "averageScore": 73,
-    "popularity": 80830,
+    "popularity": 80901,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -2931,20 +2931,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 109900,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "RELEASING",
-            "title": {
-              "romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
-              "english": "May I Ask for One Final Thing?",
-              "native": "最後にひとつだけお願いしてもよろしいでしょうか"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 116799,
@@ -2954,6 +2940,20 @@
             "title": {
               "romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
               "english": null,
+              "native": "最後にひとつだけお願いしてもよろしいでしょうか"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 109900,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "RELEASING",
+            "title": {
+              "romaji": "Saigo ni Hitotsu dake Onegai Shite mo Yoroshii Deshou ka",
+              "english": "May I Ask for One Final Thing?",
               "native": "最後にひとつだけお願いしてもよろしいでしょうか"
             }
           }
@@ -3758,7 +3758,7 @@
   "181444": {
     "id": 181444,
     "idMal": 59845,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Kaoru Hana wa Rin to Saku",
       "english": "The Fragrant Flower Blooms With Dignity",
@@ -3803,7 +3803,7 @@
       "Güzel Kokulu Çiçekler Zarafetle Açar"
     ],
     "averageScore": 84,
-    "popularity": 230035,
+    "popularity": 230275,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -4673,7 +4673,7 @@
   "181443": {
     "id": 181443,
     "idMal": 59853,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887605,
     "title": {
       "romaji": "DARK MOON: Kuro no Tsuki - Tsuki no Saidan",
       "english": "DARK MOON: THE BLOOD ALTAR",
@@ -4714,7 +4714,7 @@
       "DARK MOON: แท่นบูชาพระจันทร์"
     ],
     "averageScore": 63,
-    "popularity": 19034,
+    "popularity": 19053,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -5539,7 +5539,7 @@
   "181839": {
     "id": 181839,
     "idMal": 59897,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798887604,
     "title": {
       "romaji": "Kobayashi-san Chi no Maidragon: Samishigariya no Ryuu",
       "english": "Miss Kobayashi's Dragon Maid: A lonely dragon wants to be loved",
@@ -5582,7 +5582,7 @@
       "Uma Dragão Carente"
     ],
     "averageScore": 82,
-    "popularity": 28844,
+    "popularity": 28873,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -5693,20 +5693,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 136436,
-            "type": "ANIME",
-            "format": "OVA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kobayashi-san Chi no Maidragon S: Nippon no Omotenashi (Attend wa Dragon desu)",
-              "english": "Miss Kobayashi’s Dragon Maid S: Japanese Hospitality (The Attendant Is a Dragon)",
-              "native": "小林さんちのメイドラゴンＳ ニッポンのおもてなし（アテンドはドラゴンです）"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 86303,
@@ -5717,6 +5703,20 @@
               "romaji": "Kobayashi-san Chi no Maidragon",
               "english": "Miss Kobayashi's Dragon Maid",
               "native": "小林さんちのメイドラゴン"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 136436,
+            "type": "ANIME",
+            "format": "OVA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kobayashi-san Chi no Maidragon S: Nippon no Omotenashi (Attend wa Dragon desu)",
+              "english": "Miss Kobayashi’s Dragon Maid S: Japanese Hospitality (The Attendant Is a Dragon)",
+              "native": "小林さんちのメイドラゴンＳ ニッポンのおもてなし（アテンドはドラゴンです）"
             }
           }
         }
@@ -6439,7 +6439,7 @@
   "181182": {
     "id": 181182,
     "idMal": 59828,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Shoushimin Series 2nd Season",
       "english": "SHOSHIMIN: How to become Ordinary Season 2",
@@ -6477,7 +6477,7 @@
     ],
     "synonyms": [],
     "averageScore": 81,
-    "popularity": 25199,
+    "popularity": 25213,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -7134,7 +7134,7 @@
   "181837": {
     "id": 181837,
     "idMal": 59181,
-    "updatedAt": 1798794989,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Long Zhong Ren",
       "english": null,
@@ -7174,7 +7174,7 @@
       "Caged Character"
     ],
     "averageScore": 64,
-    "popularity": 830,
+    "popularity": 831,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "CN",
@@ -7263,7 +7263,7 @@
   "181449": {
     "id": 181449,
     "idMal": 59848,
-    "updatedAt": 1798858804,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Virgin Punk: Clockwork Girl",
       "english": "VIRGIN PUNK Clockwork Girl",
@@ -7304,7 +7304,7 @@
       "VIRGIN PUNK Beaten down by repeated misfortunes, she became a mere shadow of herself."
     ],
     "averageScore": 71,
-    "popularity": 28618,
+    "popularity": 28633,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -8142,7 +8142,7 @@
   "181970": {
     "id": 181970,
     "idMal": 56609,
-    "updatedAt": 1798862405,
+    "updatedAt": 1798894805,
     "title": {
       "romaji": "Kizumonogatari: Koyomi Vamp",
       "english": "KIZUMONOGATARI -Koyomi Vamp-",
@@ -8184,7 +8184,7 @@
       "Wound Tale: Koyomi Vamp "
     ],
     "averageScore": 80,
-    "popularity": 7036,
+    "popularity": 7049,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -8543,7 +8543,7 @@
   "181078": {
     "id": 181078,
     "idMal": 59819,
-    "updatedAt": 1798851604,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Bye Bye, Earth Season 2",
       "english": "Bye Bye, Earth Season 2",
@@ -8581,7 +8581,7 @@
     ],
     "synonyms": [],
     "averageScore": 60,
-    "popularity": 9633,
+    "popularity": 9643,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -8662,20 +8662,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "ALTERNATIVE",
-          "node": {
-            "id": 121460,
-            "type": "MANGA",
-            "format": "MANGA",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Bye Bye, Earth",
-              "english": null,
-              "native": "ばいばい、アース"
-            }
-          }
-        },
-        {
           "relationType": "PREQUEL",
           "node": {
             "id": 157371,
@@ -8685,6 +8671,20 @@
             "title": {
               "romaji": "Bye Bye, Earth",
               "english": "Bye Bye, Earth",
+              "native": "ばいばい、アース"
+            }
+          }
+        },
+        {
+          "relationType": "ALTERNATIVE",
+          "node": {
+            "id": 121460,
+            "type": "MANGA",
+            "format": "MANGA",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Bye Bye, Earth",
+              "english": null,
               "native": "ばいばい、アース"
             }
           }
@@ -9231,7 +9231,7 @@
   "181886": {
     "id": 181886,
     "idMal": 59914,
-    "updatedAt": 1798794988,
+    "updatedAt": 1798891205,
     "title": {
       "romaji": "Kinnikuman: Kanpeki Choujin Shiso-hen Season 2",
       "english": "Kinnikuman Perfect Origin Arc Season 2",
@@ -9269,7 +9269,7 @@
     ],
     "synonyms": [],
     "averageScore": 66,
-    "popularity": 1479,
+    "popularity": 1478,
     "isAdult": false,
     "source": "MANGA",
     "countryOfOrigin": "JP",
@@ -9335,20 +9335,6 @@
     "relations": {
       "edges": [
         {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 162796,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Kinnikuman: Kanpeki Choujin Shiso-hen",
-              "english": "Kinnikuman Perfect Origin Arc",
-              "native": "キン肉マン 完璧超人始祖編"
-            }
-          }
-        },
-        {
           "relationType": "SOURCE",
           "node": {
             "id": 32845,
@@ -9359,6 +9345,20 @@
               "romaji": "Kinnikuman",
               "english": null,
               "native": "キン肉マン"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 162796,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Kinnikuman: Kanpeki Choujin Shiso-hen",
+              "english": "Kinnikuman Perfect Origin Arc",
+              "native": "キン肉マン 完璧超人始祖編"
             }
           }
         },
@@ -9927,7 +9927,7 @@
   "181951": {
     "id": 181951,
     "idMal": 59928,
-    "updatedAt": 1798862404,
+    "updatedAt": 1798894804,
     "title": {
       "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF 2nd Season",
       "english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
@@ -9967,7 +9967,7 @@
       "Spice and Wolf (2024) Season 2"
     ],
     "averageScore": null,
-    "popularity": 22000,
+    "popularity": 22335,
     "isAdult": false,
     "source": "LIGHT_NOVEL",
     "countryOfOrigin": "JP",
@@ -10076,25 +10076,11 @@
     },
     "nextAiringEpisode": {
       "airingAt": 1799852400,
-      "timeUntilAiring": 987093,
+      "timeUntilAiring": 957248,
       "episode": 1
     },
     "relations": {
       "edges": [
-        {
-          "relationType": "PREQUEL",
-          "node": {
-            "id": 145728,
-            "type": "ANIME",
-            "format": "TV",
-            "status": "FINISHED",
-            "title": {
-              "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF",
-              "english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
-              "native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF"
-            }
-          }
-        },
         {
           "relationType": "SOURCE",
           "node": {
@@ -10106,6 +10092,20 @@
               "romaji": "Ookami to Koushinryou",
               "english": "Spice & Wolf",
               "native": "狼と香辛料"
+            }
+          }
+        },
+        {
+          "relationType": "PREQUEL",
+          "node": {
+            "id": 145728,
+            "type": "ANIME",
+            "format": "TV",
+            "status": "FINISHED",
+            "title": {
+              "romaji": "Ookami to Koushinryou: MERCHANT MEETS THE WISE WOLF",
+              "english": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF",
+              "native": "狼と香辛料 MERCHANT MEETS THE WISE WOLF"
             }
           }
         }
@@ -10382,7 +10382,7 @@
   "181468": {
     "id": 181468,
     "idMal": 50845,
-    "updatedAt": 1795254373,
+    "updatedAt": 1798881418,
     "title": {
       "romaji": "Kumo no Ue wa Itsumo, Hare",
       "english": null,
@@ -10419,7 +10419,7 @@
     ],
     "synonyms": [],
     "averageScore": null,
-    "popularity": 143,
+    "popularity": 145,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -10471,8 +10471,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101996-PcY5iaq5LHgd.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101996-PcY5iaq5LHgd.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n101996-7GM2C37RembP.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n101996-7GM2C37RembP.jpg"
               }
             }
           ]
@@ -10727,7 +10727,7 @@
   "181776": {
     "id": 181776,
     "idMal": 59892,
-    "updatedAt": 1798858805,
+    "updatedAt": 1798881406,
     "title": {
       "romaji": "Murder Mystery of the Dead",
       "english": null,
@@ -10765,7 +10765,7 @@
     ],
     "synonyms": [],
     "averageScore": 47,
-    "popularity": 1798,
+    "popularity": 1800,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
@@ -10908,8 +10908,8 @@
               },
               "language": "JAPANESE",
               "image": {
-                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-rHFIx0NCHfsU.png",
-                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-rHFIx0NCHfsU.png"
+                "large": "https://s4.anilist.co/file/anilistcdn/staff/large/n127542-IcU9xtHIioB9.jpg",
+                "medium": "https://s4.anilist.co/file/anilistcdn/staff/medium/n127542-IcU9xtHIioB9.jpg"
               }
             }
           ]
@@ -11708,7 +11708,7 @@
   "181181": {
     "id": 181181,
     "idMal": 61784,
-    "updatedAt": 1798804803,
+    "updatedAt": 1798881426,
     "title": {
       "romaji": "Zhu Xian 3",
       "english": null,
@@ -11748,7 +11748,7 @@
       "Jade Dynasty 3"
     ],
     "averageScore": 73,
-    "popularity": 715,
+    "popularity": 717,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "CN",
@@ -11825,7 +11825,7 @@
   "181863": {
     "id": 181863,
     "idMal": 54933,
-    "updatedAt": 1798535769,
+    "updatedAt": 1798881404,
     "title": {
       "romaji": "Denden no Dennou Densha",
       "english": null,
@@ -11863,7 +11863,7 @@
       "DEN NOU DENSYA"
     ],
     "averageScore": null,
-    "popularity": 210,
+    "popularity": 211,
     "isAdult": false,
     "source": "ORIGINAL",
     "countryOfOrigin": "JP",
@@ -11891,7 +11891,7 @@
   "181870": {
     "id": 181870,
     "idMal": 21539,
-    "updatedAt": 1798622190,
+    "updatedAt": 1798881404,
     "title": {
       "romaji": "Oraa Guzura Dado",
       "english": null,
@@ -11927,7 +11927,7 @@
     ],
     "synonyms": [],
     "averageScore": 60,
-    "popularity": 213,
+    "popularity": 212,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -12208,7 +12208,7 @@
   "181835": {
     "id": 181835,
     "idMal": 59485,
-    "updatedAt": 1798794989,
+    "updatedAt": 1798881405,
     "title": {
       "romaji": "SHIBUYA♡HACHI Part 2",
       "english": null,
@@ -13764,7 +13764,7 @@
   "181460": {
     "id": 181460,
     "idMal": 23861,
-    "updatedAt": 1798795003,
+    "updatedAt": 1798881418,
     "title": {
       "romaji": "Ai no Kiseki: Doctor Norman Monogatari",
       "english": null,
@@ -13802,7 +13802,7 @@
       "Miracle of Love: Doctor Norman's Story"
     ],
     "averageScore": null,
-    "popularity": 62,
+    "popularity": 63,
     "isAdult": false,
     "source": null,
     "countryOfOrigin": "JP",
@@ -14684,7 +14684,7 @@
   "181867": {
     "id": 181867,
     "idMal": 59865,
-    "updatedAt": 1798794988,
+    "updatedAt": 1798881404,
     "title": {
       "romaji": "Shinobanai! Crypto Ninja Sakuya San no Maki",
       "english": null,
@@ -14723,7 +14723,7 @@
       "Shinobanai! Crypto Ninja Sakuya 3rd Season"
     ],
     "averageScore": null,
-    "popularity": 131,
+    "popularity": 132,
     "isAdult": false,
     "source": "OTHER",
     "countryOfOrigin": "JP",
